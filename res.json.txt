@@ -1,0 +1,14 @@
+{
+ "package": "com.heytap.yoli",
+ "launcher": "com.heytap.yoli.splash.SplashActivity",
+ "ids": 24628,
+ "layouts": 1609,
+ "drawables": 4209,
+ "styles": 1984,
+ "public.xml": true,
+ "notes": [
+  "app icon: @mipmap/yoli_videocom_app_icon_svg (mipmap-anydpi-v26/yoli_videocom_app_icon_svg.xml, adaptive)",
+  "96 resources only in other folders (tablet, landscape, night...) taken from the closest fit",
+  "other languages: 4 (1 with most of the app's texts)"
+ ]
+}

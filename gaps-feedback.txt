@@ -1,0 +1,134 @@
+APK2IPA missing-parts feedback v1
+app: Videos | package com.heytap.yoli | version 40.6.4.1 | sdk 22-32
+converter: eb1626cbfd | 2026-12-30 14:08 UTC | https://github.com/liuliu13/apk-to-ipa-lab/actions/runs/52765562554
+summary: 1 Android part called but not translated; 6 errors caught; 51 native libraries; 99.4% of Android uses covered
+verdict: Stopped by: native code (mmkv) that the Linux test run can't load. Fixable: yes on iPhone where the native-code translation covers that library.
+called-missing:
+  android.webkit.WebView.setDataDirectorySuffix() x2
+errors:
+  Application.onCreate: java.lang.UnsatisfiedLinkError: no mmkv in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib x3
+  start com.heytap.yoli.splash.SplashActivity: java.lang.RuntimeException: can't create activity com.heytap.yoli.splash.SplashActivity x3
+reached-not-called:
+  android.app.Activity.createPendingResult()
+  android.app.Activity.finishActivityFromChild()
+  android.app.Activity.finishFromChild()
+  android.app.Activity.getChangingConfigurations()
+  android.app.Activity.getContentScene()
+  android.app.Activity.getContentTransitionManager()
+  android.app.Activity.getLoaderManager()
+  android.app.Activity.getMaxNumPictureInPictureActions()
+  android.app.Activity.getVoiceInteractor()
+  android.app.Activity.isActivityTransitionRunning()
+  android.app.Activity.isImmersive()
+  android.app.Activity.isVoiceInteractionRoot()
+  android.app.Activity.navigateUpToFromChild()
+  android.app.Activity.onChildTitleChanged()
+  android.app.Activity.onContextMenuClosed()
+  android.app.Activity.onCreateDescription()
+  android.app.Activity.onCreateNavigateUpTaskStack()
+  android.app.Activity.onCreateThumbnail()
+  android.app.Activity.onEnterAnimationComplete()
+  android.app.Activity.onLocalVoiceInteractionStarted()
+  android.app.Activity.onLocalVoiceInteractionStopped()
+  android.app.Activity.onMultiWindowModeChanged()
+  android.app.Activity.onNavigateUpFromChild()
+  android.app.Activity.onPostCreate()
+  android.app.Activity.onPrepareNavigateUpTaskStack()
+  android.app.Activity.onProvideAssistContent()
+  android.app.Activity.onProvideAssistData()
+  android.app.Activity.onProvideKeyboardShortcuts()
+  android.app.Activity.onProvideReferrer()
+  android.app.Activity.onRestoreInstanceState()
+  android.app.Activity.onSaveInstanceState()
+  android.app.Activity.onStateNotSaved()
+  android.app.Activity.onVisibleBehindCanceled()
+  android.app.Activity.releaseInstance()
+  android.app.Activity.requestDragAndDropPermissions()
+  android.app.Activity.requestVisibleBehind()
+  android.app.Activity.setContentTransitionManager()
+  android.app.Activity.setEnterSharedElementCallback()
+  android.app.Activity.setExitSharedElementCallback()
+  android.app.Activity.setInheritShowWhenLocked()
+  ... and 260 more
+missing-classes:
+  android.media.MediaDrm (56)
+  android.renderscript.Allocation (46)
+  android.media.MediaParser (41)
+  android.renderscript.ScriptIntrinsicBlur (39)
+  android.app.ActivityManager$ProcessErrorStateInfo (33)
+  android.net.Proxy (31)
+  android.renderscript.RenderScript (26)
+  android.webkit.SslErrorHandler (25)
+  android.widget.AdapterViewFlipper (23)
+  android.net.LocalSocket (21)
+  android.inputmethodservice.Keyboard$Key (20)
+  android.media.RemoteControlClient$MetadataEditor (18)
+  dalvik.system.DexFile (17)
+  android.app.Presentation (16)
+  android.location.GnssStatus (15)
+  android.net.http.SslError (15)
+  android.net.LocalServerSocket (14)
+  android.security.KeyPairGeneratorSpec$Builder (14)
+  android.media.RemoteControlClient (13)
+  android.media.browse.MediaBrowser (13)
+  android.inputmethodservice.KeyboardView (11)
+  android.renderscript.Element (11)
+  android.view.WindowInsetsAnimationController (11)
+  android.accessibilityservice.AccessibilityService (9)
+  android.accessibilityservice.AccessibilityServiceInfo (9)
+  android.location.GpsSatellite (9)
+  android.service.media.MediaBrowserService (9)
+  android.view.FrameMetrics (9)
+  android.media.ExifInterface (8)
+  android.net.UrlQuerySanitizer (8)
+  ... and 84 more
+java:
+  backport  org/threeten/bp/ (java.time: the ThreeTen backport, BSD licence)
+  NO HELPER  java/lang/Process.waitFor(JLjava/util/concurrent/TimeUnit;)Z  x1
+  NO HELPER  java/lang/invoke/MethodHandle.bindTo(Ljava/lang/Object;)Ljava/lang/invoke/MethodHandle;  x1
+  NO HELPER  java/lang/invoke/MethodHandle.invokeWithArguments([Ljava/lang/Object;)Ljava/lang/Object;  x1
+  NO HELPER  java/lang/invoke/MethodHandles$Lookup.unreflectSpecial(Ljava/lang/reflect/Method;Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;  x1
+  NO HELPER  java/lang/invoke/MethodHandles.lookup()Ljava/lang/invoke/MethodHandles$Lookup;  x1
+  NO HELPER  java/util/zip/ZipInputStream.<init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V  x2
+  NO HELPER  javax/net/ssl/SSLParameters.setEndpointIdentificationAlgorithm(Ljava/lang/String;)V  x2
+  NO HELPER  javax/net/ssl/SSLSocket.getHandshakeApplicationProtocol()Ljava/lang/String;  x1
+  NO HELPER  javax/net/ssl/SSLSocket.getHandshakeApplicationProtocolSelector()Llab/j8/function/BiFunction;  x1
+  NO HELPER  javax/net/ssl/SSLSocket.setHandshakeApplicationProtocolSelector(Llab/j8/function/BiFunction;)V  x1
+  class not in rt  java/lang/instrument/Instrumentation  x1
+  class not in rt  javax/annotation/MatchesPattern  x2
+  class not in rt  javax/annotation/MatchesPattern$a  x1
+  class not in rt  javax/annotation/Nonnegative$a  x1
+  class not in rt  javax/annotation/Nonnull$a  x1
+  class not in rt  javax/annotation/RegEx$a  x1
+  class not in rt  javax/annotation/meta/When  x4
+  class not in rt  javax/microedition/khronos/egl/EGL10  x82
+  class not in rt  javax/microedition/khronos/egl/EGLContext  x8
+  class not in rt  javax/microedition/khronos/opengles/GL10  x2
+native:
+  libEncryptor.so
+  libEncryptorP.so
+  libFlowReporter.so
+  libImgoFfmpeg4.so
+  libImgoHelp.so
+  libImgoMediaPlayer_5.5.3.so
+  libImgoexs.so
+  libMMASignature.so
+  libMZSignature.so
+  libPglmetasec_ml.so
+  libPlatformJNI.so
+  libads-ac.so
+  libads-c.so
+  libadsdkJni.so
+  libapminsighta.so
+  libapminsightb.so
+  libavmdl_lite.so
+  libbcapJNI.so
+  libbootupdateid-lib.so
+  libbreakpad-core.so
+  libbsdiffutils.so
+  libc++_shared.so
+  libcrypto.1.1.so
+  libed25519.so
+  libffmpeg.so
+  ... and 26 more
+end

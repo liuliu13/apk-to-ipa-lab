@@ -1,0 +1,2943 @@
+{
+ "app": {
+  "package": "com.heytap.yoli",
+  "label": "Videos",
+  "version": "40.6.4.1",
+  "version_code": "40604010",
+  "min_sdk": "22",
+  "target_sdk": "32",
+  "name": "Videos"
+ },
+ "when": "2026-12-30 14:08 UTC",
+ "run": "https://github.com/liuliu13/apk-to-ipa-lab/actions/runs/52765562554",
+ "commit": "eb1626cbfd",
+ "route": "droid (Android-lite)",
+ "coverage_percent": 99.4,
+ "called_missing": [
+  {
+   "member": "android.webkit.WebView.setDataDirectorySuffix()",
+   "times": 2
+  }
+ ],
+ "called_missing_before_ai": null,
+ "ai_filled_called": [],
+ "reached_not_called": [
+  {
+   "member": "android.app.Activity.createPendingResult()",
+   "desc": "(ILandroid/content/Intent;I)Landroid/app/PendingIntent;",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.createPendingResult",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.createPendingResult",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.createPendingResult",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperCreatePendingResult"
+   ]
+  },
+  {
+   "member": "android.app.Activity.finishActivityFromChild()",
+   "desc": "(Landroid/app/Activity;I)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.finishActivityFromChild",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.finishActivityFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.finishActivityFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperFinishActivityFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.finishFromChild()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.finishFromChild",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.finishFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.finishFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperFinishFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getChangingConfigurations()",
+   "desc": "()I",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.getChangingConfigurations",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.getChangingConfigurations",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.getChangingConfigurations",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperGetChangingConfigurations"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getContentScene()",
+   "desc": "()Landroid/transition/Scene;",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.getContentScene",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.getContentScene",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.getContentScene",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperGetContentScene"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getContentTransitionManager()",
+   "desc": "()Landroid/transition/TransitionManager;",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.getContentTransitionManager",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.getContentTransitionManager",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.getContentTransitionManager",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperGetContentTransitionManager"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getLoaderManager()",
+   "desc": "()Landroid/app/LoaderManager;",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.getLoaderManager",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.getLoaderManager",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.getLoaderManager",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperGetLoaderManager"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getMaxNumPictureInPictureActions()",
+   "desc": "()I",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.getMaxNumPictureInPictureActions",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.getMaxNumPictureInPictureActions",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.getMaxNumPictureInPictureActions",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperGetMaxNumPictureInPictureActions"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getVoiceInteractor()",
+   "desc": "()Landroid/app/VoiceInteractor;",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.getVoiceInteractor",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.getVoiceInteractor",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.getVoiceInteractor",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperGetVoiceInteractor"
+   ]
+  },
+  {
+   "member": "android.app.Activity.isActivityTransitionRunning()",
+   "desc": "()Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.isActivityTransitionRunning",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.isActivityTransitionRunning",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.isActivityTransitionRunning",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperIsActivityTransitionRunning"
+   ]
+  },
+  {
+   "member": "android.app.Activity.isImmersive()",
+   "desc": "()Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.isImmersive",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.isImmersive",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.isImmersive",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperIsImmersive"
+   ]
+  },
+  {
+   "member": "android.app.Activity.isVoiceInteractionRoot()",
+   "desc": "()Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.isVoiceInteractionRoot",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.isVoiceInteractionRoot",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.isVoiceInteractionRoot",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperIsVoiceInteractionRoot"
+   ]
+  },
+  {
+   "member": "android.app.Activity.navigateUpToFromChild()",
+   "desc": "(Landroid/app/Activity;Landroid/content/Intent;)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.navigateUpToFromChild",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.navigateUpToFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.navigateUpToFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperNavigateUpToFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onChildTitleChanged()",
+   "desc": "(Landroid/app/Activity;Ljava/lang/CharSequence;)V",
+   "callers": [
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onChildTitleChanged",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnChildTitleChanged",
+    "com.volcengine.zeus.activity.GenerateProxyAppCompatActivity.onChildTitleChanged",
+    "com.volcengine.zeus.activity.GenerateProxyAppCompatActivity.zeusSuperOnChildTitleChanged"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onContextMenuClosed()",
+   "desc": "(Landroid/view/Menu;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onContextMenuClosed",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onContextMenuClosed",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onContextMenuClosed",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnContextMenuClosed"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onCreateDescription()",
+   "desc": "()Ljava/lang/CharSequence;",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onCreateDescription",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onCreateDescription",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onCreateDescription",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnCreateDescription"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onCreateNavigateUpTaskStack()",
+   "desc": "(Landroid/app/TaskStackBuilder;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onCreateNavigateUpTaskStack",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onCreateNavigateUpTaskStack",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onCreateNavigateUpTaskStack",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnCreateNavigateUpTaskStack"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onCreateThumbnail()",
+   "desc": "(Landroid/graphics/Bitmap;Landroid/graphics/Canvas;)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onCreateThumbnail",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onCreateThumbnail",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onCreateThumbnail",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnCreateThumbnail"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onEnterAnimationComplete()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onEnterAnimationComplete",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onEnterAnimationComplete",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onEnterAnimationComplete",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnEnterAnimationComplete"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onLocalVoiceInteractionStarted()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onLocalVoiceInteractionStarted",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onLocalVoiceInteractionStarted",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onLocalVoiceInteractionStarted",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnLocalVoiceInteractionStarted"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onLocalVoiceInteractionStopped()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onLocalVoiceInteractionStopped",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onLocalVoiceInteractionStopped",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onLocalVoiceInteractionStopped",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnLocalVoiceInteractionStopped"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onMultiWindowModeChanged()",
+   "desc": "(ZLandroid/content/res/Configuration;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onMultiWindowModeChanged",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onMultiWindowModeChanged",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onMultiWindowModeChanged",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnMultiWindowModeChanged"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onNavigateUpFromChild()",
+   "desc": "(Landroid/app/Activity;)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onNavigateUpFromChild",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onNavigateUpFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onNavigateUpFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnNavigateUpFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onPostCreate()",
+   "desc": "(Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onPostCreate",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onPostCreate",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onPostCreate",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnPostCreate"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onPrepareNavigateUpTaskStack()",
+   "desc": "(Landroid/app/TaskStackBuilder;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onPrepareNavigateUpTaskStack",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onPrepareNavigateUpTaskStack",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onPrepareNavigateUpTaskStack",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnPrepareNavigateUpTaskStack"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onProvideAssistContent()",
+   "desc": "(Landroid/app/assist/AssistContent;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onProvideAssistContent",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onProvideAssistContent",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onProvideAssistContent",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnProvideAssistContent"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onProvideAssistData()",
+   "desc": "(Landroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onProvideAssistData",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onProvideAssistData",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onProvideAssistData",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnProvideAssistData"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onProvideKeyboardShortcuts()",
+   "desc": "(Ljava/util/List;Landroid/view/Menu;I)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onProvideKeyboardShortcuts",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onProvideKeyboardShortcuts",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onProvideKeyboardShortcuts",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnProvideKeyboardShortcuts"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onProvideReferrer()",
+   "desc": "()Landroid/net/Uri;",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onProvideReferrer",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onProvideReferrer",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onProvideReferrer",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnProvideReferrer"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onRestoreInstanceState()",
+   "desc": "(Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onRestoreInstanceState",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onRestoreInstanceState",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onRestoreInstanceState",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnRestoreInstanceState"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onSaveInstanceState()",
+   "desc": "(Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onSaveInstanceState",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onSaveInstanceState",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onSaveInstanceState",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnSaveInstanceState"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onStateNotSaved()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.onStateNotSaved",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onStateNotSaved",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnStateNotSaved",
+    "com.bytedance.pangle.wrapper.GenerateActivityWrapper.onStateNotSaved"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onVisibleBehindCanceled()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.onVisibleBehindCanceled",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.onVisibleBehindCanceled",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperOnVisibleBehindCanceled",
+    "com.volcengine.zeus.activity.GenerateProxyAppCompatActivity.onVisibleBehindCanceled"
+   ]
+  },
+  {
+   "member": "android.app.Activity.releaseInstance()",
+   "desc": "()Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.releaseInstance",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.releaseInstance",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.releaseInstance",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperReleaseInstance"
+   ]
+  },
+  {
+   "member": "android.app.Activity.requestDragAndDropPermissions()",
+   "desc": "(Landroid/view/DragEvent;)Landroid/view/DragAndDropPermissions;",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.requestDragAndDropPermissions",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.requestDragAndDropPermissions",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.requestDragAndDropPermissions",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperRequestDragAndDropPermissions"
+   ]
+  },
+  {
+   "member": "android.app.Activity.requestVisibleBehind()",
+   "desc": "(Z)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.requestVisibleBehind",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.requestVisibleBehind",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.requestVisibleBehind",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperRequestVisibleBehind"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setContentTransitionManager()",
+   "desc": "(Landroid/transition/TransitionManager;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.setContentTransitionManager",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.setContentTransitionManager",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.setContentTransitionManager",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperSetContentTransitionManager"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setEnterSharedElementCallback()",
+   "desc": "(Landroid/app/SharedElementCallback;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.setEnterSharedElementCallback",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.setEnterSharedElementCallback",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.setEnterSharedElementCallback",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperSetEnterSharedElementCallback"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setExitSharedElementCallback()",
+   "desc": "(Landroid/app/SharedElementCallback;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.setExitSharedElementCallback",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.setExitSharedElementCallback",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.setExitSharedElementCallback",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperSetExitSharedElementCallback"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setInheritShowWhenLocked()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.setInheritShowWhenLocked",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.setInheritShowWhenLocked",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.setInheritShowWhenLocked",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperSetInheritShowWhenLocked"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setLocusContext()",
+   "desc": "(Landroid/content/LocusId;Landroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.setLocusContext",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.setLocusContext",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.setLocusContext",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperSetLocusContext"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setTranslucent()",
+   "desc": "(Z)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.setTranslucent",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.setTranslucent",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.setTranslucent",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperSetTranslucent"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setVrModeEnabled()",
+   "desc": "(ZLandroid/content/ComponentName;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.setVrModeEnabled",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.setVrModeEnabled",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.setVrModeEnabled",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperSetVrModeEnabled"
+   ]
+  },
+  {
+   "member": "android.app.Activity.showAssist()",
+   "desc": "(Landroid/os/Bundle;)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.showAssist",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.showAssist",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.showAssist",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperShowAssist"
+   ]
+  },
+  {
+   "member": "android.app.Activity.showLockTaskEscapeMessage()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.showLockTaskEscapeMessage",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.showLockTaskEscapeMessage",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.showLockTaskEscapeMessage",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperShowLockTaskEscapeMessage"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startActivityFromChild()",
+   "desc": "(Landroid/app/Activity;Landroid/content/Intent;ILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startActivityFromChild",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startActivityFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startActivityFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartActivityFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startActivityFromFragment()",
+   "desc": "(Landroid/app/Fragment;Landroid/content/Intent;I)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startActivityFromFragment",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startActivityFromFragment",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startActivityFromFragment",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartActivityFromFragment"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startActivityFromFragment()",
+   "desc": "(Landroid/app/Fragment;Landroid/content/Intent;ILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startActivityFromFragment",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startActivityFromFragment",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startActivityFromFragment",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartActivityFromFragment"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startActivityIfNeeded()",
+   "desc": "(Landroid/content/Intent;ILandroid/os/Bundle;)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startActivityIfNeeded",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startActivityIfNeeded",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startActivityIfNeeded",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartActivityIfNeeded"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startIntentSender()",
+   "desc": "(Landroid/content/IntentSender;Landroid/content/Intent;III)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startIntentSender",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startIntentSender",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startIntentSender",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartIntentSender"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startIntentSender()",
+   "desc": "(Landroid/content/IntentSender;Landroid/content/Intent;IIILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startIntentSender",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startIntentSender",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startIntentSender",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartIntentSender"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startIntentSenderFromChild()",
+   "desc": "(Landroid/app/Activity;Landroid/content/IntentSender;ILandroid/content/Intent;III)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startIntentSenderFromChild",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startIntentSenderFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startIntentSenderFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartIntentSenderFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startIntentSenderFromChild()",
+   "desc": "(Landroid/app/Activity;Landroid/content/IntentSender;ILandroid/content/Intent;IIILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startIntentSenderFromChild",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startIntentSenderFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startIntentSenderFromChild",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartIntentSenderFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startLocalVoiceInteraction()",
+   "desc": "(Landroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startLocalVoiceInteraction",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startLocalVoiceInteraction",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startLocalVoiceInteraction",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartLocalVoiceInteraction"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startLockTask()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startLockTask",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startLockTask",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startLockTask",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartLockTask"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startManagingCursor()",
+   "desc": "(Landroid/database/Cursor;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startManagingCursor",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startManagingCursor",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startManagingCursor",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartManagingCursor"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startNextMatchingActivity()",
+   "desc": "(Landroid/content/Intent;)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startNextMatchingActivity",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startNextMatchingActivity",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startNextMatchingActivity",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartNextMatchingActivity"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startNextMatchingActivity()",
+   "desc": "(Landroid/content/Intent;Landroid/os/Bundle;)Z",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startNextMatchingActivity",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startNextMatchingActivity",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startNextMatchingActivity",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartNextMatchingActivity"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startSearch()",
+   "desc": "(Ljava/lang/String;ZLandroid/os/Bundle;Z)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.startSearch",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.startSearch",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.startSearch",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStartSearch"
+   ]
+  },
+  {
+   "member": "android.app.Activity.stopLocalVoiceInteraction()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.stopLocalVoiceInteraction",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.stopLocalVoiceInteraction",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.stopLocalVoiceInteraction",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStopLocalVoiceInteraction"
+   ]
+  },
+  {
+   "member": "android.app.Activity.stopLockTask()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.stopLockTask",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.stopLockTask",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.stopLockTask",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStopLockTask"
+   ]
+  },
+  {
+   "member": "android.app.Activity.stopManagingCursor()",
+   "desc": "(Landroid/database/Cursor;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.GenerateActivityWrapper.stopManagingCursor",
+    "com.volcengine.zeus.wrapper.GenerateFragmentActivityWrapper.stopManagingCursor",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.stopManagingCursor",
+    "com.volcengine.zeus.activity.GenerateProxyActivity.zeusSuperStopManagingCursor"
+   ]
+  },
+  {
+   "member": "android.app.ActivityManager$RunningTaskInfo.writeToParcel()",
+   "desc": "(Landroid/os/Parcel;I)V",
+   "callers": [
+    "com.oplus.compat.app.ITaskStackListenerR$b$a.F1",
+    "com.oplus.compat.app.ITaskStackListenerR$b$a.J2",
+    "com.oplus.compat.app.ITaskStackListenerR$b$a.K1",
+    "com.oplus.compat.app.ITaskStackListenerR$b$a.V2"
+   ]
+  },
+  {
+   "member": "android.graphics.Region.<init>",
+   "desc": "(Landroid/graphics/Region;)V",
+   "callers": [
+    "androidx.core.graphics.RegionKt.and",
+    "androidx.core.graphics.RegionKt.minus",
+    "androidx.core.graphics.RegionKt.or",
+    "androidx.core.graphics.RegionKt.plus"
+   ]
+  },
+  {
+   "member": "android.media.ExifInterface.<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "v.o.k0.y0.e.i.i0",
+    "com.androidquery.callback.BitmapAjaxCallback.Y1",
+    "com.hpplay.glide.load.resource.bitmap.n.a",
+    "com.heytap.unified.comment.inner.android_impl.utils.ImageCompressor.f"
+   ]
+  },
+  {
+   "member": "android.media.ExifInterface.getAttributeInt()",
+   "desc": "(Ljava/lang/String;I)I",
+   "callers": [
+    "v.o.k0.y0.e.i.i0",
+    "com.androidquery.callback.BitmapAjaxCallback.Y1",
+    "com.hpplay.glide.load.resource.bitmap.n.a",
+    "com.heytap.unified.comment.inner.android_impl.utils.ImageCompressor.f"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.<init>",
+   "desc": "(Ljava/util/UUID;)V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.<init>",
+    "com.hunantv.media.drm.MgtvDrmHelper.updateWidevineSupportMsg",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doLicenseFramework",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.doLicense"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.closeSession()",
+   "desc": "([B)V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.closeSession",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.releaseDRM",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.close",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.closeSession"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.getKeyRequest()",
+   "desc": "([B[BLjava/lang/String;ILjava/util/HashMap;)Landroid/media/MediaDrm$KeyRequest;",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.getKeyRequest",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doLicenseFramework",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.doLicense",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.getKeyRequest"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.isCryptoSchemeSupported()",
+   "desc": "(Ljava/util/UUID;)Z",
+   "callers": [
+    "com.hunantv.media.drm.MgtvDrmHelper.updateWidevineSupportMsg",
+    "com.hunantv.media.drm.utils.MgtvDrmUtils.isCryptoSchemeSupported",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.doLicense",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.isCryptoSchemeSupported"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.openSession()",
+   "desc": "()[B",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.openSession",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doLicenseFramework",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.doLicense",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.openSession"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.provideKeyResponse()",
+   "desc": "([B[B)[B",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.provideKeyResponse",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession$3.onSuccess",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession$2.onSuccess",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.provideKeyResponse"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.release()",
+   "desc": "()V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.release",
+    "com.hunantv.media.drm.MgtvDrmHelper.updateWidevineSupportMsg",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.releaseDRM",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.close"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$KeyRequest.getData()",
+   "desc": "()[B",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.getKeyRequest",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doLicenseFramework",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.doLicense",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.getKeyRequest"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser.advance()",
+   "desc": "(Landroid/media/MediaParser$SeekableInputReader;)Z",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.a",
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.read",
+    "com.oplus.tbl.exoplayer2.source.MediaParserExtractorAdapter.init",
+    "com.oplus.tbl.exoplayer2.source.MediaParserExtractorAdapter.read"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser.getParserName()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.a",
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.isPackedAudioExtractor",
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.isReusable",
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.recreate"
+   ]
+  },
+  {
+   "member": "android.net.LocalSocket.getInputStream()",
+   "desc": "()Ljava/io/InputStream;",
+   "callers": [
+    "v.p.a.e.b.a.run",
+    "com.mgtv.data.aphone.core.i.b$d.run",
+    "com.mgtv.data.aphone.core.i.a$a.a",
+    "com.hunantv.imgo.log.a.a$a.a"
+   ]
+  },
+  {
+   "member": "android.net.LocalSocket.getOutputStream()",
+   "desc": "()Ljava/io/OutputStream;",
+   "callers": [
+    "v.p.a.e.b.a.run",
+    "com.mgtv.data.aphone.core.i.b$d.run",
+    "com.mgtv.data.aphone.core.i.a$a.a",
+    "com.hunantv.imgo.log.a.a$a.a"
+   ]
+  },
+  {
+   "member": "android.net.Proxy.getDefaultHost()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.opos.cmn.an.net.impl.cmn.HttpURLBaseTask.createHttpURLConnection",
+    "com.opos.cmn.an.net.impl.cmn.HttpURLBaseTask.getProxy",
+    "com.letv.pp.service.LeService.detectProxy",
+    "com.letv.pp.func.Func.getHttpURLConnection"
+   ]
+  },
+  {
+   "member": "android.net.Proxy.getDefaultPort()",
+   "desc": "()I",
+   "callers": [
+    "com.opos.cmn.an.net.impl.cmn.HttpURLBaseTask.getProxy",
+    "com.letv.pp.service.LeService.detectProxy",
+    "com.letv.pp.func.Func.getHttpURLConnection",
+    "com.tencent.open.utils.HttpUtils.a"
+   ]
+  },
+  {
+   "member": "android.net.Proxy.getHost()",
+   "desc": "(Landroid/content/Context;)Ljava/lang/String;",
+   "callers": [
+    "v.x.y.h.m.f",
+    "v.r.e.t.C",
+    "v.k.a.b.f.d",
+    "com.tencent.open.utils.HttpUtils.b"
+   ]
+  },
+  {
+   "member": "android.net.Proxy.getPort()",
+   "desc": "(Landroid/content/Context;)I",
+   "callers": [
+    "v.x.y.h.m.f",
+    "v.r.e.t.C",
+    "v.k.a.b.f.d",
+    "com.tencent.open.utils.HttpUtils.a"
+   ]
+  },
+  {
+   "member": "android.net.SSLSessionCache.<init>",
+   "desc": "(Ljava/io/File;)V",
+   "callers": [
+    "com.opos.cmn.func.mixnet.a.c.a",
+    "com.opos.cmn.func.mixnet.a.b.a",
+    "com.oplus.nearx.track.internal.upload.net.control.OkHttpClientNetworkControl$Companion.b",
+    "com.oplus.nearx.track.internal.upload.net.control.HttpsURLConnectionNetworkControl.f"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.copyTo()",
+   "desc": "(Landroid/graphics/Bitmap;)V",
+   "callers": [
+    "v.s.d.c.a",
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.bykv.vk.openvk.p.a.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.createFromBitmap()",
+   "desc": "(Landroid/renderscript/RenderScript;Landroid/graphics/Bitmap;)Landroid/renderscript/Allocation;",
+   "callers": [
+    "v.s.d.c.a",
+    "com.bykv.vk.openvk.p.a.a",
+    "com.heytap.yoli.utils.BlurBitmapUtil.blurBitmap",
+    "com.heytap.unified.image_loader.glide_impl.GlideImageLoader.c"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.createFromBitmap()",
+   "desc": "(Landroid/renderscript/RenderScript;Landroid/graphics/Bitmap;Landroid/renderscript/Allocation$MipmapControl;I)Landroid/renderscript/Allocation;",
+   "callers": [
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.heytap.nearx.uikit.internal.utils.blur.NearRenderScriptColorBlur.blur",
+    "g0.a.a.a.k.b.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.createTyped()",
+   "desc": "(Landroid/renderscript/RenderScript;Landroid/renderscript/Type;)Landroid/renderscript/Allocation;",
+   "callers": [
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.heytap.nearx.uikit.internal.utils.blur.NearRenderScriptColorBlur.blur",
+    "com.heytap.unified.image_loader.glide_impl.GlideImageLoader.c"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.destroy()",
+   "desc": "()V",
+   "callers": [
+    "v.r.a.b.b.a",
+    "com.heytap.nearx.uikit.internal.utils.blur.NearRenderScriptColorBlur.destroyInputOutput",
+    "com.heytap.yoli.utils.BlurBitmapUtil.blurBitmap",
+    "g0.a.a.a.k.b.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.getType()",
+   "desc": "()Landroid/renderscript/Type;",
+   "callers": [
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.heytap.nearx.uikit.internal.utils.blur.NearRenderScriptColorBlur.blur",
+    "com.heytap.unified.image_loader.glide_impl.GlideImageLoader.c"
+   ]
+  },
+  {
+   "member": "android.renderscript.BaseObj.destroy()",
+   "desc": "()V",
+   "callers": [
+    "v.r.a.b.b.a",
+    "com.heytap.nearx.uikit.internal.utils.blur.NearRenderScriptColorBlur.destroy",
+    "com.heytap.yoli.utils.BlurBitmapUtil.blurBitmap",
+    "g0.a.a.a.k.b.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.Element.U8_4()",
+   "desc": "(Landroid/renderscript/RenderScript;)Landroid/renderscript/Element;",
+   "callers": [
+    "v.s.d.c.a",
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.bykv.vk.openvk.p.a.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.RenderScript.create()",
+   "desc": "(Landroid/content/Context;)Landroid/renderscript/RenderScript;",
+   "callers": [
+    "v.s.d.c.a",
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.bykv.vk.openvk.p.a.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.RenderScript.destroy()",
+   "desc": "()V",
+   "callers": [
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.heytap.nearx.uikit.internal.utils.blur.NearRenderScriptColorBlur.isAvailable",
+    "com.heytap.nearx.uikit.internal.utils.blur.NearRenderScriptColorBlur.destroy"
+   ]
+  },
+  {
+   "member": "android.renderscript.ScriptIntrinsicBlur.create()",
+   "desc": "(Landroid/renderscript/RenderScript;Landroid/renderscript/Element;)Landroid/renderscript/ScriptIntrinsicBlur;",
+   "callers": [
+    "v.s.d.c.a",
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.bykv.vk.openvk.p.a.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.ScriptIntrinsicBlur.forEach()",
+   "desc": "(Landroid/renderscript/Allocation;)V",
+   "callers": [
+    "v.s.d.c.a",
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.bykv.vk.openvk.p.a.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.ScriptIntrinsicBlur.setInput()",
+   "desc": "(Landroid/renderscript/Allocation;)V",
+   "callers": [
+    "v.s.d.c.a",
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.bykv.vk.openvk.p.a.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.ScriptIntrinsicBlur.setRadius()",
+   "desc": "(F)V",
+   "callers": [
+    "v.s.d.c.a",
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "com.bykv.vk.openvk.p.a.a"
+   ]
+  },
+  {
+   "member": "android.telephony.TelephonyManager.getCellLocation()",
+   "desc": "()Landroid/telephony/CellLocation;",
+   "callers": [
+    "com.qq.e.comm.managers.status.DeviceStatus.getLacAndCeilId",
+    "com.heytap.browser.tools.util.NetworkUtils.getCellInfo",
+    "j.u.q",
+    "j.u.r"
+   ]
+  },
+  {
+   "member": "android.view.View.buildDrawingCache()",
+   "desc": "()V",
+   "callers": [
+    "com.platform.usercenter.tools.ui.ScreenUtils.screenShot",
+    "com.bykv.vk.openvk.core.w.w.d",
+    "com.google.android.material.circularreveal.CircularRevealHelper.buildCircularRevealCache",
+    "com.heytap.nearx.uikit.internal.utils.blur.NearBlurringView.blurredView"
+   ]
+  },
+  {
+   "member": "android.view.View.destroyDrawingCache()",
+   "desc": "()V",
+   "callers": [
+    "com.opos.cmn.biz.web.core.apiimpl.widget.a.u",
+    "com.opos.cmn.biz.webview.widget.d.d",
+    "com.opos.ca.ui.web.view.SysWebView.destroy",
+    "com.platform.usercenter.tools.ui.ScreenUtils.screenShot"
+   ]
+  },
+  {
+   "member": "android.view.View.getDrawingCache()",
+   "desc": "()Landroid/graphics/Bitmap;",
+   "callers": [
+    "v.x.i.h$e.b",
+    "com.platform.usercenter.tools.ui.ScreenUtils.screenShot",
+    "com.bykv.vk.openvk.core.am.a",
+    "com.google.android.material.circularreveal.CircularRevealHelper.buildCircularRevealCache"
+   ]
+  },
+  {
+   "member": "android.view.View.onFinishTemporaryDetach()",
+   "desc": "()V",
+   "callers": [
+    "com.bykv.vk.openvk.core.nativeexpress.NativeExpressView.onFinishTemporaryDetach",
+    "com.bykv.vk.openvk.core.video.nativevideo.i$4.onFinishTemporaryDetach",
+    "com.bykv.vk.openvk.core.video.nativevideo.NativeVideoTsView.onFinishTemporaryDetach",
+    "com.bykv.vk.openvk.core.EmptyView.onFinishTemporaryDetach"
+   ]
+  },
+  {
+   "member": "android.view.View.onStartTemporaryDetach()",
+   "desc": "()V",
+   "callers": [
+    "com.bykv.vk.openvk.core.nativeexpress.NativeExpressView.onStartTemporaryDetach",
+    "com.bykv.vk.openvk.core.video.nativevideo.i$4.onStartTemporaryDetach",
+    "com.bykv.vk.openvk.core.video.nativevideo.NativeVideoTsView.onStartTemporaryDetach",
+    "com.bykv.vk.openvk.core.EmptyView.onStartTemporaryDetach"
+   ]
+  },
+  {
+   "member": "android.webkit.SslErrorHandler.cancel()",
+   "desc": "()V",
+   "callers": [
+    "v.t.i.a$b.onClick",
+    "v.r.c.a$b.onClick",
+    "com.opos.cmn.biz.web.core.apiimpl.widget.a$6.onClick",
+    "com.opos.cmn.biz.webview.widget.d$6.onClick"
+   ]
+  },
+  {
+   "member": "android.webkit.SslErrorHandler.proceed()",
+   "desc": "()V",
+   "callers": [
+    "v.t.i.a$a.onClick",
+    "v.r.c.a$a.onClick",
+    "com.opos.cmn.biz.web.core.apiimpl.widget.a$5.onClick",
+    "com.opos.cmn.biz.webview.widget.d$5.onClick"
+   ]
+  },
+  {
+   "member": "android.webkit.WebSettings.setDefaultZoom()",
+   "desc": "(Landroid/webkit/WebSettings$ZoomDensity;)V",
+   "callers": [
+    "com.opos.cmn.biz.web.core.apiimpl.widget.a.o",
+    "com.opos.cmn.biz.webview.widget.d.n",
+    "com.opos.ca.ui.web.view.SysWebView.a",
+    "com.platform.usercenter.sdk.captcha.UCVerifyCaptcha.webViewSettingConfig"
+   ]
+  },
+  {
+   "member": "android.webkit.WebStorage$QuotaUpdater.updateQuota()",
+   "desc": "(J)V",
+   "callers": [
+    "com.opos.cmn.biz.web.core.apiimpl.widget.a$3.onExceededDatabaseQuota",
+    "com.opos.cmn.biz.webview.widget.d$3.onExceededDatabaseQuota",
+    "com.opos.cmn.biz.webview.widget.d$3.onReachedMaxAppCacheSize",
+    "com.opos.ca.ui.web.web.c.onExceededDatabaseQuota"
+   ]
+  },
+  {
+   "member": "android.webkit.WebView.clearView()",
+   "desc": "()V",
+   "callers": [
+    "com.mgtv.a.c.b.c0",
+    "com.mgtv.ssp.activity.SspBaseWebActivity.O",
+    "com.tencent.open.c.c",
+    "com.bykv.vk.openvk.widget.SSWebView.i"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onReceivedSslError()",
+   "desc": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V",
+   "callers": [
+    "com.platform.usercenter.sdk.captcha.UCVerifyCaptcha$4.onReceivedSslError",
+    "com.customer.feedback.sdk.activity.FeedbackActivity$m.onReceivedSslError",
+    "com.bykv.vk.openvk.core.widget.a.d.onReceivedSslError",
+    "com.heytap.yoli.detail.ui.ad.video.VideoAdvertView$a.onReceivedSslError"
+   ]
+  },
+  {
+   "member": "android.widget.HorizontalScrollView.computeScrollDeltaToGetChildRectOnScreen()",
+   "desc": "(Landroid/graphics/Rect;)I",
+   "callers": [
+    "com.heytap.nearx.uikit.widget.scrollview.NearHorizontalScrollView.scrollToChild",
+    "com.heytap.nearx.uikit.widget.scrollview.NearHorizontalScrollView.scrollToChildRect",
+    "com.heytap.nearx.uikit.widget.scrollview.NearHorizontalScrollView.arrowScroll",
+    "com.heytap.nearx.uikit.widget.scrollview.NearHorizontalScrollView.onSizeChanged"
+   ]
+  },
+  {
+   "member": "android.widget.PopupWindow.setEnterTransition()",
+   "desc": "(Landroid/transition/Transition;)V",
+   "callers": [
+    "com.heytap.nearx.uikit.widget.poplist.NearPopupListWindow.<init>",
+    "com.heytap.nearx.uikit.widget.poplist.NearPopupWindow.initPopupWindow",
+    "com.heytap.nearx.uikit.widget.touchsearchview.NearTouchSearchView.initPopupWindow",
+    "androidx.appcompat.widget.MenuPopupWindow.setEnterTransition"
+   ]
+  },
+  {
+   "member": "android.widget.PopupWindow.setExitTransition()",
+   "desc": "(Landroid/transition/Transition;)V",
+   "callers": [
+    "com.heytap.nearx.uikit.widget.poplist.NearPopupListWindow.<init>",
+    "com.heytap.nearx.uikit.widget.poplist.NearPopupWindow.initPopupWindow",
+    "com.heytap.nearx.uikit.widget.touchsearchview.NearTouchSearchView.initPopupWindow",
+    "androidx.appcompat.widget.MenuPopupWindow.setExitTransition"
+   ]
+  },
+  {
+   "member": "dalvik.system.DexFile.loadDex()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;I)Ldalvik/system/DexFile;",
+   "callers": [
+    "com.volcengine.zeus.dex.a.a",
+    "com.volcengine.zeus.e.c.a",
+    "com.alibaba.android.arouter.utils.ClassUtils$1.run",
+    "com.bytedance.pangle.plugin.b.b"
+   ]
+  },
+  {
+   "member": "android.app.ApplicationExitInfo.getTimestamp()",
+   "desc": "()J",
+   "callers": [
+    "com.oplus.nearx.track.internal.autoevent.AppExitReasonHelper.a",
+    "com.oplus.nearx.track.internal.autoevent.AppExitReasonHelper.b",
+    "com.oplus.nearx.track.internal.autoevent.AppExitReasonHelper.c"
+   ]
+  },
+  {
+   "member": "android.content.ClipData.newIntent()",
+   "desc": "(Ljava/lang/CharSequence;Landroid/content/Intent;)Landroid/content/ClipData;",
+   "callers": [
+    "androidx.core.app.RemoteInput.addDataResultToIntent",
+    "androidx.core.app.RemoteInput.addResultsToIntent",
+    "androidx.core.app.RemoteInput.setResultsSource"
+   ]
+  },
+  {
+   "member": "android.graphics.RegionIterator.next()",
+   "desc": "(Landroid/graphics/Rect;)Z",
+   "callers": [
+    "androidx.core.graphics.RegionKt.forEach",
+    "androidx.core.graphics.RegionKt$iterator$1.<init>",
+    "androidx.core.graphics.RegionKt$iterator$1.next"
+   ]
+  },
+  {
+   "member": "android.graphics.drawable.Drawable.createFromXmlInner()",
+   "desc": "(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;",
+   "callers": [
+    "androidx.appcompat.graphics.drawable.StateListDrawable.inflateChildElements",
+    "androidx.appcompat.graphics.drawable.AnimatedStateListDrawableCompat.parseItem",
+    "androidx.appcompat.graphics.drawable.AnimatedStateListDrawableCompat.parseTransition"
+   ]
+  },
+  {
+   "member": "android.graphics.drawable.Drawable.createFromXmlInner()",
+   "desc": "(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;)Landroid/graphics/drawable/Drawable;",
+   "callers": [
+    "androidx.appcompat.graphics.drawable.StateListDrawable.inflateChildElements",
+    "androidx.appcompat.graphics.drawable.AnimatedStateListDrawableCompat.parseItem",
+    "androidx.appcompat.graphics.drawable.AnimatedStateListDrawableCompat.parseTransition"
+   ]
+  },
+  {
+   "member": "android.location.GpsStatus.getSatellites()",
+   "desc": "()Ljava/lang/Iterable;",
+   "callers": [
+    "androidx.core.location.GpsStatusWrapper.<init>",
+    "androidx.core.location.GpsStatusWrapper.getSatellite",
+    "androidx.core.location.GpsStatusWrapper.getSatelliteCount"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.getPropertyString()",
+   "desc": "(Ljava/lang/String;)Ljava/lang/String;",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.getPropertyString",
+    "com.hunantv.media.drm.MgtvDrmHelper.updateWidevineSupportMsg",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.getPropertyString"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.getProvisionRequest()",
+   "desc": "()Landroid/media/MediaDrm$ProvisionRequest;",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.getProvisionRequest",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doProvision",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.getProvisionRequest"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.provideProvisionResponse()",
+   "desc": "([B)V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.provideProvisionResponse",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession$4.onSuccess",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.provideProvisionResponse"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.setPropertyString()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.setPropertyString",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.forceWidevineL3",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.setPropertyString"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$ProvisionRequest.getData()",
+   "desc": "()[B",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.getProvisionRequest",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doProvision",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.getProvisionRequest"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser.seek()",
+   "desc": "(Landroid/media/MediaParser$SeekPoint;)V",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.onTruncatedSegmentParsed",
+    "com.oplus.tbl.exoplayer2.source.MediaParserExtractorAdapter.seek",
+    "com.oplus.tbl.exoplayer2.source.chunk.MediaParserChunkExtractor.maybeExecutePendingSeek"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser.setParameter()",
+   "desc": "(Ljava/lang/String;Ljava/lang/Object;)Landroid/media/MediaParser;",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.createMediaParserInstance",
+    "com.oplus.tbl.exoplayer2.source.MediaParserExtractorAdapter.<init>",
+    "com.oplus.tbl.exoplayer2.source.chunk.MediaParserChunkExtractor.<init>"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser$SeekMap.getSeekPoints()",
+   "desc": "(J)Landroid/util/Pair;",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.mediaparser.OutputConsumerAdapterV30.getSeekPoints",
+    "com.oplus.tbl.exoplayer2.source.mediaparser.OutputConsumerAdapterV30$SeekMapAdapter.getSeekPoints",
+    "com.oplus.tbl.exoplayer2.source.chunk.MediaParserChunkExtractor.maybeExecutePendingSeek"
+   ]
+  },
+  {
+   "member": "android.media.RemoteControlClient.setPlaybackState()",
+   "desc": "(I)V",
+   "callers": [
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase.setPlaybackState",
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase.setRccState",
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase.update"
+   ]
+  },
+  {
+   "member": "android.net.UrlQuerySanitizer.<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "com.platform.usercenter.uws.view.observer.UwsWebExtObserver.initDarkMode",
+    "com.heytap.uccreditlib.internal.CreditWebFragment$b.shouldOverrideUrlLoading",
+    "com.heytap.webpro.utils.WebProUrlWrapper.<init>"
+   ]
+  },
+  {
+   "member": "android.net.UrlQuerySanitizer.getValue()",
+   "desc": "(Ljava/lang/String;)Ljava/lang/String;",
+   "callers": [
+    "com.platform.usercenter.uws.view.observer.UwsWebExtObserver.initDarkMode",
+    "com.heytap.uccreditlib.internal.CreditWebFragment$b.shouldOverrideUrlLoading",
+    "com.heytap.webpro.utils.WebProUrlWrapper.d"
+   ]
+  },
+  {
+   "member": "android.net.http.SslError.getPrimaryError()",
+   "desc": "()I",
+   "callers": [
+    "com.tencent.connect.auth.a$a.onReceivedSslError",
+    "com.platform.usercenter.uws.view.web_client.UwsWebViewClient.onReceivedSslError",
+    "com.bykv.vk.openvk.core.widget.a.d.onReceivedSslError"
+   ]
+  },
+  {
+   "member": "android.opengl.GLDebugHelper.wrap()",
+   "desc": "(Ljavax/microedition/khronos/opengles/GL;ILjava/io/Writer;)Ljavax/microedition/khronos/opengles/GL;",
+   "callers": [
+    "com.opos.cmn.func.avp.apiimpl.widget.GLTextureView$h.c",
+    "com.hunantv.media.alpha.MgtvGLSurfaceView$EglHelper.createGL",
+    "com.hunantv.media.alpha.MgtvGLTextureView$EglHelper.createGL"
+   ]
+  },
+  {
+   "member": "android.renderscript.RenderScript.setMessageHandler()",
+   "desc": "(Landroid/renderscript/RenderScript$RSMessageHandler;)V",
+   "callers": [
+    "v.o.k0.y0.e.i.x0",
+    "v.r.a.b.b.a",
+    "g0.a.a.a.k.b.a"
+   ]
+  },
+  {
+   "member": "android.telephony.TelephonyManager.getMeid()",
+   "desc": "(I)Ljava/lang/String;",
+   "callers": [
+    "v.o.b.d.h.b",
+    "v.o.b.d.h.c",
+    "com.opos.cmn.an.client.id.ClientIdTool.getDeviceId"
+   ]
+  },
+  {
+   "member": "android.telephony.cdma.CdmaCellLocation.getBaseStationId()",
+   "desc": "()I",
+   "callers": [
+    "com.qq.e.comm.managers.status.DeviceStatus.getLacAndCeilId",
+    "com.heytap.browser.tools.util.NetworkUtils.getCellInfo",
+    "j.u.q"
+   ]
+  },
+  {
+   "member": "android.telephony.cdma.CdmaCellLocation.getNetworkId()",
+   "desc": "()I",
+   "callers": [
+    "com.qq.e.comm.managers.status.DeviceStatus.getLacAndCeilId",
+    "com.heytap.browser.tools.util.NetworkUtils.getCellInfo",
+    "j.u.r"
+   ]
+  },
+  {
+   "member": "android.telephony.gsm.GsmCellLocation.getCid()",
+   "desc": "()I",
+   "callers": [
+    "com.qq.e.comm.managers.status.DeviceStatus.getLacAndCeilId",
+    "com.heytap.browser.tools.util.NetworkUtils.getCellInfo",
+    "j.u.q"
+   ]
+  },
+  {
+   "member": "android.telephony.gsm.GsmCellLocation.getLac()",
+   "desc": "()I",
+   "callers": [
+    "com.qq.e.comm.managers.status.DeviceStatus.getLacAndCeilId",
+    "com.heytap.browser.tools.util.NetworkUtils.getCellInfo",
+    "j.u.r"
+   ]
+  },
+  {
+   "member": "android.view.PixelCopy.request()",
+   "desc": "(Landroid/view/SurfaceView;Landroid/graphics/Bitmap;Landroid/view/PixelCopy$OnPixelCopyFinishedListener;Landroid/os/Handler;)V",
+   "callers": [
+    "com.opos.mobad.r.a.a.n",
+    "com.opos.mobad.r.a.b.m",
+    "com.hunantv.media.player.utils.SurfaceViewUtil.getSnapshot"
+   ]
+  },
+  {
+   "member": "android.webkit.WebSettings.setGeolocationDatabasePath()",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "com.mgtv.webview.BaseWebView.q",
+    "com.mgadplus.brower.BaseWebView.r",
+    "com.doman.core.ig.manager.c$c$a.run"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onUnhandledKeyEvent()",
+   "desc": "(Landroid/webkit/WebView;Landroid/view/KeyEvent;)V",
+   "callers": [
+    "com.opos.cmn.biz.web.core.apiimpl.widget.a$4.onUnhandledKeyEvent",
+    "com.opos.cmn.biz.webview.widget.d$4.onUnhandledKeyEvent",
+    "com.opos.ca.ui.web.web.d.onUnhandledKeyEvent"
+   ]
+  },
+  {
+   "member": "android.widget.AdapterViewAnimator.getDisplayedChild()",
+   "desc": "()I",
+   "callers": [
+    "com.heytap.vip.widget.BaseVipView.a",
+    "com.heytap.vip.widget.bottomview.PlateBottomView$b.onClick",
+    "com.heytap.vip.widget.bottomview.PlateBottomView$a.onLayoutChange"
+   ]
+  },
+  {
+   "member": "android.widget.AdapterViewFlipper.isFlipping()",
+   "desc": "()Z",
+   "callers": [
+    "com.heytap.vip.widget.HeyTapAccountInfoView.startRemindFlipper",
+    "com.heytap.vip.widget.HeyTapAccountInfoView.stopRemindFlipper",
+    "com.heytap.vip.widget.bottomview.PlateBottomView.setData"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.getShadowColor()",
+   "desc": "()I",
+   "callers": [
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowDx",
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowDy",
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowRadius"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.getShadowDx()",
+   "desc": "()F",
+   "callers": [
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowColor",
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowDy",
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowRadius"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.getShadowDy()",
+   "desc": "()F",
+   "callers": [
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowColor",
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowDx",
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowRadius"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.getShadowRadius()",
+   "desc": "()F",
+   "callers": [
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowColor",
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowDx",
+    "androidx.databinding.adapters.TextViewBindingAdapter.setShadowDy"
+   ]
+  },
+  {
+   "member": "android.widget.Toast.getYOffset()",
+   "desc": "()I",
+   "callers": [
+    "b.e0.i",
+    "com.opos.ca.ui.common.view.FeedToast.showToast",
+    "com.opos.ca.acs.core.utils.a.a"
+   ]
+  },
+  {
+   "member": "dalvik.system.DexFile.<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "com.alibaba.android.arouter.utils.ClassUtils$1.run",
+    "com.hpplay.component.modulelinker.patch.c.a",
+    "com.hpplay.component.modulelinker.b.a"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityServiceInfo.getId()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "ms.bd.c.Pgl.b0.a",
+    "com.hpplay.sdk.source.api.LelinkAccessibilityService.isServiceStart"
+   ]
+  },
+  {
+   "member": "android.animation.PropertyValuesHolder.ofKeyframe()",
+   "desc": "(Landroid/util/Property;[Landroid/animation/Keyframe;)Landroid/animation/PropertyValuesHolder;",
+   "callers": [
+    "com.heytap.nearx.uikit.widget.navigation.BottomNavigationItemView.initializeAnim",
+    "com.heytap.nearx.uikit.internal.widget.navigation.BottomNavigationItemView.initializeAnim"
+   ]
+  },
+  {
+   "member": "android.app.ActivityManager.getProcessesInErrorState()",
+   "desc": "()Ljava/util/List;",
+   "callers": [
+    "v.f.b.a.i$b.b",
+    "v.e.a.o.a.b"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.getTargetFragment()",
+   "desc": "()Landroid/app/Fragment;",
+   "callers": [
+    "androidx.preference.PreferenceDialogFragment.getPreference",
+    "androidx.preference.PreferenceDialogFragment.onCreate"
+   ]
+  },
+  {
+   "member": "android.app.Notification$Builder.setLocusId()",
+   "desc": "(Landroid/content/LocusId;)Landroid/app/Notification$Builder;",
+   "callers": [
+    "com.heytap.msp.push.notification.PushNotification$Builder.setLocusId",
+    "androidx.core.app.NotificationCompatBuilder.<init>"
+   ]
+  },
+  {
+   "member": "android.app.Presentation.<init>",
+   "desc": "(Landroid/content/Context;Landroid/view/Display;)V",
+   "callers": [
+    "com.hpplay.sdk.source.api.LelinkPresentation.<init>",
+    "com.hpplay.sdk.source.exscreen.ExternalScreen.<init>"
+   ]
+  },
+  {
+   "member": "android.app.Presentation.<init>",
+   "desc": "(Landroid/content/Context;Landroid/view/Display;I)V",
+   "callers": [
+    "com.hpplay.sdk.source.api.LelinkPresentation.<init>",
+    "com.hpplay.sdk.source.exscreen.ExternalScreen.<init>"
+   ]
+  },
+  {
+   "member": "android.app.Presentation.onDisplayRemoved()",
+   "desc": "()V",
+   "callers": [
+    "com.hpplay.sdk.source.api.LelinkPresentation.onDisplayRemoved",
+    "com.hpplay.sdk.source.exscreen.ExternalScreen.onDisplayRemoved"
+   ]
+  },
+  {
+   "member": "android.app.SharedElementCallback$OnSharedElementsReadyListener.onSharedElementsReady()",
+   "desc": "()V",
+   "callers": [
+    "com.hpplay.sdk.source.permission.ActivityCompatApi23$SharedElementCallbackImpl$1.onSharedElementsReady",
+    "androidx.core.app.ActivityCompat$SharedElementCallback21Impl$1.onSharedElementsReady"
+   ]
+  },
+  {
+   "member": "android.app.usage.NetworkStats$Bucket.getRxBytes()",
+   "desc": "()J",
+   "callers": [
+    "v.x.f.a.x.a.a",
+    "v.x.f.a.x.a.c"
+   ]
+  },
+  {
+   "member": "android.app.usage.NetworkStats$Bucket.getTxBytes()",
+   "desc": "()J",
+   "callers": [
+    "v.x.f.a.x.a.a",
+    "v.x.f.a.x.a.c"
+   ]
+  },
+  {
+   "member": "android.content.ContentProvider.dump()",
+   "desc": "(Ljava/io/FileDescriptor;Ljava/io/PrintWriter;[Ljava/lang/String;)V",
+   "callers": [
+    "com.oplus.epona.ipc.remote.DispatcherProvider.dump",
+    "com.oplus.epona.internal.EponaProvider.dump"
+   ]
+  },
+  {
+   "member": "android.content.ContentResolver.delete()",
+   "desc": "(Landroid/net/Uri;Landroid/os/Bundle;)I",
+   "callers": [
+    "v.f.d.m.a.b",
+    "com.volcengine.zeus.provider.a.a"
+   ]
+  },
+  {
+   "member": "android.content.ContentResolver.insert()",
+   "desc": "(Landroid/net/Uri;Landroid/content/ContentValues;Landroid/os/Bundle;)Landroid/net/Uri;",
+   "callers": [
+    "v.f.d.m.a.g",
+    "com.volcengine.zeus.provider.a.a"
+   ]
+  },
+  {
+   "member": "android.content.ContentResolver.update()",
+   "desc": "(Landroid/net/Uri;Landroid/content/ContentValues;Landroid/os/Bundle;)I",
+   "callers": [
+    "v.f.d.m.a.n",
+    "com.volcengine.zeus.provider.a.b"
+   ]
+  },
+  {
+   "member": "android.content.Context.checkCallingOrSelfUriPermission()",
+   "desc": "(Landroid/net/Uri;I)I",
+   "callers": [
+    "androidx.documentfile.provider.DocumentsContractApi19.canRead",
+    "androidx.documentfile.provider.DocumentsContractApi19.canWrite"
+   ]
+  },
+  {
+   "member": "android.content.ContextWrapper.startIntentSender()",
+   "desc": "(Landroid/content/IntentSender;Landroid/content/Intent;III)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.PluginApplicationWrapper.startIntentSender",
+    "com.bytedance.pangle.wrapper.PluginApplicationWrapper.startIntentSender"
+   ]
+  },
+  {
+   "member": "android.content.ContextWrapper.startIntentSender()",
+   "desc": "(Landroid/content/IntentSender;Landroid/content/Intent;IIILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.wrapper.PluginApplicationWrapper.startIntentSender",
+    "com.bytedance.pangle.wrapper.PluginApplicationWrapper.startIntentSender"
+   ]
+  },
+  {
+   "member": "android.content.Intent.fillIn()",
+   "desc": "(Landroid/content/Intent;I)I",
+   "callers": [
+    "com.heytap.yoli.utils.Utils.filterIntent",
+    "com.heytap.custom.common_tools.utils.Utils.filterIntent"
+   ]
+  },
+  {
+   "member": "android.content.pm.ApplicationInfo.<init>",
+   "desc": "(Landroid/content/pm/ApplicationInfo;)V",
+   "callers": [
+    "com.volcengine.zeus.plugin.c.a",
+    "com.bytedance.pangle.plugin.c.c"
+   ]
+  },
+  {
+   "member": "android.content.pm.ComponentInfo.getIconResource()",
+   "desc": "()I",
+   "callers": [
+    "v.o.k0.y0.e.i.h0",
+    "androidx.appcompat.widget.SuggestionsAdapter.getActivityIcon"
+   ]
+  },
+  {
+   "member": "android.content.pm.PackageManager.setApplicationEnabledSetting()",
+   "desc": "(Ljava/lang/String;II)V",
+   "callers": [
+    "v.x.f.c.i.l.H",
+    "com.oplus.video.ui.AppServiceDisableGuideDialog.g"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.getMovie()",
+   "desc": "(I)Landroid/graphics/Movie;",
+   "callers": [
+    "com.volcengine.zeus.res.PluginResources.getMovie",
+    "androidx.appcompat.widget.ResourcesWrapper.getMovie"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.getValue()",
+   "desc": "(Ljava/lang/String;Landroid/util/TypedValue;Z)V",
+   "callers": [
+    "com.volcengine.zeus.res.PluginResources.getValue",
+    "androidx.appcompat.widget.ResourcesWrapper.getValue"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.getValueForDensity()",
+   "desc": "(IILandroid/util/TypedValue;Z)V",
+   "callers": [
+    "com.volcengine.zeus.res.PluginResources.getValueForDensity",
+    "androidx.appcompat.widget.ResourcesWrapper.getValueForDensity"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.parseBundleExtra()",
+   "desc": "(Ljava/lang/String;Landroid/util/AttributeSet;Landroid/os/Bundle;)V",
+   "callers": [
+    "androidx.preference.PreferenceInflater.rInflate",
+    "androidx.appcompat.widget.ResourcesWrapper.parseBundleExtra"
+   ]
+  },
+  {
+   "member": "android.graphics.Bitmap.getNinePatchChunk()",
+   "desc": "()[B",
+   "callers": [
+    "com.opos.cmn.an.io.assets.AssetsTool.getDrawable",
+    "com.tencent.connect.auth.AuthAgent$b.a"
+   ]
+  },
+  {
+   "member": "android.graphics.Bitmap.wrapHardwareBuffer()",
+   "desc": "(Landroid/hardware/HardwareBuffer;Landroid/graphics/ColorSpace;)Landroid/graphics/Bitmap;",
+   "callers": [
+    "v.x.f.i0.b.b",
+    "v.x.f.i0.b.c"
+   ]
+  },
+  {
+   "member": "android.graphics.Color.convert()",
+   "desc": "(Landroid/graphics/ColorSpace;)Landroid/graphics/Color;",
+   "callers": [
+    "androidx.core.graphics.ColorUtils.compositeColors",
+    "androidx.core.graphics.ColorKt.convertTo"
+   ]
+  },
+  {
+   "member": "android.graphics.Paint.isElegantTextHeight()",
+   "desc": "()Z",
+   "callers": [
+    "androidx.core.text.PrecomputedTextCompat$Params.hashCode",
+    "androidx.core.text.PrecomputedTextCompat$Params.toString"
+   ]
+  },
+  {
+   "member": "android.graphics.RegionIterator.<init>",
+   "desc": "(Landroid/graphics/Region;)V",
+   "callers": [
+    "androidx.core.graphics.RegionKt.forEach",
+    "androidx.core.graphics.RegionKt$iterator$1.<init>"
+   ]
+  },
+  {
+   "member": "android.graphics.drawable.LayerDrawable.setPadding()",
+   "desc": "(IIII)V",
+   "callers": [
+    "com.heytap.nearx.uikit.utils.NearPressRippleDrawable.initPadding",
+    "com.heytap.nearx.uikit.utils.NearTextPressRippleDrawable.initPadding"
+   ]
+  },
+  {
+   "member": "android.graphics.drawable.NinePatchDrawable.<init>",
+   "desc": "(Landroid/graphics/Bitmap;[BLandroid/graphics/Rect;Ljava/lang/String;)V",
+   "callers": [
+    "com.opos.cmn.an.io.assets.AssetsTool.getDrawable",
+    "com.tencent.connect.auth.AuthAgent$b.a"
+   ]
+  },
+  {
+   "member": "android.inputmethodservice.Keyboard.<init>",
+   "desc": "(Landroid/content/Context;I)V",
+   "callers": [
+    "com.heytap.yoli.youth_mode.view.KeyboardWindow.f",
+    "com.heytap.yoli.youth_mode.view.CustomKeyboardView.a"
+   ]
+  },
+  {
+   "member": "android.inputmethodservice.Keyboard.getKeys()",
+   "desc": "()Ljava/util/List;",
+   "callers": [
+    "com.heytap.yoli.youth_mode.view.KeyboardWindow.d",
+    "com.heytap.yoli.youth_mode.view.CustomKeyboardView.onDraw"
+   ]
+  },
+  {
+   "member": "android.inputmethodservice.KeyboardView.setKeyboard()",
+   "desc": "(Landroid/inputmethodservice/Keyboard;)V",
+   "callers": [
+    "com.heytap.yoli.youth_mode.view.KeyboardWindow.f",
+    "com.heytap.yoli.youth_mode.view.CustomKeyboardView.a"
+   ]
+  },
+  {
+   "member": "android.inputmethodservice.KeyboardView.setPreviewEnabled()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.heytap.yoli.youth_mode.view.KeyboardWindow.f",
+    "com.heytap.yoli.youth_mode.view.CustomKeyboardView.a"
+   ]
+  },
+  {
+   "member": "android.location.GpsSatellite.getPrn()",
+   "desc": "()I",
+   "callers": [
+    "androidx.core.location.GpsStatusWrapper.getConstellationType",
+    "androidx.core.location.GpsStatusWrapper.getSvid"
+   ]
+  },
+  {
+   "member": "android.media.MediaCodec$CryptoInfo$Pattern.set()",
+   "desc": "(II)V",
+   "callers": [
+    "com.opos.exoplayer.core.decoder.CryptoInfo$a.a",
+    "com.oplus.tbl.exoplayer2.decoder.CryptoInfo$PatternHolderV24.set"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.getPropertyByteArray()",
+   "desc": "(Ljava/lang/String;)[B",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.getPropertyByteArray",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.getPropertyByteArray"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.queryKeyStatus()",
+   "desc": "([B)Ljava/util/HashMap;",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.queryKeyStatus",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.queryKeyStatus"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.restoreKeys()",
+   "desc": "([B[B)V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.restoreKeys",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.restoreKeys"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.setOnEventListener()",
+   "desc": "(Landroid/media/MediaDrm$OnEventListener;)V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.setOnEventListener",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.setOnEventListener"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.setOnKeyStatusChangeListener()",
+   "desc": "(Landroid/media/MediaDrm$OnKeyStatusChangeListener;Landroid/os/Handler;)V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.setOnKeyStatusChangeListener",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.setOnKeyStatusChangeListener"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.setPropertyByteArray()",
+   "desc": "(Ljava/lang/String;[B)V",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.setPropertyByteArray",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.setPropertyByteArray"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$KeyRequest.getDefaultUrl()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.getKeyRequest",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.getKeyRequest"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$KeyStatus.getKeyId()",
+   "desc": "()[B",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm$2.onKeyStatusChange",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.e"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$KeyStatus.getStatusCode()",
+   "desc": "()I",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm$2.onKeyStatusChange",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.e"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$ProvisionRequest.getDefaultUrl()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.opos.exoplayer.core.drm.FrameworkMediaDrm.getProvisionRequest",
+    "com.oplus.tbl.exoplayer2.drm.FrameworkMediaDrm.getProvisionRequest"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser.create()",
+   "desc": "(Landroid/media/MediaParser$OutputConsumer;[Ljava/lang/String;)Landroid/media/MediaParser;",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.createMediaParserInstance",
+    "com.oplus.tbl.exoplayer2.source.MediaParserExtractorAdapter.<init>"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser.createByName()",
+   "desc": "(Ljava/lang/String;Landroid/media/MediaParser$OutputConsumer;)Landroid/media/MediaParser;",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.hls.MediaParserHlsMediaChunkExtractor.createMediaParserInstance",
+    "com.oplus.tbl.exoplayer2.source.chunk.MediaParserChunkExtractor.<init>"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser.release()",
+   "desc": "()V",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.MediaParserExtractorAdapter.release",
+    "com.oplus.tbl.exoplayer2.source.chunk.MediaParserChunkExtractor.release"
+   ]
+  },
+  {
+   "member": "android.media.MediaParser$SeekMap.getDurationMicros()",
+   "desc": "()J",
+   "callers": [
+    "com.oplus.tbl.exoplayer2.source.mediaparser.OutputConsumerAdapterV30.onSeekMapFound",
+    "com.oplus.tbl.exoplayer2.source.mediaparser.OutputConsumerAdapterV30$SeekMapAdapter.getDurationUs"
+   ]
+  },
+  {
+   "member": "android.media.RemoteControlClient$MetadataEditor.putLong()",
+   "desc": "(IJ)Landroid/media/RemoteControlClient$MetadataEditor;",
+   "callers": [
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase.buildRccMetadata",
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplApi19.buildRccMetadata"
+   ]
+  },
+  {
+   "member": "android.net.ConnectivityManager.getBackgroundDataSetting()",
+   "desc": "()Z",
+   "callers": [
+    "com.doman.core.ig.proxy.MqttService.onStartCommand",
+    "com.doman.core.ig.proxy.MqttService$a.onReceive"
+   ]
+  },
+  {
+   "member": "android.net.LocalServerSocket.<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "com.mgtv.data.aphone.core.i.b.d.d",
+    "com.hunantv.imgo.log.b.d.d"
+   ]
+  },
+  {
+   "member": "android.net.LocalServerSocket.accept()",
+   "desc": "()Landroid/net/LocalSocket;",
+   "callers": [
+    "com.mgtv.data.aphone.core.i.b.d$a.run",
+    "com.hunantv.imgo.log.b.d$a.run"
+   ]
+  },
+  {
+   "member": "android.net.LocalSocket.connect()",
+   "desc": "(Landroid/net/LocalSocketAddress;)V",
+   "callers": [
+    "com.mgtv.data.aphone.core.i.a$a.d",
+    "com.hunantv.imgo.log.a.a$a.d"
+   ]
+  },
+  {
+   "member": "android.net.LocalSocketAddress.<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "com.mgtv.data.aphone.core.i.a$a.d",
+    "com.hunantv.imgo.log.a.a$a.d"
+   ]
+  },
+  {
+   "member": "android.security.KeyPairGeneratorSpec$Builder.<init>",
+   "desc": "(Landroid/content/Context;)V",
+   "callers": [
+    "com.tencent.open.utils.a.a",
+    "com.heytap.nearx.track.encrypt.HeytapKeyStore.initKeyStore"
+   ]
+  },
+  {
+   "member": "android.security.KeyPairGeneratorSpec$Builder.build()",
+   "desc": "()Landroid/security/KeyPairGeneratorSpec;",
+   "callers": [
+    "com.tencent.open.utils.a.a",
+    "com.heytap.nearx.track.encrypt.HeytapKeyStore.initKeyStore"
+   ]
+  },
+  {
+   "member": "android.security.KeyPairGeneratorSpec$Builder.setAlias()",
+   "desc": "(Ljava/lang/String;)Landroid/security/KeyPairGeneratorSpec$Builder;",
+   "callers": [
+    "com.tencent.open.utils.a.a",
+    "com.heytap.nearx.track.encrypt.HeytapKeyStore.initKeyStore"
+   ]
+  },
+  {
+   "member": "android.security.KeyPairGeneratorSpec$Builder.setEndDate()",
+   "desc": "(Ljava/util/Date;)Landroid/security/KeyPairGeneratorSpec$Builder;",
+   "callers": [
+    "com.tencent.open.utils.a.a",
+    "com.heytap.nearx.track.encrypt.HeytapKeyStore.initKeyStore"
+   ]
+  },
+  {
+   "member": "android.security.KeyPairGeneratorSpec$Builder.setSerialNumber()",
+   "desc": "(Ljava/math/BigInteger;)Landroid/security/KeyPairGeneratorSpec$Builder;",
+   "callers": [
+    "com.tencent.open.utils.a.a",
+    "com.heytap.nearx.track.encrypt.HeytapKeyStore.initKeyStore"
+   ]
+  },
+  {
+   "member": "android.security.KeyPairGeneratorSpec$Builder.setStartDate()",
+   "desc": "(Ljava/util/Date;)Landroid/security/KeyPairGeneratorSpec$Builder;",
+   "callers": [
+    "com.tencent.open.utils.a.a",
+    "com.heytap.nearx.track.encrypt.HeytapKeyStore.initKeyStore"
+   ]
+  },
+  {
+   "member": "android.security.KeyPairGeneratorSpec$Builder.setSubject()",
+   "desc": "(Ljavax/security/auth/x500/X500Principal;)Landroid/security/KeyPairGeneratorSpec$Builder;",
+   "callers": [
+    "com.tencent.open.utils.a.a",
+    "com.heytap.nearx.track.encrypt.HeytapKeyStore.initKeyStore"
+   ]
+  },
+  {
+   "member": "android.service.media.MediaBrowserService$Result.detach()",
+   "desc": "()V",
+   "callers": [
+    "androidx.media.MediaBrowserServiceCompatApi26$ResultWrapper.detach",
+    "androidx.media.MediaBrowserServiceCompatApi21$ResultWrapper.detach"
+   ]
+  },
+  {
+   "member": "android.service.media.MediaBrowserService$Result.sendResult()",
+   "desc": "(Ljava/lang/Object;)V",
+   "callers": [
+    "androidx.media.MediaBrowserServiceCompatApi26$ResultWrapper.sendResult",
+    "androidx.media.MediaBrowserServiceCompatApi21$ResultWrapper.sendResult"
+   ]
+  },
+  {
+   "member": "android.system.Os.mmap()",
+   "desc": "(JJIILjava/io/FileDescriptor;J)J",
+   "callers": [
+    "v.f.d.g.j.a",
+    "com.volcengine.zeus.g.l.a"
+   ]
+  },
+  {
+   "member": "android.system.Os.munmap()",
+   "desc": "(JJ)V",
+   "callers": [
+    "v.f.d.g.j.a",
+    "com.volcengine.zeus.g.l.a"
+   ]
+  },
+  {
+   "member": "android.telephony.PhoneStateListener.onSignalStrengthsChanged()",
+   "desc": "(Landroid/telephony/SignalStrength;)V",
+   "callers": [
+    "v.o.k0.q0.c$a.onSignalStrengthsChanged",
+    "j.u$b.onSignalStrengthsChanged"
+   ]
+  },
+  {
+   "member": "android.telephony.SignalStrength.getGsmSignalStrength()",
+   "desc": "()I",
+   "callers": [
+    "v.o.k0.q0.c$a.onSignalStrengthsChanged",
+    "j.u$b.onSignalStrengthsChanged"
+   ]
+  },
+  {
+   "member": "android.telephony.SubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex()",
+   "desc": "(I)Landroid/telephony/SubscriptionInfo;",
+   "callers": [
+    "v.x.f.e0.v.c",
+    "com.heytap.browser.tools.util.NetworkUtils.getSoftSimDisplayName"
+   ]
+  },
+  {
+   "member": "android.view.Display.getHdrCapabilities()",
+   "desc": "()Landroid/view/Display$HdrCapabilities;",
+   "callers": [
+    "com.hunantv.media.global.MgtvPlayerCapabilities.fillScreenInfo",
+    "com.hunantv.media.player.helper.MediaCodecHelp.getScreenPerformance"
+   ]
+  },
+  {
+   "member": "android.view.Display$HdrCapabilities.getSupportedHdrTypes()",
+   "desc": "()[I",
+   "callers": [
+    "com.hunantv.media.global.MgtvPlayerCapabilities.fillScreenInfo",
+    "com.hunantv.media.player.helper.MediaCodecHelp.getScreenPerformance"
+   ]
+  },
+  {
+   "member": "android.view.DisplayCutout.<init>",
+   "desc": "(Landroid/graphics/Rect;Ljava/util/List;)V",
+   "callers": [
+    "androidx.core.view.DisplayCutoutCompat.<init>",
+    "androidx.core.view.DisplayCutoutCompat.constructDisplayCutout"
+   ]
+  },
+  {
+   "member": "android.view.KeyEvent.getKeyData()",
+   "desc": "(Landroid/view/KeyCharacterMap$KeyData;)Z",
+   "callers": [
+    "androidx.appcompat.view.menu.MenuBuilder.findItemWithShortcutForKey",
+    "androidx.appcompat.view.menu.MenuBuilder.findItemsWithShortcutForKey"
+   ]
+  },
+  {
+   "member": "android.view.View.buildDrawingCache()",
+   "desc": "(Z)V",
+   "callers": [
+    "v.x.i.h$e.b",
+    "com.airbnb.lottie.LottieAnimationView.buildDrawingCache"
+   ]
+  },
+  {
+   "member": "android.view.View.dispatchStartTemporaryDetach()",
+   "desc": "()V",
+   "callers": [
+    "com.heytap.nearx.uikit.widget.edittext.NearEditText.dispatchStartTemporaryDetach",
+    "androidx.core.view.ViewCompat.dispatchStartTemporaryDetach"
+   ]
+  },
+  {
+   "member": "android.view.View.getTouchDelegate()",
+   "desc": "()Landroid/view/TouchDelegate;",
+   "callers": [
+    "v.o.k0.b0.e.k.h",
+    "v.o.k0.b0.e.k.j"
+   ]
+  },
+  {
+   "member": "android.view.View.setAnimationMatrix()",
+   "desc": "(Landroid/graphics/Matrix;)V",
+   "callers": [
+    "androidx.transition.ViewUtilsApi21.setAnimationMatrix",
+    "androidx.transition.ViewUtilsApi29.setAnimationMatrix"
+   ]
+  },
+  {
+   "member": "android.view.View.setWillNotCacheDrawing()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.platform.usercenter.tools.ui.ScreenUtils.screenShot",
+    "com.heytap.yoli.utils.image.ScreenUtils.screenShot"
+   ]
+  },
+  {
+   "member": "android.view.View.startActionMode()",
+   "desc": "(Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode;",
+   "callers": [
+    "com.heytap.mid_kit.common.widget.NestedSupportWebView.startActionMode",
+    "com.heytap.nearx.uikit.widget.edittext.NearEditText.startActionMode"
+   ]
+  },
+  {
+   "member": "android.view.View.startActionMode()",
+   "desc": "(Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;",
+   "callers": [
+    "com.heytap.mid_kit.common.widget.NestedSupportWebView.startActionMode",
+    "com.heytap.nearx.uikit.widget.edittext.NearEditText.startActionMode"
+   ]
+  },
+  {
+   "member": "android.view.Window.removeOnFrameMetricsAvailableListener()",
+   "desc": "(Landroid/view/Window$OnFrameMetricsAvailableListener;)V",
+   "callers": [
+    "androidx.core.app.FrameMetricsAggregator$FrameMetricsApi24Impl.remove",
+    "androidx.core.app.FrameMetricsAggregator$FrameMetricsApi24Impl.stop"
+   ]
+  },
+  {
+   "member": "android.webkit.WebSettings.setLightTouchEnabled()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.mgtv.webview.BaseWebView.a",
+    "com.mgadplus.brower.BaseWebView.a"
+   ]
+  },
+  {
+   "member": "android.webkit.WebView.setPictureListener()",
+   "desc": "(Landroid/webkit/WebView$PictureListener;)V",
+   "callers": [
+    "com.androidquery.util.WebImage$a.onNewPicture",
+    "com.androidquery.util.WebImage.c"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onRenderProcessGone()",
+   "desc": "(Landroid/webkit/WebView;Landroid/webkit/RenderProcessGoneDetail;)Z",
+   "callers": [
+    "com.opos.cmn.biz.web.core.apiimpl.widget.a$4.onRenderProcessGone",
+    "com.bykv.vk.openvk.core.widget.a.d.onRenderProcessGone"
+   ]
+  },
+  {
+   "member": "android.widget.AdapterViewAnimator.setInAnimation()",
+   "desc": "(Landroid/content/Context;I)V",
+   "callers": [
+    "com.heytap.vip.widget.HeyTapAccountInfoView.setRemindFlipperAnimation",
+    "com.heytap.vip.widget.bottomview.PlateBottomView.setAnimation"
+   ]
+  },
+  {
+   "member": "android.widget.AdapterViewAnimator.setOutAnimation()",
+   "desc": "(Landroid/content/Context;I)V",
+   "callers": [
+    "com.heytap.vip.widget.HeyTapAccountInfoView.setRemindFlipperAnimation",
+    "com.heytap.vip.widget.bottomview.PlateBottomView.setAnimation"
+   ]
+  },
+  {
+   "member": "android.widget.AdapterViewFlipper.setFlipInterval()",
+   "desc": "(I)V",
+   "callers": [
+    "com.heytap.vip.widget.HeyTapAccountInfoView.initRemindFlipper",
+    "com.heytap.vip.widget.bottomview.PlateBottomView.setFlipInterval"
+   ]
+  },
+  {
+   "member": "android.widget.AdapterViewFlipper.startFlipping()",
+   "desc": "()V",
+   "callers": [
+    "com.heytap.vip.widget.HeyTapAccountInfoView.startRemindFlipper",
+    "com.heytap.vip.widget.bottomview.PlateBottomView.setData"
+   ]
+  },
+  {
+   "member": "android.widget.AdapterViewFlipper.stopFlipping()",
+   "desc": "()V",
+   "callers": [
+    "com.heytap.vip.widget.HeyTapAccountInfoView.stopRemindFlipper",
+    "com.heytap.vip.widget.bottomview.PlateBottomView.setData"
+   ]
+  },
+  {
+   "member": "android.widget.ImageView.animateTransform()",
+   "desc": "(Landroid/graphics/Matrix;)V",
+   "callers": [
+    "androidx.transition.ImageViewUtils.animateTransform",
+    "androidx.transition.ImageViewUtils.hiddenAnimateTransform"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.getTextClassifier()",
+   "desc": "()Landroid/view/textclassifier/TextClassifier;",
+   "callers": [
+    "androidx.appcompat.widget.AppCompatEditText.getTextClassifier",
+    "androidx.appcompat.widget.AppCompatTextView.getTextClassifier"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.setTextClassifier()",
+   "desc": "(Landroid/view/textclassifier/TextClassifier;)V",
+   "callers": [
+    "androidx.appcompat.widget.AppCompatEditText.setTextClassifier",
+    "androidx.appcompat.widget.AppCompatTextView.setTextClassifier"
+   ]
+  },
+  {
+   "member": "android.widget.Toast.getXOffset()",
+   "desc": "()I",
+   "callers": [
+    "com.opos.ca.ui.common.view.FeedToast.onModeChange",
+    "com.opos.ca.acs.core.utils.a.a"
+   ]
+  },
+  {
+   "member": "dalvik.system.DexFile.close()",
+   "desc": "()V",
+   "callers": [
+    "com.alibaba.android.arouter.utils.ClassUtils$1.run",
+    "com.bytedance.pangle.plugin.b.b"
+   ]
+  },
+  {
+   "member": "dalvik.system.DexFile.entries()",
+   "desc": "()Ljava/util/Enumeration;",
+   "callers": [
+    "com.alibaba.android.arouter.utils.ClassUtils$1.run",
+    "com.hpplay.component.modulelinker.b.a"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityService.dispatchGesture()",
+   "desc": "(Landroid/accessibilityservice/GestureDescription;Landroid/accessibilityservice/AccessibilityService$GestureResultCallback;Landroid/os/Handler;)Z",
+   "callers": [
+    "com.hpplay.sdk.source.api.LelinkAccessibilityService.gestureOnScreen"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityService.onServiceConnected()",
+   "desc": "()V",
+   "callers": [
+    "com.hpplay.sdk.source.api.LelinkAccessibilityService.onServiceConnected"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityServiceInfo.getCanRetrieveWindowContent()",
+   "desc": "()Z",
+   "callers": [
+    "androidx.core.accessibilityservice.AccessibilityServiceInfoCompat.getCapabilities"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityServiceInfo.getCapabilities()",
+   "desc": "()I",
+   "callers": [
+    "androidx.core.accessibilityservice.AccessibilityServiceInfoCompat.getCapabilities"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityServiceInfo.getDescription()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "androidx.core.accessibilityservice.AccessibilityServiceInfoCompat.loadDescription"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityServiceInfo.loadDescription()",
+   "desc": "(Landroid/content/pm/PackageManager;)Ljava/lang/String;",
+   "callers": [
+    "androidx.core.accessibilityservice.AccessibilityServiceInfoCompat.loadDescription"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.GestureDescription$Builder.addStroke()",
+   "desc": "(Landroid/accessibilityservice/GestureDescription$StrokeDescription;)Landroid/accessibilityservice/GestureDescription$Builder;",
+   "callers": [
+    "com.hpplay.sdk.source.api.LelinkAccessibilityService.gestureOnScreen"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.GestureDescription$Builder.build()",
+   "desc": "()Landroid/accessibilityservice/GestureDescription;",
+   "callers": [
+    "com.hpplay.sdk.source.api.LelinkAccessibilityService.gestureOnScreen"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.GestureDescription$StrokeDescription.<init>",
+   "desc": "(Landroid/graphics/Path;JJ)V",
+   "callers": [
+    "com.hpplay.sdk.source.api.LelinkAccessibilityService.gestureOnScreen"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getMediaController()",
+   "desc": "()Landroid/media/session/MediaController;",
+   "callers": [
+    "android.support.v4.media.session.MediaControllerCompatApi21.getMediaController"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setMediaController()",
+   "desc": "(Landroid/media/session/MediaController;)V",
+   "callers": [
+    "android.support.v4.media.session.MediaControllerCompatApi21.setMediaController"
+   ]
+  },
+  {
+   "member": "android.app.ActivityManager.getLauncherLargeIconDensity()",
+   "desc": "()I",
+   "callers": [
+    "v.o.k0.y0.e.i.g0"
+   ]
+  },
+  {
+   "member": "android.app.ActivityManager.getLauncherLargeIconSize()",
+   "desc": "()I",
+   "callers": [
+    "androidx.core.graphics.drawable.IconCompat.addToShortcutIntent"
+   ]
+  },
+  {
+   "member": "android.app.ActivityManager.moveTaskToFront()",
+   "desc": "(II)V",
+   "callers": [
+    "com.ss.android.downloadlib.g.l.b"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateActivity()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/app/Activity;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateActivity"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateApplication()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;)Landroid/app/Application;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateApplication"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateProvider()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;)Landroid/content/ContentProvider;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateProvider"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateReceiver()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/content/BroadcastReceiver;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateReceiver"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateService()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/app/Service;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateService"
+   ]
+  },
+  {
+   "member": "android.app.AppOpsManager.noteProxyOp()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)I",
+   "callers": [
+    "androidx.core.app.AppOpsManagerCompat.noteProxyOp"
+   ]
+  },
+  {
+   "member": "android.app.ApplicationExitInfo.getProcessStateSummary()",
+   "desc": "()[B",
+   "callers": [
+    "com.oplus.nearx.track.internal.autoevent.AppExitReasonHelper.b"
+   ]
+  },
+  {
+   "member": "android.app.ApplicationExitInfo.getReason()",
+   "desc": "()I",
+   "callers": [
+    "com.oplus.nearx.track.internal.autoevent.AppExitReasonHelper.a"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.startActivity()",
+   "desc": "(Landroid/content/Intent;Landroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.ComponentManager.realStartActivity"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.startActivityForResult()",
+   "desc": "(Landroid/content/Intent;ILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.zeus.ComponentManager.realStartActivityForResult"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.newActivity()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/app/Activity;",
+   "callers": [
+    "v.o.k0.s0.i.b.newActivity"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.newApplication()",
+   "desc": "(Ljava/lang/Class;Landroid/content/Context;)Landroid/app/Application;",
+   "callers": [
+    "n0.d.a.i.f.a"
+   ]
+  },
+  {
+   "member": "android.app.Notification.getLocusId()",
+   "desc": "()Landroid/content/LocusId;",
+   "callers": [
+    "androidx.core.app.NotificationCompat.getLocusId"
+   ]
+  },
+  {
+   "member": "android.app.RecoverableSecurityException.getUserAction()",
+   "desc": "()Landroid/app/RemoteAction;",
+   "callers": [
+    "com.heytap.yoli.plugin.localvideo.list.mode.dataSource.VideosContentResolver.a"
+   ]
+  },
+  {
+   "member": "android.app.SharedElementCallback.onCaptureSharedElementSnapshot()",
+   "desc": "(Landroid/view/View;Landroid/graphics/Matrix;Landroid/graphics/RectF;)Landroid/os/Parcelable;",
+   "callers": [
+    "com.google.android.material.transition.platform.MaterialContainerTransformSharedElementCallback.onCaptureSharedElementSnapshot"
+   ]
+  },
+  {
+   "member": "android.app.SharedElementCallback.onCreateSnapshotView()",
+   "desc": "(Landroid/content/Context;Landroid/os/Parcelable;)Landroid/view/View;",
+   "callers": [
+    "com.google.android.material.transition.platform.MaterialContainerTransformSharedElementCallback.onCreateSnapshotView"
+   ]
+  },
+  {
+   "member": "android.bluetooth.BluetoothDevice.setAlias()",
+   "desc": "(Ljava/lang/String;)I",
+   "callers": [
+    "v.x.f.b.f.u"
+   ]
+  },
+  {
+   "member": "android.content.ClipData$Item.<init>",
+   "desc": "(Ljava/lang/CharSequence;Ljava/lang/String;Landroid/content/Intent;Landroid/net/Uri;)V",
+   "callers": [
+    "androidx.core.app.ShareCompat$Api16Impl.migrateExtraStreamToClipData"
+   ]
+  },
+  {
+   "member": "android.content.ClipDescription.<init>",
+   "desc": "(Landroid/content/ClipDescription;)V",
+   "callers": [
+    "androidx.core.view.ContentInfoCompat.buildClipData"
+   ]
+  },
+  {
+   "member": "android.content.ComponentName.readFromParcel()",
+   "desc": "(Landroid/os/Parcel;)Landroid/content/ComponentName;",
+   "callers": [
+    "com.oplus.compat.app.TaskSnapshotNative.<init>"
+   ]
+  },
+  {
+   "member": "android.content.ComponentName.writeToParcel()",
+   "desc": "(Landroid/content/ComponentName;Landroid/os/Parcel;)V",
+   "callers": [
+    "com.oplus.compat.app.TaskSnapshotNative.writeToParcel"
+   ]
+  },
+  {
+   "member": "android.content.ContentProviderClient.openAssetFile()",
+   "desc": "(Landroid/net/Uri;Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;",
+   "callers": [
+    "com.nearme.instant.xcard.UtilsKt.checkCardApk"
+   ]
+  },
+  {
+   "member": "android.content.Context.bindServiceAsUser()",
+   "desc": "(Landroid/content/Intent;Landroid/content/ServiceConnection;ILandroid/os/UserHandle;)Z",
+   "callers": [
+    "v.x.f.c.c.a"
+   ]
+  },
+  {
+   "member": "android.content.Intent.makeMainSelectorActivity()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;",
+   "callers": [
+    "androidx.core.content.IntentCompat.makeMainSelectorActivity"
+   ]
+  },
+  {
+   "member": "android.content.Intent$ShortcutIconResource.fromContext()",
+   "desc": "(Landroid/content/Context;I)Landroid/content/Intent$ShortcutIconResource;",
+   "callers": [
+    "androidx.core.graphics.drawable.IconCompat.addToShortcutIntent"
+   ]
+  },
+  {
+   "member": "android.content.pm.ChangedPackages.getPackageNames()",
+   "desc": "()Ljava/util/List;",
+   "callers": [
+    "mgtv.qt.m.c"
+   ]
+  },
+  {
+   "member": "android.content.pm.PackageManager.getChangedPackages()",
+   "desc": "(I)Landroid/content/pm/ChangedPackages;",
+   "callers": [
+    "mgtv.qt.m.c"
+   ]
+  },
+  {
+   "member": "android.content.pm.PackageManager.hasSigningCertificate()",
+   "desc": "(Ljava/lang/String;[BI)Z",
+   "callers": [
+    "androidx.core.content.pm.PackageInfoCompat$Api28Impl.hasSigningCertificate"
+   ]
+  },
+  {
+   "member": "android.content.pm.PackageManager.queryContentProviders()",
+   "desc": "(Ljava/lang/String;II)Ljava/util/List;",
+   "callers": [
+    "com.bykv.vk.openvk.core.w.k.a"
+   ]
+  },
+  {
+   "member": "android.content.res.AssetManager.openXmlResourceParser()",
+   "desc": "(ILjava/lang/String;)Landroid/content/res/XmlResourceParser;",
+   "callers": [
+    "com.opos.cmn.an.io.assets.AssetsTool.openXmlResourceParser"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.parseBundleExtras()",
+   "desc": "(Landroid/content/res/XmlResourceParser;Landroid/os/Bundle;)V",
+   "callers": [
+    "androidx.appcompat.widget.ResourcesWrapper.parseBundleExtras"
+   ]
+  },
+  {
+   "member": "android.database.AbstractWindowedCursor.hasWindow()",
+   "desc": "()Z",
+   "callers": [
+    "androidx.room.util.DBUtil.query"
+   ]
+  },
+  {
+   "member": "android.database.Cursor.getNotificationUris()",
+   "desc": "()Ljava/util/List;",
+   "callers": [
+    "androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor.getNotificationUris"
+   ]
+  },
+  {
+   "member": "android.database.Cursor.setNotificationUris()",
+   "desc": "(Landroid/content/ContentResolver;Ljava/util/List;)V",
+   "callers": [
+    "androidx.room.AutoClosingRoomOpenHelper$KeepAliveCursor.setNotificationUris"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getBlob()",
+   "desc": "(II)[B",
+   "callers": [
+    "n0.d.a.f.a.getBlob"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getDouble()",
+   "desc": "(II)D",
+   "callers": [
+    "n0.d.a.f.a.getDouble"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getFloat()",
+   "desc": "(II)F",
+   "callers": [
+    "n0.d.a.f.a.getFloat"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getInt()",
+   "desc": "(II)I",
+   "callers": [
+    "n0.d.a.f.a.getInt"
+   ]
+  }
+ ],
+ "missing_classes": [
+  "android.media.MediaDrm (56)",
+  "android.renderscript.Allocation (46)",
+  "android.media.MediaParser (41)",
+  "android.renderscript.ScriptIntrinsicBlur (39)",
+  "android.app.ActivityManager$ProcessErrorStateInfo (33)",
+  "android.net.Proxy (31)",
+  "android.renderscript.RenderScript (26)",
+  "android.webkit.SslErrorHandler (25)",
+  "android.widget.AdapterViewFlipper (23)",
+  "android.net.LocalSocket (21)",
+  "android.inputmethodservice.Keyboard$Key (20)",
+  "android.media.RemoteControlClient$MetadataEditor (18)",
+  "dalvik.system.DexFile (17)",
+  "android.app.Presentation (16)",
+  "android.location.GnssStatus (15)",
+  "android.net.http.SslError (15)",
+  "android.net.LocalServerSocket (14)",
+  "android.security.KeyPairGeneratorSpec$Builder (14)",
+  "android.media.RemoteControlClient (13)",
+  "android.media.browse.MediaBrowser (13)",
+  "android.inputmethodservice.KeyboardView (11)",
+  "android.renderscript.Element (11)",
+  "android.view.WindowInsetsAnimationController (11)",
+  "android.accessibilityservice.AccessibilityService (9)",
+  "android.accessibilityservice.AccessibilityServiceInfo (9)",
+  "android.location.GpsSatellite (9)",
+  "android.service.media.MediaBrowserService (9)",
+  "android.view.FrameMetrics (9)",
+  "android.media.ExifInterface (8)",
+  "android.net.UrlQuerySanitizer (8)",
+  "android.app.AppComponentFactory (7)",
+  "android.media.MediaDrm$KeyRequest (7)",
+  "android.telephony.cdma.CdmaCellLocation (7)",
+  "android.widget.Gallery (7)",
+  "android.app.SharedElementCallback (6)",
+  "android.graphics.Movie (6)",
+  "android.media.MediaParser$SeekMap (6)",
+  "android.media.browse.MediaBrowser$MediaItem (6)",
+  "android.net.SSLSessionCache (6)",
+  "android.net.wifi.p2p.WifiP2pDevice (6)",
+  "android.service.media.MediaBrowserService$Result (6)",
+  "android.telephony.SignalStrength (6)",
+  "android.telephony.SubscriptionManager (6)",
+  "android.telephony.gsm.GsmCellLocation (6)",
+  "android.app.ApplicationExitInfo (5)",
+  "android.graphics.RegionIterator (5)",
+  "android.media.MediaDrm$ProvisionRequest (5)",
+  "android.media.MediaParser$SeekPoint (5)",
+  "android.media.MediaParser$TrackData (5)",
+  "android.app.Instrumentation (4)",
+  "android.app.usage.NetworkStats$Bucket (4)",
+  "android.inputmethodservice.Keyboard (4)",
+  "android.location.GpsStatus (4)",
+  "android.media.MediaDrm$KeyStatus (4)",
+  "android.net.LocalSocketAddress (4)",
+  "android.net.http.SslCertificate (4)",
+  "android.renderscript.Allocation$MipmapControl (4)",
+  "android.view.Display$HdrCapabilities (4)",
+  "android.view.PixelCopy (4)",
+  "android.webkit.WebStorage$QuotaUpdater (4)",
+  "android.accessibilityservice.GestureDescription$Builder (3)",
+  "android.database.AbstractWindowedCursor (3)",
+  "android.graphics.drawable.DrawableContainer$DrawableContainerState (3)",
+  "android.media.DrmInitData$SchemeInitData (3)",
+  "android.net.SSLCertificateSocketFactory (3)",
+  "android.opengl.GLDebugHelper (3)",
+  "android.renderscript.RenderScript$RSMessageHandler (3)",
+  "android.telephony.mbms.ServiceInfo (3)",
+  "android.app.SharedElementCallback$OnSharedElementsReadyListener (2)",
+  "android.hardware.HardwareBuffer (2)",
+  "android.location.GnssStatus$Callback (2)",
+  "android.media.MediaMetadataEditor (2)",
+  "android.media.MediaParser$InputReader (2)",
+  "android.media.VolumeProvider (2)",
+  "android.net.UrlQuerySanitizer$ParameterValuePair (2)",
+  "android.text.method.SingleLineTransformationMethod (2)",
+  "android.view.ActionMode$Callback2 (2)",
+  "android.accessibilityservice.GestureDescription$StrokeDescription (1)",
+  "android.app.RecoverableSecurityException (1)",
+  "android.content.Intent$ShortcutIconResource (1)",
+  "android.content.pm.ChangedPackages (1)",
+  "android.graphics.drawable.AnimatedImageDrawable (1)",
+  "android.media.AudioTrack$StreamEventCallback (1)",
+  "android.media.MediaDrmException (1)",
+  "android.media.MediaScannerConnection (1)",
+  "android.media.browse.MediaBrowser$ConnectionCallback (1)",
+  "android.media.browse.MediaBrowser$ItemCallback (1)",
+  "android.media.browse.MediaBrowser$SubscriptionCallback (1)",
+  "android.media.projection.MediaProjectionManager (1)",
+  "android.net.wifi.WifiConfiguration (1)",
+  "android.net.wifi.p2p.WifiP2pManager (1)",
+  "android.os.NetworkOnMainThreadException (1)",
+  "android.service.media.MediaBrowserService$BrowserRoot (1)",
+  "android.telephony.CellInfoCdma (1)",
+  "android.telephony.CellInfoGsm (1)",
+  "android.telephony.CellInfoLte (1)",
+  "android.telephony.CellInfoNr (1)",
+  "android.telephony.CellInfoTdscdma (1)",
+  "android.telephony.CellInfoWcdma (1)",
+  "android.telephony.CellSignalStrength (1)",
+  "android.telephony.CellSignalStrengthCdma (1)",
+  "android.telephony.CellSignalStrengthGsm (1)",
+  "android.telephony.CellSignalStrengthLte (1)",
+  "android.telephony.CellSignalStrengthTdscdma (1)",
+  "android.telephony.CellSignalStrengthWcdma (1)",
+  "android.telephony.PhoneNumberUtils (1)",
+  "android.telephony.SubscriptionInfo (1)",
+  "android.text.method.DialerKeyListener (1)",
+  "android.transition.PatternPathMotion (1)",
+  "android.view.DragAndDropPermissions (1)",
+  "android.view.SoundEffectConstants (1)",
+  "android.view.textclassifier.TextClassificationManager (1)",
+  "android.view.textclassifier.TextClassifier (1)",
+  "android.webkit.RenderProcessGoneDetail (1)"
+ ],
+ "java_gaps": [
+  "backport  org/threeten/bp/ (java.time: the ThreeTen backport, BSD licence)",
+  "NO HELPER  java/lang/Process.waitFor(JLjava/util/concurrent/TimeUnit;)Z  x1",
+  "NO HELPER  java/lang/invoke/MethodHandle.bindTo(Ljava/lang/Object;)Ljava/lang/invoke/MethodHandle;  x1",
+  "NO HELPER  java/lang/invoke/MethodHandle.invokeWithArguments([Ljava/lang/Object;)Ljava/lang/Object;  x1",
+  "NO HELPER  java/lang/invoke/MethodHandles$Lookup.unreflectSpecial(Ljava/lang/reflect/Method;Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;  x1",
+  "NO HELPER  java/lang/invoke/MethodHandles.lookup()Ljava/lang/invoke/MethodHandles$Lookup;  x1",
+  "NO HELPER  java/util/zip/ZipInputStream.<init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V  x2",
+  "NO HELPER  javax/net/ssl/SSLParameters.setEndpointIdentificationAlgorithm(Ljava/lang/String;)V  x2",
+  "NO HELPER  javax/net/ssl/SSLSocket.getHandshakeApplicationProtocol()Ljava/lang/String;  x1",
+  "NO HELPER  javax/net/ssl/SSLSocket.getHandshakeApplicationProtocolSelector()Llab/j8/function/BiFunction;  x1",
+  "NO HELPER  javax/net/ssl/SSLSocket.setHandshakeApplicationProtocolSelector(Llab/j8/function/BiFunction;)V  x1",
+  "class not in rt  java/lang/instrument/Instrumentation  x1",
+  "class not in rt  javax/annotation/MatchesPattern  x2",
+  "class not in rt  javax/annotation/MatchesPattern$a  x1",
+  "class not in rt  javax/annotation/Nonnegative$a  x1",
+  "class not in rt  javax/annotation/Nonnull$a  x1",
+  "class not in rt  javax/annotation/RegEx$a  x1",
+  "class not in rt  javax/annotation/meta/When  x4",
+  "class not in rt  javax/microedition/khronos/egl/EGL10  x82",
+  "class not in rt  javax/microedition/khronos/egl/EGLContext  x8",
+  "class not in rt  javax/microedition/khronos/opengles/GL10  x2"
+ ],
+ "java_used_at_run_time": [],
+ "play_services": [],
+ "native_libraries": [
+  "libEncryptor.so",
+  "libEncryptorP.so",
+  "libFlowReporter.so",
+  "libImgoFfmpeg4.so",
+  "libImgoHelp.so",
+  "libImgoMediaPlayer_5.5.3.so",
+  "libImgoexs.so",
+  "libMMASignature.so",
+  "libMZSignature.so",
+  "libPglmetasec_ml.so",
+  "libPlatformJNI.so",
+  "libads-ac.so",
+  "libads-c.so",
+  "libadsdkJni.so",
+  "libapminsighta.so",
+  "libapminsightb.so",
+  "libavmdl_lite.so",
+  "libbcapJNI.so",
+  "libbootupdateid-lib.so",
+  "libbreakpad-core.so",
+  "libbsdiffutils.so",
+  "libc++_shared.so",
+  "libcrypto.1.1.so",
+  "libed25519.so",
+  "libffmpeg.so",
+  "libffmpegJNI.so",
+  "libfsp2p.so",
+  "libgav1JNI.so",
+  "libglide-webp.so",
+  "libhm_android_danmaku.so",
+  "libhm_android_player.so",
+  "libmarsxlog.so",
+  "libmgtvp2p.so",
+  "libmmkv.so",
+  "libomas-wbkit.so",
+  "libopluslog.so",
+  "libpangleflipped.so",
+  "libprivate-constants-v3.so",
+  "librtmp-jni.so",
+  "libskia.so",
+  "libsofaplayer.so",
+  "libsoundtouch.so",
+  "libssl.1.1.so",
+  "libstlport_shared.so",
+  "libtitan.so",
+  "libtobEmbedEncrypt.so",
+  "libttmplayer_lite.so",
+  "libwb_tables.so",
+  "libweibosdkcore.so",
+  "libzeus_direct_dex.so",
+  "libzeusflipped.so"
+ ],
+ "native_translation": [
+  "libEncryptor.so: code 67 KB, data 4 KB, 29 pointers, 8 exports, ADRP re-aimed 20, canary loads 0, thread pointer stubs 9, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 241 instructions moved to stubs that keep it per thread",
+  "libEncryptorP.so: code 67 KB, data 4 KB, 29 pointers, 8 exports, ADRP re-aimed 20, canary loads 0, thread pointer stubs 9, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 241 instructions moved to stubs that keep it per thread",
+  "libFlowReporter.so: code 1316 KB, data 52 KB, 4622 pointers, 3118 exports, ADRP re-aimed 3727, canary loads 0, thread pointer stubs 751, unwind table fixes 8",
+  "  note: x18 (cleared by Apple's kernel): 35 instructions moved to stubs that keep it per thread",
+  "libcrypto.1.1.so: code 1138 KB, data 94 KB, 5632 pointers, 2949 exports, ADRP re-aimed 1775, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 544 instructions moved to stubs that keep it per thread",
+  "libssl.1.1.so: code 351 KB, data 37 KB, 1737 pointers, 442 exports, ADRP re-aimed 819, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 9 instructions moved to stubs that keep it per thread",
+  "libImgoFfmpeg4.so: code 3400 KB, data 3515 KB, 6219 pointers, 2387 exports, ADRP re-aimed 3346, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 8533 instructions moved to stubs that keep it per thread",
+  "libImgoHelp.so: code 5 KB, data 6 KB, 31 pointers, 15 exports, ADRP re-aimed 34, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "libImgoexs.so: code 18 KB, data 4 KB, 12 pointers, 64 exports, ADRP re-aimed 41, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "libImgoMediaPlayer_5.5.3.so: code 1225 KB, data 56 KB, 1955 pointers, 1387 exports, ADRP re-aimed 2148, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 651 instructions moved to stubs that keep it per thread",
+  "libMMASignature.so: code 11 KB, data 4 KB, 22 pointers, 25 exports, ADRP re-aimed 26, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 53 instructions moved to stubs that keep it per thread",
+  "libMZSignature.so: code 11 KB, data 4 KB, 26 pointers, 26 exports, ADRP re-aimed 29, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 53 instructions moved to stubs that keep it per thread",
+  "libPglmetasec_ml.so: code 1121 KB, data 136 KB, 3094 pointers, 70 exports, ADRP re-aimed 1703, canary loads 0, thread pointer stubs 804, unwind table fixes 2",
+  "  note: x18 (cleared by Apple's kernel): 846 instructions moved to stubs that keep it per thread; 7 left as they were (SVE/SME, never run on Apple chips); 2 left as they were (it moves the stack pointer)",
+  "  note: 86 raw system calls (svc): Linux system calls do not exist on iOS",
+  "libPlatformJNI.so: code 1 KB, data 4 KB, 5 pointers, 8 exports, ADRP re-aimed 5, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "libads-ac.so: code 3 KB, data 4 KB, 11 pointers, 11 exports, ADRP re-aimed 11, canary loads 0, thread pointer stubs 4, unwind table fixes 0",
+  "libads-c.so: code 7 KB, data 4 KB, 12 pointers, 20 exports, ADRP re-aimed 79, canary loads 0, thread pointer stubs 4, unwind table fixes 0",
+  "libadsdkJni.so: code 5 KB, data 4 KB, 14 pointers, 13 exports, ADRP re-aimed 16, canary loads 0, thread pointer stubs 4, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 12 instructions moved to stubs that keep it per thread",
+  "libapminsighta.so: code 94 KB, data 16 KB, 262 pointers, 36 exports, ADRP re-aimed 346, canary loads 0, thread pointer stubs 66, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 30 instructions moved to stubs that keep it per thread",
+  "libavmdl_lite.so: code 703 KB, data 31 KB, 2202 pointers, 2 exports, ADRP re-aimed 1169, canary loads 0, thread pointer stubs 300, unwind table fixes 1",
+  "  note: x18 (cleared by Apple's kernel): 55 instructions moved to stubs that keep it per thread",
+  "libbcapJNI.so: code 1641 KB, data 46 KB, 1911 pointers, 488 exports, ADRP re-aimed 650, canary loads 0, thread pointer stubs 21, unwind table fixes 1",
+  "libbootupdateid-lib.so: code 245 KB, data 17 KB, 1454 pointers, 521 exports, ADRP re-aimed 449, canary loads 0, thread pointer stubs 52, unwind table fixes 1",
+  "libbreakpad-core.so: code 854 KB, data 43 KB, 3355 pointers, 2146 exports, ADRP re-aimed 2305, canary loads 0, thread pointer stubs 386, unwind table fixes 1",
+  "  note: x18 (cleared by Apple's kernel): 1 instructions moved to stubs that keep it per thread",
+  "  note: 119 raw system calls (svc): Linux system calls do not exist on iOS",
+  "libbsdiffutils.so: code 260 KB, data 24 KB, 1435 pointers, 368 exports, ADRP re-aimed 648, canary loads 0, thread pointer stubs 35, unwind table fixes 1",
+  "libc++_shared.so: code 854 KB, data 45 KB, 3508 pointers, 2195 exports, ADRP re-aimed 2351, canary loads 0, thread pointer stubs 338, unwind table fixes 1",
+  "libed25519.so: code 89 KB, data 4 KB, 75 pointers, 88 exports, ADRP re-aimed 86, canary loads 0, thread pointer stubs 38, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 369 instructions moved to stubs that keep it per thread",
+  "  note: Java functions called the Android way (stack arguments in 8-byte slots, small return values widened): 4",
+  "libffmpeg.so: code 8588 KB, data 7612 KB, 20030 pointers, 4964 exports, ADRP re-aimed 6742, canary loads 0, thread pointer stubs 8437, unwind table fixes 0",
+  "libffmpegJNI.so: code 888 KB, data 38 KB, 3508 pointers, 2270 exports, ADRP re-aimed 2596, canary loads 0, thread pointer stubs 450, unwind table fixes 1",
+  "  note: Java functions called the Android way (stack arguments in 8-byte slots, small return values widened): 8",
+  "libfsp2p.so: code 1076 KB, data 107 KB, 2224 pointers, 219 exports, ADRP re-aimed 2952, canary loads 0, thread pointer stubs 0, unwind table fixes 10",
+  "  note: x18 (cleared by Apple's kernel): 125 instructions moved to stubs that keep it per thread",
+  "libgav1JNI.so: code 1242 KB, data 29 KB, 2085 pointers, 606 exports, ADRP re-aimed 1023, canary loads 0, thread pointer stubs 53, unwind table fixes 1",
+  "libglide-webp.so: code 301 KB, data 74 KB, 675 pointers, 278 exports, ADRP re-aimed 591, canary loads 0, thread pointer stubs 52, unwind table fixes 2",
+  "  note: x18 (cleared by Apple's kernel): 477 instructions moved to stubs that keep it per thread",
+  "libskia.so: code 15467 KB, data 334 KB, 28051 pointers, 4655 exports, ADRP re-aimed 10078, canary loads 0, thread pointer stubs 317, unwind table fixes 7",
+  "libhm_android_danmaku.so: code 1033 KB, data 42 KB, 4181 pointers, 2828 exports, ADRP re-aimed 2201, canary loads 0, thread pointer stubs 379, unwind table fixes 1",
+  "libsoundtouch.so: code 281 KB, data 17 KB, 1686 pointers, 622 exports, ADRP re-aimed 470, canary loads 44, thread pointer stubs 18, unwind table fixes 1",
+  "libhm_android_player.so: code 12481 KB, data 8516 KB, 38454 pointers, 12134 exports, ADRP re-aimed 14529, canary loads 0, thread pointer stubs 616, unwind table fixes 1",
+  "  note: lookup tables of distances into the writable data (switches that pick a pointer): 2 re-aimed",
+  "  note: Java functions called the Android way (stack arguments in 8-byte slots, small return values widened): 21",
+  "libstlport_shared.so: code 548 KB, data 23 KB, 2004 pointers, 1768 exports, ADRP re-aimed 1399, canary loads 0, thread pointer stubs 0, unwind table fixes 3",
+  "  note: x18 (cleared by Apple's kernel): 15 instructions moved to stubs that keep it per thread",
+  "libmarsxlog.so: code 233 KB, data 15 KB, 374 pointers, 103 exports, ADRP re-aimed 897, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: Java functions called the Android way (stack arguments in 8-byte slots, small return values widened): 6",
+  "libmgtvp2p.so: code 1209 KB, data 138 KB, 2810 pointers, 2094 exports, ADRP re-aimed 3162, canary loads 0, thread pointer stubs 0, unwind table fixes 108",
+  "  note: x18 (cleared by Apple's kernel): 168 instructions moved to stubs that keep it per thread",
+  "  note: Java functions called the Android way (stack arguments in 8-byte slots, small return values widened): 1",
+  "libmmkv.so: code 427 KB, data 19 KB, 1693 pointers, 558 exports, ADRP re-aimed 749, canary loads 0, thread pointer stubs 208, unwind table fixes 20",
+  "libwb_tables.so: code 213 KB, data 356 KB, 3 pointers, 18 exports, ADRP re-aimed 5, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "libomas-wbkit.so: code 94 KB, data 8 KB, 466 pointers, 153 exports, ADRP re-aimed 101, canary loads 142, thread pointer stubs 2, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 100 instructions moved to stubs that keep it per thread",
+  "libopluslog.so: code 54 KB, data 12 KB, 101 pointers, 132 exports, ADRP re-aimed 187, canary loads 0, thread pointer stubs 25, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 112 instructions moved to stubs that keep it per thread",
+  "libpangleflipped.so: code 4 KB, data 4 KB, 18 pointers, 15 exports, ADRP re-aimed 19, canary loads 0, thread pointer stubs 4, unwind table fixes 0",
+  "libprivate-constants-v3.so: code 16 KB, data 5 KB, 66 pointers, 1 exports, ADRP re-aimed 30, canary loads 0, thread pointer stubs 9, unwind table fixes 0",
+  "librtmp-jni.so: code 80 KB, data 4 KB, 229 pointers, 153 exports, ADRP re-aimed 231, canary loads 0, thread pointer stubs 46, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 6 instructions moved to stubs that keep it per thread",
+  "  note: Java functions called the Android way (stack arguments in 8-byte slots, small return values widened): 2",
+  "libsofaplayer.so: code 11810 KB, data 4081 KB, 33682 pointers, 14818 exports, ADRP re-aimed 23176, canary loads 0, thread pointer stubs 0, unwind table fixes 107",
+  "  note: x18 (cleared by Apple's kernel): 11550 instructions moved to stubs that keep it per thread; 1 left as they were (pc-relative outside the library)",
+  "libtitan.so: code 1988 KB, data 255 KB, 9915 pointers, 4 exports, ADRP re-aimed 3992, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 1389 instructions moved to stubs that keep it per thread",
+  "libtobEmbedEncrypt.so: code 5 KB, data 4 KB, 13 pointers, 15 exports, ADRP re-aimed 20, canary loads 0, thread pointer stubs 7, unwind table fixes 0",
+  "libttmplayer_lite.so: code 1302 KB, data 156 KB, 7202 pointers, 16 exports, ADRP re-aimed 955, canary loads 618, thread pointer stubs 47, unwind table fixes 1",
+  "  note: x18 (cleared by Apple's kernel): 4 instructions moved to stubs that keep it per thread",
+  "libweibosdkcore.so: code 21 KB, data 4 KB, 30 pointers, 18 exports, ADRP re-aimed 28, canary loads 0, thread pointer stubs 0, unwind table fixes 0",
+  "  note: x18 (cleared by Apple's kernel): 7 instructions moved to stubs that keep it per thread",
+  "libzeus_direct_dex.so: code 7 KB, data 4 KB, 31 pointers, 13 exports, ADRP re-aimed 41, canary loads 0, thread pointer stubs 4, unwind table fixes 0",
+  "libzeusflipped.so: code 4 KB, data 4 KB, 18 pointers, 15 exports, ADRP re-aimed 19, canary loads 0, thread pointer stubs 4, unwind table fixes 0",
+  "imports: 730 bound (454 shim), 8 missing: __system_property_read clone gzdirect gzdopen gzread mallinfo msync zlibCompileFlags"
+ ],
+ "native_methods_hit": [],
+ "errors_caught": [
+  {
+   "error": "Application.onCreate: java.lang.UnsatisfiedLinkError: no mmkv in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib",
+   "times": 3
+  },
+  {
+   "error": "start com.heytap.yoli.splash.SplashActivity: java.lang.RuntimeException: can't create activity com.heytap.yoli.splash.SplashActivity",
+   "times": 3
+  }
+ ],
+ "first_error": "Application.onCreate: java.lang.UnsatisfiedLinkError: no mmkv in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib | Caused by: java.lang.UnsatisfiedLinkError: no mmkv in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib",
+ "hung": [],
+ "bytecode_problems": [],
+ "ai": {
+  "enabled": false,
+  "status": "off"
+ },
+ "ai_classes": [],
+ "ios": null,
+ "became_iphone_parts": [],
+ "iphone_keeps_to_apple": [],
+ "summary": "1 Android part called but not translated; 6 errors caught; 51 native libraries; 99.4% of Android uses covered",
+ "verdict": "Stopped by: native code (mmkv) that the Linux test run can't load. Fixable: yes on iPhone where the native-code translation covers that library.",
+ "feedback": "APK2IPA missing-parts feedback v1\napp: Videos | package com.heytap.yoli | version 40.6.4.1 | sdk 22-32\nconverter: eb1626cbfd | 2026-12-30 14:08 UTC | https://github.com/liuliu13/apk-to-ipa-lab/actions/runs/52765562554\nsummary: 1 Android part called but not translated; 6 errors caught; 51 native libraries; 99.4% of Android uses covered\nverdict: Stopped by: native code (mmkv) that the Linux test run can't load. Fixable: yes on iPhone where the native-code translation covers that library.\ncalled-missing:\n  android.webkit.WebView.setDataDirectorySuffix() x2\nerrors:\n  Application.onCreate: java.lang.UnsatisfiedLinkError: no mmkv in java.library.path: /usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib x3\n  start com.heytap.yoli.splash.SplashActivity: java.lang.RuntimeException: can't create activity com.heytap.yoli.splash.SplashActivity x3\nreached-not-called:\n  android.app.Activity.createPendingResult()\n  android.app.Activity.finishActivityFromChild()\n  android.app.Activity.finishFromChild()\n  android.app.Activity.getChangingConfigurations()\n  android.app.Activity.getContentScene()\n  android.app.Activity.getContentTransitionManager()\n  android.app.Activity.getLoaderManager()\n  android.app.Activity.getMaxNumPictureInPictureActions()\n  android.app.Activity.getVoiceInteractor()\n  android.app.Activity.isActivityTransitionRunning()\n  android.app.Activity.isImmersive()\n  android.app.Activity.isVoiceInteractionRoot()\n  android.app.Activity.navigateUpToFromChild()\n  android.app.Activity.onChildTitleChanged()\n  android.app.Activity.onContextMenuClosed()\n  android.app.Activity.onCreateDescription()\n  android.app.Activity.onCreateNavigateUpTaskStack()\n  android.app.Activity.onCreateThumbnail()\n  android.app.Activity.onEnterAnimationComplete()\n  android.app.Activity.onLocalVoiceInteractionStarted()\n  android.app.Activity.onLocalVoiceInteractionStopped()\n  android.app.Activity.onMultiWindowModeChanged()\n  android.app.Activity.onNavigateUpFromChild()\n  android.app.Activity.onPostCreate()\n  android.app.Activity.onPrepareNavigateUpTaskStack()\n  android.app.Activity.onProvideAssistContent()\n  android.app.Activity.onProvideAssistData()\n  android.app.Activity.onProvideKeyboardShortcuts()\n  android.app.Activity.onProvideReferrer()\n  android.app.Activity.onRestoreInstanceState()\n  android.app.Activity.onSaveInstanceState()\n  android.app.Activity.onStateNotSaved()\n  android.app.Activity.onVisibleBehindCanceled()\n  android.app.Activity.releaseInstance()\n  android.app.Activity.requestDragAndDropPermissions()\n  android.app.Activity.requestVisibleBehind()\n  android.app.Activity.setContentTransitionManager()\n  android.app.Activity.setEnterSharedElementCallback()\n  android.app.Activity.setExitSharedElementCallback()\n  android.app.Activity.setInheritShowWhenLocked()\n  ... and 260 more\nmissing-classes:\n  android.media.MediaDrm (56)\n  android.renderscript.Allocation (46)\n  android.media.MediaParser (41)\n  android.renderscript.ScriptIntrinsicBlur (39)\n  android.app.ActivityManager$ProcessErrorStateInfo (33)\n  android.net.Proxy (31)\n  android.renderscript.RenderScript (26)\n  android.webkit.SslErrorHandler (25)\n  android.widget.AdapterViewFlipper (23)\n  android.net.LocalSocket (21)\n  android.inputmethodservice.Keyboard$Key (20)\n  android.media.RemoteControlClient$MetadataEditor (18)\n  dalvik.system.DexFile (17)\n  android.app.Presentation (16)\n  android.location.GnssStatus (15)\n  android.net.http.SslError (15)\n  android.net.LocalServerSocket (14)\n  android.security.KeyPairGeneratorSpec$Builder (14)\n  android.media.RemoteControlClient (13)\n  android.media.browse.MediaBrowser (13)\n  android.inputmethodservice.KeyboardView (11)\n  android.renderscript.Element (11)\n  android.view.WindowInsetsAnimationController (11)\n  android.accessibilityservice.AccessibilityService (9)\n  android.accessibilityservice.AccessibilityServiceInfo (9)\n  android.location.GpsSatellite (9)\n  android.service.media.MediaBrowserService (9)\n  android.view.FrameMetrics (9)\n  android.media.ExifInterface (8)\n  android.net.UrlQuerySanitizer (8)\n  ... and 84 more\njava:\n  backport  org/threeten/bp/ (java.time: the ThreeTen backport, BSD licence)\n  NO HELPER  java/lang/Process.waitFor(JLjava/util/concurrent/TimeUnit;)Z  x1\n  NO HELPER  java/lang/invoke/MethodHandle.bindTo(Ljava/lang/Object;)Ljava/lang/invoke/MethodHandle;  x1\n  NO HELPER  java/lang/invoke/MethodHandle.invokeWithArguments([Ljava/lang/Object;)Ljava/lang/Object;  x1\n  NO HELPER  java/lang/invoke/MethodHandles$Lookup.unreflectSpecial(Ljava/lang/reflect/Method;Ljava/lang/Class;)Ljava/lang/invoke/MethodHandle;  x1\n  NO HELPER  java/lang/invoke/MethodHandles.lookup()Ljava/lang/invoke/MethodHandles$Lookup;  x1\n  NO HELPER  java/util/zip/ZipInputStream.<init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V  x2\n  NO HELPER  javax/net/ssl/SSLParameters.setEndpointIdentificationAlgorithm(Ljava/lang/String;)V  x2\n  NO HELPER  javax/net/ssl/SSLSocket.getHandshakeApplicationProtocol()Ljava/lang/String;  x1\n  NO HELPER  javax/net/ssl/SSLSocket.getHandshakeApplicationProtocolSelector()Llab/j8/function/BiFunction;  x1\n  NO HELPER  javax/net/ssl/SSLSocket.setHandshakeApplicationProtocolSelector(Llab/j8/function/BiFunction;)V  x1\n  class not in rt  java/lang/instrument/Instrumentation  x1\n  class not in rt  javax/annotation/MatchesPattern  x2\n  class not in rt  javax/annotation/MatchesPattern$a  x1\n  class not in rt  javax/annotation/Nonnegative$a  x1\n  class not in rt  javax/annotation/Nonnull$a  x1\n  class not in rt  javax/annotation/RegEx$a  x1\n  class not in rt  javax/annotation/meta/When  x4\n  class not in rt  javax/microedition/khronos/egl/EGL10  x82\n  class not in rt  javax/microedition/khronos/egl/EGLContext  x8\n  class not in rt  javax/microedition/khronos/opengles/GL10  x2\nnative:\n  libEncryptor.so\n  libEncryptorP.so\n  libFlowReporter.so\n  libImgoFfmpeg4.so\n  libImgoHelp.so\n  libImgoMediaPlayer_5.5.3.so\n  libImgoexs.so\n  libMMASignature.so\n  libMZSignature.so\n  libPglmetasec_ml.so\n  libPlatformJNI.so\n  libads-ac.so\n  libads-c.so\n  libadsdkJni.so\n  libapminsighta.so\n  libapminsightb.so\n  libavmdl_lite.so\n  libbcapJNI.so\n  libbootupdateid-lib.so\n  libbreakpad-core.so\n  libbsdiffutils.so\n  libc++_shared.so\n  libcrypto.1.1.so\n  libed25519.so\n  libffmpeg.so\n  ... and 26 more\nend"
+}
