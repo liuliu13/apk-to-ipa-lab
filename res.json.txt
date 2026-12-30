@@ -1,0 +1,14 @@
+{
+ "package": "com.huawei.himovie",
+ "launcher": "com.huawei.himovie.ui.login.SplashScreenActivity",
+ "ids": 40754,
+ "layouts": 3276,
+ "drawables": 5535,
+ "styles": 1795,
+ "public.xml": true,
+ "notes": [
+  "app icon: @drawable/ic_logo (drawable-xxxhdpi/ic_logo.webp)",
+  "15 resources only in other folders (tablet, landscape, night...) taken from the closest fit",
+  "other languages: 7 (6 with most of the app's texts)"
+ ]
+}

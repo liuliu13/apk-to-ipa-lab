@@ -1,0 +1,117 @@
+## Java calls MobiVM's runtime lacks (rewritten where lab.Compat has a helper)
+rewritten to helpers: 6919 calls, 74 methods
+- backport  org/threeten/bp/ (java.time: the ThreeTen backport, BSD licence)
+- fixed  classes using Java 8 types MobiVM lacks (java.util.function, java.util.stream, Optional ...: now lab.j8; java.time: the ThreeTen backport; java.nio.file: lab.nio; Locale$Category: lab.Compat)  x4839
+- fixed  java/io/BufferedReader.lines()Llab/j8/stream/Stream;  x5
+- fixed  java/io/File.toPath()Llab/nio/file/Path;  x1
+- fixed  java/lang/Boolean.hashCode(Z)I  x56
+- fixed  java/lang/Byte.hashCode(B)I  x1
+- fixed  java/lang/CharSequence.chars()Llab/j8/stream/IntStream;  x2
+- fixed  java/lang/CharSequence.codePoints()Llab/j8/stream/IntStream;  x1
+- fixed  java/lang/Character.hashCode(C)I  x1
+- fixed  java/lang/Double.hashCode(D)I (in the rt jar, but missing at run time)  x26
+- fixed  java/lang/Double.max(DD)D  x3
+- fixed  java/lang/Double.min(DD)D  x3
+- fixed  java/lang/Integer.hashCode(I)I (in the rt jar, but missing at run time)  x169
+- fixed  java/lang/Integer.max(II)I  x3
+- fixed  java/lang/Integer.min(II)I  x2
+- fixed  java/lang/Iterable.forEach(Llab/j8/function/Consumer;)V  x77
+- fixed  java/lang/Iterable.spliterator()Llab/j8/Spliterator;  x7
+- fixed  java/lang/Long.hashCode(J)I (in the rt jar, but missing at run time)  x125
+- fixed  java/lang/Math.addExact(II)I  x1
+- fixed  java/lang/Math.toIntExact(J)I  x6
+- fixed  java/lang/ProcessBuilder.start()Ljava/lang/Process; (in the rt jar, but missing at run time)  x3
+- fixed  java/lang/Runtime.exec(Ljava/lang/String;)Ljava/lang/Process; (in the rt jar, but missing at run time)  x18
+- fixed  java/lang/Runtime.exec([Ljava/lang/String;)Ljava/lang/Process; (in the rt jar, but missing at run time)  x11
+- fixed  java/lang/Short.hashCode(S)I (in the rt jar, but missing at run time)  x1
+- fixed  java/lang/String.chars()Llab/j8/stream/IntStream;  x1
+- fixed  java/lang/reflect/Method.getParameters()[Llab/j8/Parameter;  x1
+- fixed  java/lang/reflect/Method.invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object; (in the rt jar, but missing at run time)  x1013
+- fixed  java/net/URLConnection.getContentLengthLong()J  x2
+- fixed  java/net/URLConnection.getHeaderFieldLong(Ljava/lang/String;J)J  x1
+- fixed  java/nio/channels/FileChannel.open(Llab/nio/file/Path;[Llab/nio/file/OpenOption;)Ljava/nio/channels/FileChannel;  x1
+- fixed  java/security/SecureRandom.getInstanceStrong()Ljava/security/SecureRandom;  x1
+- fixed  java/util/AbstractMap.getOrDefault(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;  x1
+- fixed  java/util/ArrayList.sort(Ljava/util/Comparator;)V  x1
+- fixed  java/util/Arrays.stream([DII)Llab/j8/stream/DoubleStream;  x1
+- fixed  java/util/Arrays.stream([I)Llab/j8/stream/IntStream;  x3
+- fixed  java/util/Arrays.stream([III)Llab/j8/stream/IntStream;  x2
+- fixed  java/util/Arrays.stream([JII)Llab/j8/stream/LongStream;  x1
+- fixed  java/util/Arrays.stream([Ljava/lang/Object;)Llab/j8/stream/Stream;  x11
+- fixed  java/util/Calendar.toInstant()Lorg/threeten/bp/Instant;  x1
+- fixed  java/util/Collection.removeIf(Llab/j8/function/Predicate;)Z  x22
+- fixed  java/util/Collection.stream()Llab/j8/stream/Stream;  x266
+- fixed  java/util/Comparator.comparing(Llab/j8/function/Function;)Ljava/util/Comparator;  x8
+- fixed  java/util/Comparator.comparing(Llab/j8/function/Function;Ljava/util/Comparator;)Ljava/util/Comparator;  x1
+- fixed  java/util/Comparator.comparingInt(Llab/j8/function/ToIntFunction;)Ljava/util/Comparator;  x6
+- fixed  java/util/Comparator.comparingLong(Llab/j8/function/ToLongFunction;)Ljava/util/Comparator;  x3
+- fixed  java/util/Comparator.reversed()Ljava/util/Comparator;  x5
+- fixed  java/util/Comparator.thenComparing(Ljava/util/Comparator;)Ljava/util/Comparator;  x1
+- fixed  java/util/Date.from(Lorg/threeten/bp/Instant;)Ljava/util/Date;  x1
+- fixed  java/util/Date.toInstant()Lorg/threeten/bp/Instant;  x1
+- fixed  java/util/HashMap.forEach(Llab/j8/function/BiConsumer;)V  x5
+- fixed  java/util/HashMap.getOrDefault(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;  x5
+- fixed  java/util/Iterator.forEachRemaining(Llab/j8/function/Consumer;)V  x2
+- fixed  java/util/List.sort(Ljava/util/Comparator;)V  x24
+- fixed  java/util/Locale.forLanguageTag(Ljava/lang/String;)Ljava/util/Locale; (in the rt jar, but missing at run time)  x4
+- fixed  java/util/Locale.getDefault(Llab/Compat$LocaleCategory;)Ljava/util/Locale;  x2
+- fixed  java/util/Locale.getScript()Ljava/lang/String; (in the rt jar, but missing at run time)  x17
+- fixed  java/util/Locale.getUnicodeLocaleType(Ljava/lang/String;)Ljava/lang/String; (in the rt jar, but missing at run time)  x1
+- fixed  java/util/Locale.toLanguageTag()Ljava/lang/String; (in the rt jar, but missing at run time)  x14
+- fixed  java/util/Map$Entry.comparingByValue()Ljava/util/Comparator;  x1
+- fixed  java/util/Map.computeIfAbsent(Ljava/lang/Object;Llab/j8/function/Function;)Ljava/lang/Object;  x3
+- fixed  java/util/Map.forEach(Llab/j8/function/BiConsumer;)V  x7
+- fixed  java/util/Map.getOrDefault(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;  x29
+- fixed  java/util/Map.putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;  x5
+- fixed  java/util/Map.remove(Ljava/lang/Object;Ljava/lang/Object;)Z  x1
+- fixed  java/util/Objects.isNull(Ljava/lang/Object;)Z  x26
+- fixed  java/util/Objects.nonNull(Ljava/lang/Object;)Z  x47
+- fixed  java/util/TimeZone.toZoneId()Lorg/threeten/bp/ZoneId;  x1
+- fixed  java/util/concurrent/ConcurrentHashMap.newKeySet()Llab/j8/KeySetView;  x1
+- fixed  java/util/concurrent/CopyOnWriteArrayList.forEach(Llab/j8/function/Consumer;)V  x2
+- fixed  java/util/regex/Matcher.end(Ljava/lang/String;)I  x1
+- fixed  java/util/regex/Matcher.group(Ljava/lang/String;)Ljava/lang/String;  x1
+- fixed  java/util/regex/Matcher.start(Ljava/lang/String;)I  x1
+- fixed  javax/net/ssl/SSLParameters.setApplicationProtocols([Ljava/lang/String;)V  x1
+- fixed  javax/net/ssl/SSLParameters.setServerNames(Ljava/util/List;)V  x1
+- fixed  javax/net/ssl/SSLSocket.getApplicationProtocol()Ljava/lang/String;  x1
+- NO HELPER  java/lang/Float.max(FF)F  x1
+- NO HELPER  java/lang/Float.min(FF)F  x2
+- NO HELPER  java/math/BigInteger.longValueExact()J  x1
+- NO HELPER  java/security/PrivateKey.destroy()V  x1
+- NO HELPER  java/security/cert/PKIXCertPathChecker.check(Ljava/security/cert/Certificate;)V  x1
+- NO HELPER  java/util/zip/ZipFile.<init>(Ljava/io/File;Ljava/nio/charset/Charset;)V  x3
+- NO HELPER  java/util/zip/ZipFile.<init>(Ljava/lang/String;Ljava/nio/charset/Charset;)V  x2
+- NO HELPER  java/util/zip/ZipInputStream.<init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V  x1
+- NO HELPER  javax/net/ssl/SSLParameters.setEndpointIdentificationAlgorithm(Ljava/lang/String;)V  x1
+- class not in rt  java/awt/Color  x6
+- class not in rt  java/awt/Font  x4
+- class not in rt  java/awt/Point  x1
+- class not in rt  java/awt/Rectangle  x1
+- class not in rt  java/beans/ConstructorProperties  x1
+- class not in rt  java/beans/Transient  x1
+- class not in rt  java/security/cert/Extension  x5
+- class not in rt  java/security/cert/PKIXRevocationChecker  x9
+- class not in rt  javax/annotation/meta/When  x4
+- class not in rt  javax/microedition/khronos/egl/EGL10  x98
+- class not in rt  javax/microedition/khronos/egl/EGLContext  x9
+- class not in rt  javax/microedition/khronos/opengles/GL10  x73
+- class not in rt  javax/microedition/khronos/opengles/GL11  x18
+- class not in rt  javax/money/CurrencyUnit  x1
+- class not in rt  javax/money/Monetary  x1
+- class not in rt  javax/naming/directory/Attribute  x1
+- class not in rt  javax/naming/directory/Attributes  x1
+- class not in rt  javax/naming/directory/DirContext  x1
+- class not in rt  javax/naming/directory/InitialDirContext  x1
+- class not in rt  javax/portlet/ActionRequest  x6
+- class not in rt  javax/servlet/ServletContext  x2
+- class not in rt  javax/servlet/ServletContextEvent  x2
+- class not in rt  javax/servlet/ServletOutputStream  x1
+- class not in rt  javax/servlet/http/HttpServletRequest  x10
+- class not in rt  javax/servlet/http/HttpServletResponse  x7
+- class not in rt  javax/ws/rs/WebApplicationException  x2
+- class not in rt  javax/ws/rs/core/Configuration  x5
+- class not in rt  javax/ws/rs/core/FeatureContext  x5
+- class not in rt  javax/ws/rs/core/MediaType  x1
+- class not in rt  javax/ws/rs/ext/ContextResolver  x1
+- class not in rt  javax/ws/rs/ext/Providers  x2

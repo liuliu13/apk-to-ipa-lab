@@ -1,0 +1,2969 @@
+{
+ "app": {
+  "package": "com.huawei.himovie",
+  "label": "@string/app_name_huawei",
+  "version": "8.13.90.381",
+  "version_code": "81390381",
+  "min_sdk": "24",
+  "target_sdk": "32",
+  "name": "HUAWEIVideo"
+ },
+ "when": "2026-12-30 12:17 UTC",
+ "run": "https://github.com/liuliu13/apk-to-ipa-lab/actions/runs/52747063172",
+ "commit": "eb1626cbfd",
+ "route": "droid (Android-lite)",
+ "coverage_percent": 99.6,
+ "called_missing": [],
+ "called_missing_before_ai": null,
+ "ai_filled_called": [],
+ "reached_not_called": [
+  {
+   "member": "android.app.Activity.createPendingResult()",
+   "desc": "(ILandroid/content/Intent;I)Landroid/app/PendingIntent;",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.createPendingResult",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperCreatePendingResult",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.createPendingResult",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperCreatePendingResult"
+   ]
+  },
+  {
+   "member": "android.app.Activity.finishActivityFromChild()",
+   "desc": "(Landroid/app/Activity;I)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.finishActivityFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperFinishActivityFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.finishActivityFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperFinishActivityFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.finishFromChild()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.finishFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperFinishFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.finishFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperFinishFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getChangingConfigurations()",
+   "desc": "()I",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.getChangingConfigurations",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperGetChangingConfigurations",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.getChangingConfigurations",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperGetChangingConfigurations"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getContentScene()",
+   "desc": "()Landroid/transition/Scene;",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.getContentScene",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperGetContentScene",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.getContentScene",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperGetContentScene"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getContentTransitionManager()",
+   "desc": "()Landroid/transition/TransitionManager;",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.getContentTransitionManager",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperGetContentTransitionManager",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.getContentTransitionManager",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperGetContentTransitionManager"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getLoaderManager()",
+   "desc": "()Landroid/app/LoaderManager;",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.getLoaderManager",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperGetLoaderManager",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.getLoaderManager",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperGetLoaderManager"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getMaxNumPictureInPictureActions()",
+   "desc": "()I",
+   "callers": [
+    "k25.a",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.getMaxNumPictureInPictureActions",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperGetMaxNumPictureInPictureActions",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.getMaxNumPictureInPictureActions"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getVoiceInteractor()",
+   "desc": "()Landroid/app/VoiceInteractor;",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.getVoiceInteractor",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperGetVoiceInteractor",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.getVoiceInteractor",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperGetVoiceInteractor"
+   ]
+  },
+  {
+   "member": "android.app.Activity.isActivityTransitionRunning()",
+   "desc": "()Z",
+   "callers": [
+    "v25.a",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.isActivityTransitionRunning",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperIsActivityTransitionRunning",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.isActivityTransitionRunning"
+   ]
+  },
+  {
+   "member": "android.app.Activity.isImmersive()",
+   "desc": "()Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.isImmersive",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperIsImmersive",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.isImmersive",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperIsImmersive"
+   ]
+  },
+  {
+   "member": "android.app.Activity.isVoiceInteractionRoot()",
+   "desc": "()Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.isVoiceInteractionRoot",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperIsVoiceInteractionRoot",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.isVoiceInteractionRoot",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperIsVoiceInteractionRoot"
+   ]
+  },
+  {
+   "member": "android.app.Activity.navigateUpToFromChild()",
+   "desc": "(Landroid/app/Activity;Landroid/content/Intent;)Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.navigateUpToFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperNavigateUpToFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.navigateUpToFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperNavigateUpToFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onChildTitleChanged()",
+   "desc": "(Landroid/app/Activity;Ljava/lang/CharSequence;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onChildTitleChanged",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnChildTitleChanged",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onChildTitleChanged",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnChildTitleChanged"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onContextMenuClosed()",
+   "desc": "(Landroid/view/Menu;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onContextMenuClosed",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnContextMenuClosed",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onContextMenuClosed",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnContextMenuClosed"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onCreateDescription()",
+   "desc": "()Ljava/lang/CharSequence;",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onCreateDescription",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnCreateDescription",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onCreateDescription",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnCreateDescription"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onCreateNavigateUpTaskStack()",
+   "desc": "(Landroid/app/TaskStackBuilder;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onCreateNavigateUpTaskStack",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnCreateNavigateUpTaskStack",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onCreateNavigateUpTaskStack",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnCreateNavigateUpTaskStack"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onCreateThumbnail()",
+   "desc": "(Landroid/graphics/Bitmap;Landroid/graphics/Canvas;)Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onCreateThumbnail",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnCreateThumbnail",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onCreateThumbnail",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnCreateThumbnail"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onEnterAnimationComplete()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onEnterAnimationComplete",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnEnterAnimationComplete",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onEnterAnimationComplete",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnEnterAnimationComplete"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onLocalVoiceInteractionStarted()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onLocalVoiceInteractionStarted",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnLocalVoiceInteractionStarted",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onLocalVoiceInteractionStarted",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnLocalVoiceInteractionStarted"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onLocalVoiceInteractionStopped()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onLocalVoiceInteractionStopped",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnLocalVoiceInteractionStopped",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onLocalVoiceInteractionStopped",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnLocalVoiceInteractionStopped"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onMultiWindowModeChanged()",
+   "desc": "(ZLandroid/content/res/Configuration;)V",
+   "callers": [
+    "c25.a",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onMultiWindowModeChanged",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnMultiWindowModeChanged",
+    "com.huawei.openalliance.ad.activity.f.onMultiWindowModeChanged"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onNavigateUpFromChild()",
+   "desc": "(Landroid/app/Activity;)Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onNavigateUpFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnNavigateUpFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onNavigateUpFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnNavigateUpFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onPostCreate()",
+   "desc": "(Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onPostCreate",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnPostCreate",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onPostCreate",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnPostCreate"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onPrepareNavigateUpTaskStack()",
+   "desc": "(Landroid/app/TaskStackBuilder;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onPrepareNavigateUpTaskStack",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnPrepareNavigateUpTaskStack",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onPrepareNavigateUpTaskStack",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnPrepareNavigateUpTaskStack"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onProvideAssistContent()",
+   "desc": "(Landroid/app/assist/AssistContent;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onProvideAssistContent",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnProvideAssistContent",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onProvideAssistContent",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnProvideAssistContent"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onProvideAssistData()",
+   "desc": "(Landroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onProvideAssistData",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnProvideAssistData",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onProvideAssistData",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnProvideAssistData"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onProvideKeyboardShortcuts()",
+   "desc": "(Ljava/util/List;Landroid/view/Menu;I)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onProvideKeyboardShortcuts",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnProvideKeyboardShortcuts",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onProvideKeyboardShortcuts",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnProvideKeyboardShortcuts"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onProvideReferrer()",
+   "desc": "()Landroid/net/Uri;",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onProvideReferrer",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnProvideReferrer",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onProvideReferrer",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnProvideReferrer"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onRestoreInstanceState()",
+   "desc": "(Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onRestoreInstanceState",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnRestoreInstanceState",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onRestoreInstanceState",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnRestoreInstanceState"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onSaveInstanceState()",
+   "desc": "(Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onSaveInstanceState",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnSaveInstanceState",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onSaveInstanceState",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnSaveInstanceState"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onStateNotSaved()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onStateNotSaved",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnStateNotSaved",
+    "com.volcengine.playlet.wrapper.GenerateActivityWrapper.onStateNotSaved",
+    "com.huawei.openalliance.ad.activity.f.onStateNotSaved"
+   ]
+  },
+  {
+   "member": "android.app.Activity.onVisibleBehindCanceled()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.onVisibleBehindCanceled",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperOnVisibleBehindCanceled",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.onVisibleBehindCanceled",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperOnVisibleBehindCanceled"
+   ]
+  },
+  {
+   "member": "android.app.Activity.releaseInstance()",
+   "desc": "()Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.releaseInstance",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperReleaseInstance",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.releaseInstance",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperReleaseInstance"
+   ]
+  },
+  {
+   "member": "android.app.Activity.requestDragAndDropPermissions()",
+   "desc": "(Landroid/view/DragEvent;)Landroid/view/DragAndDropPermissions;",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.requestDragAndDropPermissions",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperRequestDragAndDropPermissions",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.requestDragAndDropPermissions",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperRequestDragAndDropPermissions"
+   ]
+  },
+  {
+   "member": "android.app.Activity.requestVisibleBehind()",
+   "desc": "(Z)Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.requestVisibleBehind",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperRequestVisibleBehind",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.requestVisibleBehind",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperRequestVisibleBehind"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setContentTransitionManager()",
+   "desc": "(Landroid/transition/TransitionManager;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.setContentTransitionManager",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperSetContentTransitionManager",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.setContentTransitionManager",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperSetContentTransitionManager"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setEnterSharedElementCallback()",
+   "desc": "(Landroid/app/SharedElementCallback;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.setEnterSharedElementCallback",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperSetEnterSharedElementCallback",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.setEnterSharedElementCallback",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperSetEnterSharedElementCallback"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setExitSharedElementCallback()",
+   "desc": "(Landroid/app/SharedElementCallback;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.setExitSharedElementCallback",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperSetExitSharedElementCallback",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.setExitSharedElementCallback",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperSetExitSharedElementCallback"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setInheritShowWhenLocked()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.setInheritShowWhenLocked",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperSetInheritShowWhenLocked",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.setInheritShowWhenLocked",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperSetInheritShowWhenLocked"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setLocusContext()",
+   "desc": "(Landroid/content/LocusId;Landroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.setLocusContext",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperSetLocusContext",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.setLocusContext",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperSetLocusContext"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setTranslucent()",
+   "desc": "(Z)Z",
+   "callers": [
+    "x15.a",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.setTranslucent",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperSetTranslucent",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.setTranslucent"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setVrModeEnabled()",
+   "desc": "(ZLandroid/content/ComponentName;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.setVrModeEnabled",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperSetVrModeEnabled",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.setVrModeEnabled",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperSetVrModeEnabled"
+   ]
+  },
+  {
+   "member": "android.app.Activity.showAssist()",
+   "desc": "(Landroid/os/Bundle;)Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.showAssist",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperShowAssist",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.showAssist",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperShowAssist"
+   ]
+  },
+  {
+   "member": "android.app.Activity.showLockTaskEscapeMessage()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.showLockTaskEscapeMessage",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperShowLockTaskEscapeMessage",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.showLockTaskEscapeMessage",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperShowLockTaskEscapeMessage"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startActivityFromChild()",
+   "desc": "(Landroid/app/Activity;Landroid/content/Intent;ILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startActivityFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartActivityFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startActivityFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartActivityFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startActivityFromFragment()",
+   "desc": "(Landroid/app/Fragment;Landroid/content/Intent;I)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startActivityFromFragment",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartActivityFromFragment",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startActivityFromFragment",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartActivityFromFragment"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startActivityFromFragment()",
+   "desc": "(Landroid/app/Fragment;Landroid/content/Intent;ILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startActivityFromFragment",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartActivityFromFragment",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startActivityFromFragment",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartActivityFromFragment"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startActivityIfNeeded()",
+   "desc": "(Landroid/content/Intent;ILandroid/os/Bundle;)Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startActivityIfNeeded",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartActivityIfNeeded",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startActivityIfNeeded",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartActivityIfNeeded"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startIntentSender()",
+   "desc": "(Landroid/content/IntentSender;Landroid/content/Intent;III)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startIntentSender",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartIntentSender",
+    "com.volcengine.playlet.wrapper.GenerateActivityWrapper.startIntentSender",
+    "com.huawei.hmf.orb.dexloader.TargetActivity.startIntentSender"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startIntentSender()",
+   "desc": "(Landroid/content/IntentSender;Landroid/content/Intent;IIILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startIntentSender",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartIntentSender",
+    "com.volcengine.playlet.wrapper.GenerateActivityWrapper.startIntentSender",
+    "com.huawei.hmf.orb.dexloader.TargetActivity.startIntentSender"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startIntentSenderFromChild()",
+   "desc": "(Landroid/app/Activity;Landroid/content/IntentSender;ILandroid/content/Intent;III)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startIntentSenderFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartIntentSenderFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startIntentSenderFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartIntentSenderFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startIntentSenderFromChild()",
+   "desc": "(Landroid/app/Activity;Landroid/content/IntentSender;ILandroid/content/Intent;IIILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startIntentSenderFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartIntentSenderFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startIntentSenderFromChild",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartIntentSenderFromChild"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startLocalVoiceInteraction()",
+   "desc": "(Landroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startLocalVoiceInteraction",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartLocalVoiceInteraction",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startLocalVoiceInteraction",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartLocalVoiceInteraction"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startLockTask()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startLockTask",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartLockTask",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startLockTask",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartLockTask"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startManagingCursor()",
+   "desc": "(Landroid/database/Cursor;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startManagingCursor",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartManagingCursor",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startManagingCursor",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartManagingCursor"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startNextMatchingActivity()",
+   "desc": "(Landroid/content/Intent;)Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startNextMatchingActivity",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartNextMatchingActivity",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startNextMatchingActivity",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartNextMatchingActivity"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startNextMatchingActivity()",
+   "desc": "(Landroid/content/Intent;Landroid/os/Bundle;)Z",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startNextMatchingActivity",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartNextMatchingActivity",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startNextMatchingActivity",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartNextMatchingActivity"
+   ]
+  },
+  {
+   "member": "android.app.Activity.startSearch()",
+   "desc": "(Ljava/lang/String;ZLandroid/os/Bundle;Z)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startSearch",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartSearch",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.startSearch",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStartSearch"
+   ]
+  },
+  {
+   "member": "android.app.Activity.stopLocalVoiceInteraction()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.stopLocalVoiceInteraction",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStopLocalVoiceInteraction",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.stopLocalVoiceInteraction",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStopLocalVoiceInteraction"
+   ]
+  },
+  {
+   "member": "android.app.Activity.stopLockTask()",
+   "desc": "()V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.stopLockTask",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStopLockTask",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.stopLockTask",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStopLockTask"
+   ]
+  },
+  {
+   "member": "android.app.Activity.stopManagingCursor()",
+   "desc": "(Landroid/database/Cursor;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.stopManagingCursor",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStopManagingCursor",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.stopManagingCursor",
+    "com.volcengine.playlet.activity.GenerateProxyActivity.zeusSuperStopManagingCursor"
+   ]
+  },
+  {
+   "member": "android.content.Context.startIntentSender()",
+   "desc": "(Landroid/content/IntentSender;Landroid/content/Intent;III)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startIntentSender",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartIntentSender",
+    "com.volcengine.playlet.wrapper.GenerateFragmentActivityWrapper.startIntentSender",
+    "com.volcengine.playlet.wrapper.PluginApplicationWrapper.startIntentSender"
+   ]
+  },
+  {
+   "member": "android.content.Context.startIntentSender()",
+   "desc": "(Landroid/content/IntentSender;Landroid/content/Intent;IIILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.startIntentSender",
+    "com.volcengine.playlet.activity.GenerateProxyAppCompatActivity.zeusSuperStartIntentSender",
+    "com.volcengine.playlet.wrapper.GenerateFragmentActivityWrapper.startIntentSender",
+    "com.volcengine.playlet.wrapper.PluginApplicationWrapper.startIntentSender"
+   ]
+  },
+  {
+   "member": "android.content.Intent.fillIn()",
+   "desc": "(Landroid/content/Intent;I)I",
+   "callers": [
+    "com.huawei.hmf.orb.aidl.RemoteUIModule.startActivity",
+    "com.huawei.hmf.orb.aidl.RemoteUIModule.startActivityForResult",
+    "com.huawei.hmf.orb.aidl.AIDLConnector.makeRequestIntent",
+    "com.huawei.hmf.services.ui.UIModule.startActivity"
+   ]
+  },
+  {
+   "member": "android.content.Intent.getCharArrayExtra()",
+   "desc": "(Ljava/lang/String;)[C",
+   "callers": [
+    "com.huawei.openalliance.ad.activity.SafeIntent.getCharArrayExtra",
+    "com.huawei.secure.android.common.intent.SafeIntent.getCharArrayExtra",
+    "com.huawei.secure.android.common.intent.SafeIntent.getCharArrayExtraReturnNotNull",
+    "com.huawei.secure.android.common.SafeIntent.getCharArrayExtra"
+   ]
+  },
+  {
+   "member": "android.content.Intent.getShortArrayExtra()",
+   "desc": "(Ljava/lang/String;)[S",
+   "callers": [
+    "com.huawei.openalliance.ad.activity.SafeIntent.getShortArrayExtra",
+    "com.huawei.secure.android.common.intent.SafeIntent.getShortArrayExtra",
+    "com.huawei.secure.android.common.intent.SafeIntent.getShortArrayExtraReturnNotNull",
+    "com.huawei.secure.android.common.SafeIntent.getShortArrayExtra"
+   ]
+  },
+  {
+   "member": "android.content.pm.PackageManager.checkSignatures()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)I",
+   "callers": [
+    "no1.g",
+    "com.huawei.openalliance.ad.utils.as.b",
+    "com.huawei.himovie.basecommon.utils.PackageCheckUtils.isHuaweiProviderUriValid",
+    "com.huawei.hms.ads.identifier.j.a"
+   ]
+  },
+  {
+   "member": "android.content.pm.PackageManager.checkSignatures()",
+   "desc": "(II)I",
+   "callers": [
+    "com.huawei.component.mycenter.impl.bloom.contentprovider.BloomRecordContentProvider.call",
+    "com.huawei.video.boot.impl.oobe.privoder.OOBEProvider.d",
+    "com.huawei.video.boot.impl.service.ActivationService$a.o",
+    "com.huawei.video.boot.impl.ui.globalsearch.SearchProvider.b"
+   ]
+  },
+  {
+   "member": "android.graphics.Bitmap.getNinePatchChunk()",
+   "desc": "()[B",
+   "callers": [
+    "com.huawei.himovie.components.screenshot.impl.view.ScreenShotSlidePreview.l",
+    "com.huawei.himovie.components.liveroom.barrage.impl.view.show.live.room.adapter.a$a.a",
+    "com.huawei.component.localplay.impl.ui.player.slowvideo.VideoCropView.t",
+    "com.tencent.connect.auth.AuthAgent$b.a"
+   ]
+  },
+  {
+   "member": "android.graphics.Region.<init>",
+   "desc": "(Landroid/graphics/Region;)V",
+   "callers": [
+    "androidx.core.graphics.RegionKt.and",
+    "androidx.core.graphics.RegionKt.minus",
+    "androidx.core.graphics.RegionKt.or",
+    "androidx.core.graphics.RegionKt.plus"
+   ]
+  },
+  {
+   "member": "android.graphics.YuvImage.getYuvData()",
+   "desc": "()[B",
+   "callers": [
+    "com.huawei.hms.hmsscankit.ScanUtil.decode",
+    "com.huawei.hms.hmsscankit.b.a",
+    "com.huawei.hms.hmsscankit.f.a",
+    "com.huawei.hms.ml.scan.HmsScanFrame.<init>"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.<init>",
+   "desc": "(Ljava/util/UUID;)V",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.p",
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.r",
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.s",
+    "com.huawei.wiseplayer.ca.MediaDrmShell.newMediaDrm"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.closeSession()",
+   "desc": "([B)V",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.p",
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.r",
+    "com.huawei.wiseplayer.ca.MediaDrmShell.closeSession",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.releaseDRM"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.getKeyRequest()",
+   "desc": "([B[BLjava/lang/String;ILjava/util/HashMap;)Landroid/media/MediaDrm$KeyRequest;",
+   "callers": [
+    "com.huawei.wiseplayer.ca.MediaDrmShell.getKeyRequest",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doLicenseFramework",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.doLicense",
+    "com.google.android.exo2player.drm.this.tt"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.getPropertyString()",
+   "desc": "(Ljava/lang/String;)Ljava/lang/String;",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.s",
+    "com.huawei.wiseplayer.ca.MediaDrmShell.getPropertyString",
+    "com.hunantv.media.drm.MgtvDrmHelper.updateWidevineSupportMsg",
+    "com.google.android.exo2player.drm.this.tt"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.getProvisionRequest()",
+   "desc": "()Landroid/media/MediaDrm$ProvisionRequest;",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.b",
+    "com.huawei.wiseplayer.ca.MediaDrmShell.getProvisionRequest",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doProvision",
+    "com.google.android.exo2player.drm.this.ff"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.isCryptoSchemeSupported()",
+   "desc": "(Ljava/util/UUID;)Z",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.e",
+    "com.huawei.wiseplayer.ca.MediaDrmShell.isCryptoSchemeSupported",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.doLicense",
+    "com.hunantv.media.drm.MgtvDrmHelper.updateWidevineSupportMsg"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.openSession()",
+   "desc": "()[B",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.p",
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.r",
+    "com.huawei.wiseplayer.ca.MediaDrmShell.openSession",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doLicenseFramework"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.provideKeyResponse()",
+   "desc": "([B[B)[B",
+   "callers": [
+    "com.huawei.wiseplayer.ca.MediaDrmShell.provideKeyResponse",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession$3.onSuccess",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession$2.onSuccess",
+    "com.google.android.exo2player.drm.this.ff"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.provideProvisionResponse()",
+   "desc": "([B)V",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.u",
+    "com.huawei.wiseplayer.ca.MediaDrmShell.provideProvisionResponse",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession$4.onSuccess",
+    "com.google.android.exo2player.drm.this.new"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.release()",
+   "desc": "()V",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.p",
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.s",
+    "com.huawei.wiseplayer.ca.MediaDrmShell.release",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.releaseDRM"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$KeyRequest.getData()",
+   "desc": "()[B",
+   "callers": [
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doLicenseFramework",
+    "com.hunantv.media.drm.cenc.CencCoreDrmSession.doLicense",
+    "com.google.android.exo2player.drm.this.tt",
+    "com.tencent.thumbplayer.core.drm.TPMediaDrmProxy.getKeyRequest"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$ProvisionRequest.getData()",
+   "desc": "()[B",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.b",
+    "com.hunantv.media.drm.cbcs.CbcsCoreDrmSession.doProvision",
+    "com.google.android.exo2player.drm.this.ff",
+    "com.tencent.thumbplayer.core.drm.TPMediaDrmProxy.getProvisionRequest"
+   ]
+  },
+  {
+   "member": "android.media.MediaPlayer.setVideoScalingMode()",
+   "desc": "(I)V",
+   "callers": [
+    "com.huawei.openalliance.ad.media.MediaPlayerAgent.c",
+    "com.huawei.wisevideo.a.setVideoScalingMode",
+    "com.huawei.interactivemedia.commerce.video.impl.BaseVideoView.p",
+    "s0n.v"
+   ]
+  },
+  {
+   "member": "android.media.MediaScannerConnection.scanFile()",
+   "desc": "(Landroid/content/Context;[Ljava/lang/String;[Ljava/lang/String;Landroid/media/MediaScannerConnection$OnScanCompletedListener;)V",
+   "callers": [
+    "fja.f",
+    "fja.g",
+    "com.huawei.component.localplay.impl.data.videolist.LocalVideoIndexDataLoader.r",
+    "com.huawei.component.localplay.impl.data.videolist.DeleteRunnable.run"
+   ]
+  },
+  {
+   "member": "android.media.ThumbnailUtils.createVideoThumbnail()",
+   "desc": "(Ljava/lang/String;I)Landroid/graphics/Bitmap;",
+   "callers": [
+    "com.huawei.himovie.components.projection.impl.notification.LocalVideoThumbnailUtils.getMediaStoreThumbnail",
+    "com.huawei.himovie.components.projection.impl.notification.LocalVideoThumbnailUtils.getRetrieverBitmap",
+    "com.facebook.imagepipeline.producers.j1.a",
+    "gvp.a"
+   ]
+  },
+  {
+   "member": "android.net.LocalSocket.getInputStream()",
+   "desc": "()Ljava/io/InputStream;",
+   "callers": [
+    "com.hunantv.imgo.log.b.b.run",
+    "com.hunantv.imgo.log.a.a$a.a",
+    "com.mgtv.data.aphone.core.i.b.a.run",
+    "com.mgtv.data.aphone.core.i.a$a.a"
+   ]
+  },
+  {
+   "member": "android.net.LocalSocket.getOutputStream()",
+   "desc": "()Ljava/io/OutputStream;",
+   "callers": [
+    "com.hunantv.imgo.log.b.b.run",
+    "com.hunantv.imgo.log.a.a$a.a",
+    "com.mgtv.data.aphone.core.i.b.a.run",
+    "com.mgtv.data.aphone.core.i.a$a.a"
+   ]
+  },
+  {
+   "member": "android.net.Proxy.getDefaultHost()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "gq.i.a",
+    "com.alipay.android.phone.mrpc.core.q.d",
+    "com.hunantv.imgo.log.f.b",
+    "com.tencent.qqlive.modules.vb.transportservice.impl.VBTransportProxyStrategy.getProxy"
+   ]
+  },
+  {
+   "member": "android.net.Proxy.getDefaultPort()",
+   "desc": "()I",
+   "callers": [
+    "gq.i.a",
+    "com.alipay.android.phone.mrpc.core.q.d",
+    "com.tencent.qqlive.modules.vb.transportservice.impl.VBTransportProxyStrategy.getProxy",
+    "com.tencent.qqlive.modules.vb.domainnameipexchanger.impl.VBProxyStrategy.getProxy"
+   ]
+  },
+  {
+   "member": "android.net.http.SslError.getPrimaryError()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.agconnect.apms.instrument.webview.APMSWebViewClient.onReceivedSslError",
+    "com.huawei.secure.android.common.ssl.WebViewSSLCheck.checkServerCertificateNew",
+    "com.tencent.connect.auth.a$a.onReceivedSslError",
+    "com.tencent.smtt.sdk.u.a"
+   ]
+  },
+  {
+   "member": "android.net.http.SslError.getUrl()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.huawei.openalliance.ad.views.web.d.onReceivedSslError",
+    "com.huawei.openalliance.ad.views.y.a",
+    "com.huawei.openalliance.ad.views.y$6.run",
+    "com.huawei.agconnect.apms.instrument.webview.APMSWebViewClient.onReceivedSslError"
+   ]
+  },
+  {
+   "member": "android.os.Parcel.readSparseBooleanArray()",
+   "desc": "()Landroid/util/SparseBooleanArray;",
+   "callers": [
+    "com.huawei.hms.common.parcel.ParcelReader.createSparseBooleanArray",
+    "com.huawei.hms.common.internal.safeparcel.SafeParcelReader.createSparseBooleanArray",
+    "com.huawei.uikit.hwrecyclerview.widget.bqmxo$akxao.<init>",
+    "com.google.android.exo2player.trackselection.DefaultTrackSelector$Parameters.<init>"
+   ]
+  },
+  {
+   "member": "android.os.Parcel.writeSparseBooleanArray()",
+   "desc": "(Landroid/util/SparseBooleanArray;)V",
+   "callers": [
+    "com.huawei.hms.common.parcel.ParcelWrite.writeSparseBooleanArray",
+    "com.huawei.hms.common.internal.safeparcel.SafeParcelWriter.writeSparseBooleanArray",
+    "com.huawei.uikit.hwrecyclerview.widget.bqmxo$akxao.writeToParcel",
+    "com.google.android.exo2player.trackselection.DefaultTrackSelector$Parameters.writeToParcel"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.copyTo()",
+   "desc": "(Landroid/graphics/Bitmap;)V",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.mgmi.g.d.a",
+    "com.huawei.openalliance.ad.utils.bb.a",
+    "com.huawei.hms.ml.common.utils.NV21ToBitmapConverter1.convertYUVtoRGB"
+   ]
+  },
+  {
+   "member": "android.renderscript.Element.U8_4()",
+   "desc": "(Landroid/renderscript/RenderScript;)Landroid/renderscript/Element;",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.mgmi.g.d.a",
+    "com.huawei.openalliance.ad.utils.bb.a",
+    "com.huawei.hms.ml.common.utils.NV21ToBitmapConverter1.<init>"
+   ]
+  },
+  {
+   "member": "android.renderscript.RenderScript.create()",
+   "desc": "(Landroid/content/Context;)Landroid/renderscript/RenderScript;",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.mgmi.g.d.a",
+    "com.huawei.openalliance.ad.utils.bb.a",
+    "com.huawei.hms.ml.common.utils.NV21ToBitmapConverter1.<init>"
+   ]
+  },
+  {
+   "member": "android.view.View.buildDrawingCache()",
+   "desc": "()V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.l.a",
+    "com.huawei.videodetail.impl.base.user.comment.adapters.BaseCommentItemAdapter.convertViewToBitmap",
+    "com.huawei.himovie.component.search.impl.adapter.viewholder.WholeNetworkSearchCollectionHolder$b.a",
+    "com.google.android.material.circularreveal.CircularRevealHelper.buildCircularRevealCache"
+   ]
+  },
+  {
+   "member": "android.view.View.getDrawingCache()",
+   "desc": "()Landroid/graphics/Bitmap;",
+   "callers": [
+    "com.huawei.openalliance.ad.views.l.a",
+    "com.huawei.videodetail.impl.base.user.comment.adapters.BaseCommentItemAdapter.convertViewToBitmap",
+    "com.huawei.himovie.component.search.impl.adapter.viewholder.WholeNetworkSearchCollectionHolder$b.a",
+    "com.huawei.wiseplayer.util.SubtitleImage.generateBitmap"
+   ]
+  },
+  {
+   "member": "android.view.View.onDisplayHint()",
+   "desc": "(I)V",
+   "callers": [
+    "com.huawei.himovie.basecommon.video.common.ui.view.advert.AttachDetectableView.onDisplayHint",
+    "com.huawei.himovie.basecommon.video.common.ui.view.BaseTextSwitcherStyleView.onDisplayHint",
+    "com.huawei.component.mycenter.impl.behavior.wishlist.WishListView.onDisplayHint",
+    "com.huawei.video.content.impl.column.vlayout.adapter.singleview.view.TextSwitcherAdvertStyleView.onDisplayHint"
+   ]
+  },
+  {
+   "member": "android.view.View.overScrollBy()",
+   "desc": "(IIIIIIIIZ)Z",
+   "callers": [
+    "fg.b.overScrollBy",
+    "qm.g.overScrollBy",
+    "com.huawei.hvi.framework.hyfe.hylita.HyWebView.overScrollBy",
+    "com.huawei.phoneservice.feedback.mvp.base.FeedbackFootOverScrollListView.overScrollBy"
+   ]
+  },
+  {
+   "member": "android.view.ViewParent.requestSendAccessibilityEvent()",
+   "desc": "(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z",
+   "callers": [
+    "k0.p0.invoke",
+    "androidx.customview.widget.ExploreByTouchHelper.invalidateVirtualView",
+    "androidx.customview.widget.ExploreByTouchHelper.sendEventForVirtualView",
+    "androidx.core.view.ViewParentCompat.requestSendAccessibilityEvent"
+   ]
+  },
+  {
+   "member": "android.view.Window$Callback.onPointerCaptureChanged()",
+   "desc": "(Z)V",
+   "callers": [
+    "ptj.a",
+    "com.huawei.himovie.livesdk.vswidget.dialog.layout.BaseDialogLayout$b.onPointerCaptureChanged",
+    "com.huawei.vswidget.dialog.layout.BaseDialogLayout$b.onPointerCaptureChanged",
+    "com.huawei.vswidget.viewdialog.WindowListenerLogic$a.onPointerCaptureChanged"
+   ]
+  },
+  {
+   "member": "android.webkit.SslErrorHandler.cancel()",
+   "desc": "()V",
+   "callers": [
+    "cn.com.custommma.mobile.tracking.viewability.webjs.ViewAbilityJsExplorer$a$b.onClick",
+    "com.alipay.sdk.m.x.d$d$a.onClick",
+    "com.mgadplus.brower.b$2.onClick",
+    "com.huawei.openalliance.ad.views.web.d.onReceivedSslError"
+   ]
+  },
+  {
+   "member": "android.webkit.SslErrorHandler.proceed()",
+   "desc": "()V",
+   "callers": [
+    "cn.com.custommma.mobile.tracking.viewability.webjs.ViewAbilityJsExplorer$a.onReceivedSslError",
+    "cn.com.custommma.mobile.tracking.viewability.webjs.ViewAbilityJsExplorer$a$a.onClick",
+    "com.mgadplus.brower.b$1.onClick",
+    "com.huawei.openalliance.ad.views.web.d$1$1.run"
+   ]
+  },
+  {
+   "member": "android.webkit.WebSettings.setTextSize()",
+   "desc": "(Landroid/webkit/WebSettings$TextSize;)V",
+   "callers": [
+    "com.alipay.sdk.m.x.e.c",
+    "com.huawei.himovie.basecommon.video.common.statement.SimpleProtocolWebActivity.initWeb",
+    "com.huawei.himovie.livesdk.video.common.statement.SimpleProtocolWebActivity.initWeb",
+    "com.huawei.component.mycenter.impl.setting.creditscore.CreditScoreRuleActivity.initWeb"
+   ]
+  },
+  {
+   "member": "android.webkit.WebView.clearView()",
+   "desc": "()V",
+   "callers": [
+    "com.a.a.c.b.b0",
+    "com.huawei.phoneservice.feedback.ui.FeedbackDispatchActivity.onKeyDown",
+    "com.huawei.phoneservice.feedback.ui.FeedbackDispatchActivity$d.onClick",
+    "com.huawei.phoneservice.faq.FaqBaseWebActivity$c.onClick"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onReceivedClientCertRequest()",
+   "desc": "(Landroid/webkit/WebView;Landroid/webkit/ClientCertRequest;)V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.y.onReceivedClientCertRequest",
+    "com.huawei.himovie.component.contability.impl.web.GeneralAbilitySafeWebView$a.onReceivedClientCertRequest",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.onReceivedClientCertRequest",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.onReceivedClientCertRequest"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onReceivedSslError()",
+   "desc": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V",
+   "callers": [
+    "com.alipay.sdk.m.x.e$d.onReceivedSslError",
+    "com.huawei.openalliance.ad.views.y.a",
+    "com.huawei.himovie.components.liveroom.impl.web.webview.GeneralAbilitySafeWebView$H5WebViewClient.onReceivedSslError",
+    "com.huawei.agconnect.apms.instrument.webview.APMSWebViewClient.onReceivedSslError"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onRenderProcessGone()",
+   "desc": "(Landroid/webkit/WebView;Landroid/webkit/RenderProcessGoneDetail;)Z",
+   "callers": [
+    "nm.b.onRenderProcessGone",
+    "com.huawei.himovie.component.contability.impl.web.GeneralAbilitySafeWebView$a.onRenderProcessGone",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.onRenderProcessGone",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.onRenderProcessGone"
+   ]
+  },
+  {
+   "member": "android.animation.PropertyValuesHolder.ofKeyframe()",
+   "desc": "(Landroid/util/Property;[Landroid/animation/Keyframe;)Landroid/animation/PropertyValuesHolder;",
+   "callers": [
+    "com.huawei.openalliance.ad.views.ScanningRelativeLayout.g",
+    "com.huawei.openalliance.ad.views.ParticleRelativeLayout.j",
+    "com.huawei.openalliance.ad.views.z.<init>"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.onMultiWindowModeChanged()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.huawei.hvi.ui.layout.activity.layout.ActivityLayout$TrackFragment.onMultiWindowModeChanged",
+    "com.huawei.himovie.livesdk.vswidget.dialog.base.BaseDialog.onMultiWindowModeChanged",
+    "com.huawei.vswidget.dialog.base.BaseDialog.onMultiWindowModeChanged"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.onMultiWindowModeChanged()",
+   "desc": "(ZLandroid/content/res/Configuration;)V",
+   "callers": [
+    "com.huawei.himovie.components.projection.impl.dialog.ProjectionDeviceSearchDialog.onMultiWindowModeChanged",
+    "com.huawei.component.localplay.impl.ui.dialog.SignOnlinePreCheckDialog.onMultiWindowModeChanged",
+    "com.huawei.component.localplay.impl.ui.player.normplay.ProjectionLimitExpandFragment.onMultiWindowModeChanged"
+   ]
+  },
+  {
+   "member": "android.content.ContentResolver.getStreamTypes()",
+   "desc": "(Landroid/net/Uri;Ljava/lang/String;)[Ljava/lang/String;",
+   "callers": [
+    "org.chromium.base.ContentUriUtils.getAssetFileDescriptor",
+    "org.chromium.base.ContentUriUtils.getDisplayName",
+    "org.chromium.base.ContentUriUtils.getMimeType"
+   ]
+  },
+  {
+   "member": "android.content.Context.removeStickyBroadcast()",
+   "desc": "(Landroid/content/Intent;)V",
+   "callers": [
+    "com.huawei.openalliance.ad.inter.c.b",
+    "com.huawei.openalliance.ad.inter.b.a",
+    "com.huawei.openalliance.ad.inter.c$a.onReceive"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getString()",
+   "desc": "(II)Ljava/lang/String;",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.getValue",
+    "net.zetetic.database.sqlcipher.SQLiteConnection.collectDbStats",
+    "org.greenrobot.greendao.internal.FastCursor.getString"
+   ]
+  },
+  {
+   "member": "android.graphics.Canvas.drawBitmap()",
+   "desc": "([IIIIIIIZLandroid/graphics/Paint;)V",
+   "callers": [
+    "kup.drawBitmap",
+    "com.huawei.component.localplay.impl.ui.player.slowvideo.VideoCropView.r",
+    "com.huawei.component.localplay.impl.ui.player.slowvideo.VideoCropView.v"
+   ]
+  },
+  {
+   "member": "android.graphics.RegionIterator.next()",
+   "desc": "(Landroid/graphics/Rect;)Z",
+   "callers": [
+    "androidx.core.graphics.RegionKt$iterator$1.<init>",
+    "androidx.core.graphics.RegionKt$iterator$1.next",
+    "androidx.core.graphics.RegionKt.forEach"
+   ]
+  },
+  {
+   "member": "android.graphics.YuvImage.<init>",
+   "desc": "([BIII[I)V",
+   "callers": [
+    "com.huawei.hms.mlsdk.common.BitmapUtils.getBitmap",
+    "com.huawei.hms.ml.common.utils.ImageConvertUtils.nv21ToJpeg",
+    "com.huawei.hms.scankit.c.a"
+   ]
+  },
+  {
+   "member": "android.graphics.YuvImage.compressToJpeg()",
+   "desc": "(Landroid/graphics/Rect;ILjava/io/OutputStream;)Z",
+   "callers": [
+    "com.huawei.hms.mlsdk.common.BitmapUtils.getBitmap",
+    "com.huawei.hms.ml.common.utils.ImageConvertUtils.nv21ToJpeg",
+    "com.huawei.hms.scankit.c.a"
+   ]
+  },
+  {
+   "member": "android.location.GpsStatus.getSatellites()",
+   "desc": "()Ljava/lang/Iterable;",
+   "callers": [
+    "androidx.core.location.GpsStatusWrapper.<init>",
+    "androidx.core.location.GpsStatusWrapper.getSatellite",
+    "androidx.core.location.GpsStatusWrapper.getSatelliteCount"
+   ]
+  },
+  {
+   "member": "android.media.ExifInterface.<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "com.facebook.imagepipeline.producers.b1.a",
+    "bzo.b",
+    "guj.a"
+   ]
+  },
+  {
+   "member": "android.media.ExifInterface.getAttributeInt()",
+   "desc": "(Ljava/lang/String;I)I",
+   "callers": [
+    "cq5.a",
+    "bzo.b",
+    "guj.a"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.queryKeyStatus()",
+   "desc": "([B)Ljava/util/HashMap;",
+   "callers": [
+    "com.huawei.wiseplayer.ca.MediaDrmShell.restoreKeys",
+    "com.google.android.exo2player.drm.this.tt",
+    "com.tencent.thumbplayer.core.drm.TPDirectMediaDrm.queryKeyStatus"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.restoreKeys()",
+   "desc": "([B[B)V",
+   "callers": [
+    "com.huawei.wiseplayer.ca.MediaDrmShell.restoreKeys",
+    "com.google.android.exo2player.drm.this.tt",
+    "com.tencent.thumbplayer.core.drm.TPDirectMediaDrm.restoreKeys"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.setOnEventListener()",
+   "desc": "(Landroid/media/MediaDrm$OnEventListener;)V",
+   "callers": [
+    "com.huawei.wiseplayer.ca.MediaDrmShell.setOnEventListener",
+    "com.google.android.exo2player.drm.this.setOnEventListener",
+    "com.tencent.thumbplayer.core.drm.TPDirectMediaDrm.close"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.setOnKeyStatusChangeListener()",
+   "desc": "(Landroid/media/MediaDrm$OnKeyStatusChangeListener;Landroid/os/Handler;)V",
+   "callers": [
+    "com.google.android.exo2player.drm.this.setOnKeyStatusChangeListener",
+    "com.tencent.thumbplayer.core.drm.TPDirectMediaDrm.close",
+    "com.tencent.thumbplayer.core.drm.TPDirectMediaDrm.setOnKeyStatusChangeListener"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm$ProvisionRequest.getDefaultUrl()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.youku.playerservice.axp.drm.ProvisionAuthenticator.b",
+    "com.google.android.exo2player.drm.this.ff",
+    "com.tencent.thumbplayer.core.drm.TPMediaDrmProxy.getProvisionRequest"
+   ]
+  },
+  {
+   "member": "android.media.RemoteControlClient.setPlaybackState()",
+   "desc": "(I)V",
+   "callers": [
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase.setPlaybackState",
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase.setRccState",
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase.updateMbrAndRcc"
+   ]
+  },
+  {
+   "member": "android.renderscript.ScriptIntrinsicBlur.create()",
+   "desc": "(Landroid/renderscript/RenderScript;Landroid/renderscript/Element;)Landroid/renderscript/ScriptIntrinsicBlur;",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.mgmi.g.d.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.ScriptIntrinsicBlur.forEach()",
+   "desc": "(Landroid/renderscript/Allocation;)V",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.mgmi.g.d.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.ScriptIntrinsicBlur.setInput()",
+   "desc": "(Landroid/renderscript/Allocation;)V",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.mgmi.g.d.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.ScriptIntrinsicBlur.setRadius()",
+   "desc": "(F)V",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.mgmi.g.d.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.telephony.CellSignalStrength.getLevel()",
+   "desc": "()I",
+   "callers": [
+    "com.tencent.qqlive.modules.vb.transportservice.impl.VBTransportSignalStrengthAssistant.get4GStrengthLevel",
+    "com.tencent.qqlive.modules.vb.transportservice.impl.VBTransportSignalStrengthAssistant.get5GStrengthLevel",
+    "com.tencent.qqlive.modules.vb.transportservice.impl.VBTransportSignalStrengthAssistant.getOtherStrengthLevel"
+   ]
+  },
+  {
+   "member": "android.telephony.CellSignalStrengthLte.getDbm()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.hms.framework.common.NetworkUtil.getLteSignalInfo",
+    "com.huawei.hms.framework.common.NetworkUtil.getMobileSingalStrengthUpPPlatfrom",
+    "com.huawei.hiassistant.platform.framework.commander.networkcheck.NetworkRsrpCommander.onSignalStrengthsChanged"
+   ]
+  },
+  {
+   "member": "android.telephony.PhoneStateListener.onSignalStrengthsChanged()",
+   "desc": "(Landroid/telephony/SignalStrength;)V",
+   "callers": [
+    "iue$a.onSignalStrengthsChanged",
+    "com.huawei.himovie.components.liveroom.stats.impl.maintenance.sqm.data.StatusInfo$LTESignalStrengthListener.onSignalStrengthsChanged",
+    "com.huawei.hiassistant.platform.framework.commander.networkcheck.NetworkRsrpCommander.onSignalStrengthsChanged"
+   ]
+  },
+  {
+   "member": "android.telephony.SignalStrength.getLevel()",
+   "desc": "()I",
+   "callers": [
+    "com.tencent.qqlive.modules.vb.netstate.impl.SimSignalStrengthListener.getSignalStrengthLevel",
+    "org.chromium.net.AndroidCellularSignalStrength$CellStateListener.onSignalStrengthsChanged",
+    "org.chromium.base.RadioUtils.getCellSignalLevel"
+   ]
+  },
+  {
+   "member": "android.telephony.SubscriptionInfo.getIccId()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "gxo.l",
+    "com.youku.phone.freeflow.helper.double.a",
+    "com.youku.phone.freeflow.request.short.a"
+   ]
+  },
+  {
+   "member": "android.view.Display.getHdrCapabilities()",
+   "desc": "()Landroid/view/Display$HdrCapabilities;",
+   "callers": [
+    "com.hunantv.media.global.MgtvPlayerCapabilities.fillScreenInfo",
+    "com.hunantv.media.player.helper.MediaCodecHelp.getScreenPerformance",
+    "com.tencent.thumbplayer.core.hdr.capability.TPDisplayHdrCapability.isHdrSupported"
+   ]
+  },
+  {
+   "member": "android.view.Display$HdrCapabilities.getSupportedHdrTypes()",
+   "desc": "()[I",
+   "callers": [
+    "com.hunantv.media.global.MgtvPlayerCapabilities.fillScreenInfo",
+    "com.hunantv.media.player.helper.MediaCodecHelp.getScreenPerformance",
+    "com.tencent.thumbplayer.core.hdr.capability.TPDisplayHdrCapability.isHdrSupported"
+   ]
+  },
+  {
+   "member": "android.view.PixelCopy.request()",
+   "desc": "(Landroid/view/SurfaceView;Landroid/graphics/Bitmap;Landroid/view/PixelCopy$OnPixelCopyFinishedListener;Landroid/os/Handler;)V",
+   "callers": [
+    "com.huawei.gamecenter.gepsdk.game.rewardad.ui.c.J",
+    "com.hunantv.media.player.utils.SurfaceViewUtil.getSnapshot",
+    "tja.b"
+   ]
+  },
+  {
+   "member": "android.view.SoundEffectConstants.getContantForFocusDirection()",
+   "desc": "(I)I",
+   "callers": [
+    "com.huawei.openalliance.ad.views.viewpager.e.c",
+    "com.huawei.uikit.hwviewpager.widget.HwViewPager.b",
+    "androidx.viewpager.widget.ViewPager.arrowScroll"
+   ]
+  },
+  {
+   "member": "android.view.View.addTouchables()",
+   "desc": "(Ljava/util/ArrayList;)V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.viewpager.e.addTouchables",
+    "com.huawei.uikit.hwviewpager.widget.HwViewPager.addTouchables",
+    "androidx.viewpager.widget.ViewPager.addTouchables"
+   ]
+  },
+  {
+   "member": "android.view.View.destroyDrawingCache()",
+   "desc": "()V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.l.a",
+    "com.huawei.wiseplayer.util.SubtitleImage.generateBitmap",
+    "com.google.android.material.circularreveal.CircularRevealHelper.destroyCircularRevealCache"
+   ]
+  },
+  {
+   "member": "android.view.View.onOverScrolled()",
+   "desc": "(IIZZ)V",
+   "callers": [
+    "com.huawei.hvi.framework.hyfe.hybridge.webview.BaseSafeWebView.onOverScrolled",
+    "com.huawei.phoneservice.feedback.mvp.base.FeedbackFootOverScrollListView.onOverScrolled",
+    "com.huawei.phoneservice.faq.widget.FaqFootOverScrollListView.onOverScrolled"
+   ]
+  },
+  {
+   "member": "android.view.Window.removeOnFrameMetricsAvailableListener()",
+   "desc": "(Landroid/view/Window$OnFrameMetricsAvailableListener;)V",
+   "callers": [
+    "com.huawei.agconnect.apms.f0.bcd",
+    "androidx.core.app.FrameMetricsAggregator$FrameMetricsApi24Impl.remove",
+    "androidx.core.app.FrameMetricsAggregator$FrameMetricsApi24Impl.stop"
+   ]
+  },
+  {
+   "member": "android.webkit.WebSettings.setGeolocationDatabasePath()",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "bak.e",
+    "com.mgadplus.brower.BaseWebView.a",
+    "com.mgtv.webview.BaseWebView.a"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onFormResubmission()",
+   "desc": "(Landroid/webkit/WebView;Landroid/os/Message;Landroid/os/Message;)V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.y.onFormResubmission",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.onFormResubmission",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.onFormResubmission"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onReceivedHttpAuthRequest()",
+   "desc": "(Landroid/webkit/WebView;Landroid/webkit/HttpAuthHandler;Ljava/lang/String;Ljava/lang/String;)V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.y.onReceivedHttpAuthRequest",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.onReceivedHttpAuthRequest",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.onReceivedHttpAuthRequest"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onReceivedLoginRequest()",
+   "desc": "(Landroid/webkit/WebView;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.y.onReceivedLoginRequest",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.onReceivedLoginRequest",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.onReceivedLoginRequest"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onSafeBrowsingHit()",
+   "desc": "(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;ILandroid/webkit/SafeBrowsingResponse;)V",
+   "callers": [
+    "g17.a",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.onSafeBrowsingHit",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.onSafeBrowsingHit"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onTooManyRedirects()",
+   "desc": "(Landroid/webkit/WebView;Landroid/os/Message;Landroid/os/Message;)V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.y.onTooManyRedirects",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.onTooManyRedirects",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.onTooManyRedirects"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.onUnhandledKeyEvent()",
+   "desc": "(Landroid/webkit/WebView;Landroid/view/KeyEvent;)V",
+   "callers": [
+    "com.huawei.openalliance.ad.views.y.onUnhandledKeyEvent",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.onUnhandledKeyEvent",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.onUnhandledKeyEvent"
+   ]
+  },
+  {
+   "member": "android.webkit.WebViewClient.shouldOverrideKeyEvent()",
+   "desc": "(Landroid/webkit/WebView;Landroid/view/KeyEvent;)Z",
+   "callers": [
+    "com.huawei.openalliance.ad.views.y.shouldOverrideKeyEvent",
+    "com.huawei.secure.android.common.webview.SafeWebView$b.shouldOverrideKeyEvent",
+    "com.huawei.hms.framework.support.KitSafeWebView$WebViewClientWrapper.shouldOverrideKeyEvent"
+   ]
+  },
+  {
+   "member": "android.widget.ImageView.getImageTintMode()",
+   "desc": "()Landroid/graphics/PorterDuff$Mode;",
+   "callers": [
+    "androidx.appcompat.widget.AppCompatImageButton$InspectionCompanion.readProperties",
+    "androidx.appcompat.widget.AppCompatImageView$InspectionCompanion.readProperties",
+    "androidx.core.widget.ImageViewCompat$Api21Impl.getImageTintMode"
+   ]
+  },
+  {
+   "member": "android.widget.Switch.setTrackResource()",
+   "desc": "(I)V",
+   "callers": [
+    "com.huawei.component.mycenter.impl.setting.secondarylaunch.ui.SecondaryLaunchSettingsAdapter.j",
+    "com.huawei.video.boot.impl.oobe.OOBEBaseOperationFragment.initView",
+    "com.huawei.video.boot.impl.ui.dialog.adapter.OOBEAddServiceViewHolder.<init>"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.setTextClassifier()",
+   "desc": "(Landroid/view/textclassifier/TextClassifier;)V",
+   "callers": [
+    "fy.a",
+    "androidx.appcompat.widget.AppCompatTextView.access$901",
+    "androidx.appcompat.widget.AppCompatEditText.access$101"
+   ]
+  },
+  {
+   "member": "android.app.ActivityManager.getProcessesInErrorState()",
+   "desc": "()Ljava/util/List;",
+   "callers": [
+    "com.huawei.agconnect.apms.ijk.abc",
+    "d9k.b"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateActivity()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/app/Activity;",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.DexComponentFactory.instantiateActivity",
+    "androidx.core.app.CoreComponentFactory.instantiateActivity"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.getTargetFragment()",
+   "desc": "()Landroid/app/Fragment;",
+   "callers": [
+    "androidx.preference.PreferenceDialogFragment.getPreference",
+    "androidx.preference.PreferenceDialogFragment.onCreate"
+   ]
+  },
+  {
+   "member": "android.app.SharedElementCallback.onCaptureSharedElementSnapshot()",
+   "desc": "(Landroid/view/View;Landroid/graphics/Matrix;Landroid/graphics/RectF;)Landroid/os/Parcelable;",
+   "callers": [
+    "yfg$a.onCaptureSharedElementSnapshot",
+    "com.google.android.material.transition.platform.MaterialContainerTransformSharedElementCallback.onCaptureSharedElementSnapshot"
+   ]
+  },
+  {
+   "member": "android.content.ClipData.newIntent()",
+   "desc": "(Ljava/lang/CharSequence;Landroid/content/Intent;)Landroid/content/ClipData;",
+   "callers": [
+    "androidx.core.app.RemoteInput.addDataResultToIntent",
+    "androidx.core.app.RemoteInput.setResultsSource"
+   ]
+  },
+  {
+   "member": "android.content.ClipData$Item.getHtmlText()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "androidx.core.content.IntentSanitizer.checkOtherMembers",
+    "androidx.core.content.IntentSanitizer$Api31Impl.checkOtherMembers"
+   ]
+  },
+  {
+   "member": "android.content.Context.checkCallingOrSelfUriPermission()",
+   "desc": "(Landroid/net/Uri;I)I",
+   "callers": [
+    "androidx.documentfile.provider.DocumentsContractApi19.canRead",
+    "androidx.documentfile.provider.DocumentsContractApi19.canWrite"
+   ]
+  },
+  {
+   "member": "android.content.Intent.resolveActivityInfo()",
+   "desc": "(Landroid/content/pm/PackageManager;I)Landroid/content/pm/ActivityInfo;",
+   "callers": [
+    "com.alipay.sdk.m.u.h.a",
+    "com.alipay.sdk.m.u.h.b"
+   ]
+  },
+  {
+   "member": "android.content.Intent.setDataAndTypeAndNormalize()",
+   "desc": "(Landroid/net/Uri;Ljava/lang/String;)Landroid/content/Intent;",
+   "callers": [
+    "com.huawei.openalliance.ad.og.a",
+    "com.huawei.openalliance.ad.utils.k.a"
+   ]
+  },
+  {
+   "member": "android.content.pm.PackageManager.getPreferredActivities()",
+   "desc": "(Ljava/util/List;Ljava/util/List;Ljava/lang/String;)I",
+   "callers": [
+    "com.huawei.openalliance.ad.utils.ch.b",
+    "f17.b"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.getMovie()",
+   "desc": "(I)Landroid/graphics/Movie;",
+   "callers": [
+    "com.volcengine.playlet.res.PluginResources.getMovie",
+    "androidx.appcompat.widget.ResourcesWrapper.getMovie"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.getValue()",
+   "desc": "(Ljava/lang/String;Landroid/util/TypedValue;Z)V",
+   "callers": [
+    "com.volcengine.playlet.res.PluginResources.getValue",
+    "androidx.appcompat.widget.ResourcesWrapper.getValue"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.getValueForDensity()",
+   "desc": "(IILandroid/util/TypedValue;Z)V",
+   "callers": [
+    "com.volcengine.playlet.res.PluginResources.getValueForDensity",
+    "androidx.appcompat.widget.ResourcesWrapper.getValueForDensity"
+   ]
+  },
+  {
+   "member": "android.content.res.Resources.parseBundleExtra()",
+   "desc": "(Ljava/lang/String;Landroid/util/AttributeSet;Landroid/os/Bundle;)V",
+   "callers": [
+    "androidx.appcompat.widget.ResourcesWrapper.parseBundleExtra",
+    "androidx.preference.PreferenceInflater.rInflate"
+   ]
+  },
+  {
+   "member": "android.database.AbstractWindowedCursor.setWindow()",
+   "desc": "(Landroid/database/CursorWindow;)V",
+   "callers": [
+    "com.huawei.hms.common.sqlite.HMSCursorWrapper.setWindow",
+    "net.zetetic.database.sqlcipher.SQLiteCursor.setWindow"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.allocRow()",
+   "desc": "()Z",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.iterCursorWindow",
+    "net.zetetic.database.DatabaseUtils.cursorFillWindow"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.freeLastRow()",
+   "desc": "()V",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.iterCursorWindow",
+    "net.zetetic.database.DatabaseUtils.cursorFillWindow"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getBlob()",
+   "desc": "(II)[B",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.getValue",
+    "org.greenrobot.greendao.internal.FastCursor.getBlob"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getDouble()",
+   "desc": "(II)D",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.getValue",
+    "org.greenrobot.greendao.internal.FastCursor.getDouble"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getFloat()",
+   "desc": "(II)F",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.getValue",
+    "org.greenrobot.greendao.internal.FastCursor.getFloat"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getInt()",
+   "desc": "(II)I",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.getValue",
+    "org.greenrobot.greendao.internal.FastCursor.getInt"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.getLong()",
+   "desc": "(II)J",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.getValue",
+    "org.greenrobot.greendao.internal.FastCursor.getLong"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.putBlob()",
+   "desc": "([BII)Z",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.putValue",
+    "net.zetetic.database.DatabaseUtils.cursorFillWindow"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.putDouble()",
+   "desc": "(DII)Z",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.putValue",
+    "net.zetetic.database.DatabaseUtils.cursorFillWindow"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.putLong()",
+   "desc": "(JII)Z",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.putValue",
+    "net.zetetic.database.DatabaseUtils.cursorFillWindow"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.putNull()",
+   "desc": "(II)Z",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.putValue",
+    "net.zetetic.database.DatabaseUtils.cursorFillWindow"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.putString()",
+   "desc": "(Ljava/lang/String;II)Z",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.putValue",
+    "net.zetetic.database.DatabaseUtils.cursorFillWindow"
+   ]
+  },
+  {
+   "member": "android.database.CursorWindow.setNumColumns()",
+   "desc": "(I)Z",
+   "callers": [
+    "com.huawei.hms.common.data.DataHolder.iterCursorWindow",
+    "net.zetetic.database.DatabaseUtils.cursorFillWindow"
+   ]
+  },
+  {
+   "member": "android.graphics.Bitmap.createBitmap()",
+   "desc": "(Landroid/graphics/Picture;)Landroid/graphics/Bitmap;",
+   "callers": [
+    "ofg.a",
+    "androidx.transition.TransitionUtils$Api28Impl.createBitmap"
+   ]
+  },
+  {
+   "member": "android.graphics.Camera.getLocationX()",
+   "desc": "()F",
+   "callers": [
+    "com.huawei.uikit.animations.drawable.HwGravitationalLoadingDrawable$aijfr.d",
+    "com.huawei.uikit.animations.drawable.HwGravitationalLoadingDrawable$aijfr.e"
+   ]
+  },
+  {
+   "member": "android.graphics.Camera.getLocationY()",
+   "desc": "()F",
+   "callers": [
+    "com.huawei.uikit.animations.drawable.HwGravitationalLoadingDrawable$aijfr.c",
+    "com.huawei.uikit.animations.drawable.HwGravitationalLoadingDrawable$aijfr.e"
+   ]
+  },
+  {
+   "member": "android.graphics.Camera.getLocationZ()",
+   "desc": "()F",
+   "callers": [
+    "com.huawei.uikit.animations.drawable.HwGravitationalLoadingDrawable$aijfr.c",
+    "com.huawei.uikit.animations.drawable.HwGravitationalLoadingDrawable$aijfr.d"
+   ]
+  },
+  {
+   "member": "android.graphics.Color.convert()",
+   "desc": "(Landroid/graphics/ColorSpace;)Landroid/graphics/Color;",
+   "callers": [
+    "ke2.a",
+    "androidx.core.graphics.ColorUtils$Api26Impl.compositeColors"
+   ]
+  },
+  {
+   "member": "android.graphics.Paint.isElegantTextHeight()",
+   "desc": "()Z",
+   "callers": [
+    "androidx.core.text.PrecomputedTextCompat$Params.hashCode",
+    "androidx.core.text.PrecomputedTextCompat$Params.toString"
+   ]
+  },
+  {
+   "member": "android.graphics.RegionIterator.<init>",
+   "desc": "(Landroid/graphics/Region;)V",
+   "callers": [
+    "androidx.core.graphics.RegionKt$iterator$1.<init>",
+    "androidx.core.graphics.RegionKt.forEach"
+   ]
+  },
+  {
+   "member": "android.graphics.YuvImage.getHeight()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.hms.hmsscankit.ScanUtil.decode",
+    "com.huawei.hms.ml.scan.HmsScanFrame.<init>"
+   ]
+  },
+  {
+   "member": "android.graphics.YuvImage.getWidth()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.hms.hmsscankit.ScanUtil.decode",
+    "com.huawei.hms.ml.scan.HmsScanFrame.<init>"
+   ]
+  },
+  {
+   "member": "android.location.GpsSatellite.getPrn()",
+   "desc": "()I",
+   "callers": [
+    "androidx.core.location.GpsStatusWrapper.getConstellationType",
+    "androidx.core.location.GpsStatusWrapper.getSvid"
+   ]
+  },
+  {
+   "member": "android.media.AudioManager.setStreamMute()",
+   "desc": "(IZ)V",
+   "callers": [
+    "gm.b.onDetachedFromWindow",
+    "tc.r1.d"
+   ]
+  },
+  {
+   "member": "android.media.MediaCodec.getOutputImage()",
+   "desc": "(I)Landroid/media/Image;",
+   "callers": [
+    "com.hunantv.media.player.libnative.MgtvMediaCodec.getOutputImage",
+    "com.tencent.thumbplayer.core.codec.tmediacodec.TMediaCodec.getOutputImage"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.setOnExpirationUpdateListener()",
+   "desc": "(Landroid/media/MediaDrm$OnExpirationUpdateListener;Landroid/os/Handler;)V",
+   "callers": [
+    "com.tencent.thumbplayer.core.drm.TPDirectMediaDrm.close",
+    "com.tencent.thumbplayer.core.drm.TPDirectMediaDrm.setOnExpirationUpdateListener"
+   ]
+  },
+  {
+   "member": "android.media.MediaDrm.setPropertyString()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)V",
+   "callers": [
+    "com.google.android.exo2player.drm.this.tt",
+    "com.tencent.thumbplayer.core.drm.TPDirectMediaDrm.setPropertyString"
+   ]
+  },
+  {
+   "member": "android.media.MediaPlayer.setOnTimedTextListener()",
+   "desc": "(Landroid/media/MediaPlayer$OnTimedTextListener;)V",
+   "callers": [
+    "com.huawei.wisevideo.a.c",
+    "tv.danmaku.ijk2.media.player.AndroidMediaPlayer.attachInternalListeners"
+   ]
+  },
+  {
+   "member": "android.media.MediaScannerConnection.isConnected()",
+   "desc": "()Z",
+   "callers": [
+    "sm8.d",
+    "sm8$a.onMediaScannerConnected"
+   ]
+  },
+  {
+   "member": "android.media.MediaScannerConnection.scanFile()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)V",
+   "callers": [
+    "sm8.d",
+    "sm8$a.onMediaScannerConnected"
+   ]
+  },
+  {
+   "member": "android.media.RemoteControlClient$MetadataEditor.putLong()",
+   "desc": "(IJ)Landroid/media/RemoteControlClient$MetadataEditor;",
+   "callers": [
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplBase.buildRccMetadata",
+    "android.support.v4.media.session.MediaSessionCompat$MediaSessionImplApi19.buildRccMetadata"
+   ]
+  },
+  {
+   "member": "android.media.TimedText.getText()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.huawei.wisevideo.a.a",
+    "tv.danmaku.ijk2.media.player.AndroidMediaPlayer$AndroidMediaPlayerListenerHolder.onTimedText"
+   ]
+  },
+  {
+   "member": "android.media.browse.MediaBrowser.getExtras()",
+   "desc": "()Landroid/os/Bundle;",
+   "callers": [
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21.getExtras",
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21.onConnected"
+   ]
+  },
+  {
+   "member": "android.media.browse.MediaBrowser.getSessionToken()",
+   "desc": "()Landroid/media/session/MediaSession$Token;",
+   "callers": [
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21.getSessionToken",
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21.onConnected"
+   ]
+  },
+  {
+   "member": "android.media.browse.MediaBrowser.isConnected()",
+   "desc": "()Z",
+   "callers": [
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21.getItem",
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21.isConnected"
+   ]
+  },
+  {
+   "member": "android.media.browse.MediaBrowser.subscribe()",
+   "desc": "(Ljava/lang/String;Landroid/media/browse/MediaBrowser$SubscriptionCallback;)V",
+   "callers": [
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi26.subscribe",
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21.subscribe"
+   ]
+  },
+  {
+   "member": "android.media.browse.MediaBrowser.unsubscribe()",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi26.unsubscribe",
+    "android.support.v4.media.MediaBrowserCompat$MediaBrowserImplApi21.unsubscribe"
+   ]
+  },
+  {
+   "member": "android.net.LocalServerSocket.<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "com.hunantv.imgo.log.b.d.d",
+    "com.mgtv.data.aphone.core.i.b.d.d"
+   ]
+  },
+  {
+   "member": "android.net.LocalServerSocket.accept()",
+   "desc": "()Landroid/net/LocalSocket;",
+   "callers": [
+    "com.hunantv.imgo.log.b.d$a.run",
+    "com.mgtv.data.aphone.core.i.b.d$a.run"
+   ]
+  },
+  {
+   "member": "android.net.LocalSocket.connect()",
+   "desc": "(Landroid/net/LocalSocketAddress;)V",
+   "callers": [
+    "com.hunantv.imgo.log.a.a$a.b",
+    "com.mgtv.data.aphone.core.i.a$a.b"
+   ]
+  },
+  {
+   "member": "android.net.LocalSocketAddress.<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "callers": [
+    "com.hunantv.imgo.log.a.a$a.b",
+    "com.mgtv.data.aphone.core.i.a$a.b"
+   ]
+  },
+  {
+   "member": "android.net.Network.bindSocket()",
+   "desc": "(Ljava/io/FileDescriptor;)V",
+   "callers": [
+    "com.tencent.qqlive.tvkplayer.oal.network.TVKCellularNetworkBind.bindCellularNetwork",
+    "com.tencent.thumbplayer.core.datatransport.apiinner.TPDataTransportTaskListenerMgr.handleCallbackMessage"
+   ]
+  },
+  {
+   "member": "android.net.Network.writeToParcel()",
+   "desc": "(Landroid/os/Parcel;I)V",
+   "callers": [
+    "com.huawei.hms.wireless.INetworkCallback$Stub$a.onAvailable",
+    "com.huawei.hms.wireless.INetworkCallback$Stub$a.onLost"
+   ]
+  },
+  {
+   "member": "android.net.Proxy.getHost()",
+   "desc": "(Landroid/content/Context;)Ljava/lang/String;",
+   "callers": [
+    "ulk.b",
+    "hu.p2.e"
+   ]
+  },
+  {
+   "member": "android.net.SSLCertificateSocketFactory.setHostname()",
+   "desc": "(Ljava/net/Socket;Ljava/lang/String;)V",
+   "callers": [
+    "com.alibaba.mtl.log.d.v.createSocket",
+    "yhl.createSocket"
+   ]
+  },
+  {
+   "member": "android.net.http.SslCertificate.saveState()",
+   "desc": "(Landroid/net/http/SslCertificate;)Landroid/os/Bundle;",
+   "callers": [
+    "com.huawei.openalliance.ad.views.web.a.a",
+    "com.huawei.secure.android.common.ssl.util.b.a"
+   ]
+  },
+  {
+   "member": "android.net.http.SslError.getCertificate()",
+   "desc": "()Landroid/net/http/SslCertificate;",
+   "callers": [
+    "com.huawei.openalliance.ad.views.web.f.a",
+    "com.huawei.secure.android.common.ssl.WebViewSSLCheck.checkServerCertificateNew"
+   ]
+  },
+  {
+   "member": "android.opengl.GLDebugHelper.wrap()",
+   "desc": "(Ljavax/microedition/khronos/opengles/GL;ILjava/io/Writer;)Ljavax/microedition/khronos/opengles/GL;",
+   "callers": [
+    "com.hunantv.media.alpha.MgtvGLSurfaceView$EglHelper.createGL",
+    "com.hunantv.media.alpha.MgtvGLTextureView$EglHelper.createGL"
+   ]
+  },
+  {
+   "member": "android.os.MemoryFile.<init>",
+   "desc": "(Ljava/lang/String;I)V",
+   "callers": [
+    "com.huawei.hms.support.api.common.ExceedDataHelper.transformDataFromMemoryFile",
+    "com.huawei.hiai.pdk.dataservice.IdsMainData$IdsDataValues.setMemoryFile"
+   ]
+  },
+  {
+   "member": "android.os.MemoryFile.close()",
+   "desc": "()V",
+   "callers": [
+    "com.huawei.hms.support.api.common.ExceedDataHelper.transformDataFromMemoryFile",
+    "com.huawei.hiai.pdk.dataservice.IdsMainData$IdsDataValues$2.onResult"
+   ]
+  },
+  {
+   "member": "android.os.MemoryFile.writeBytes()",
+   "desc": "([BIII)V",
+   "callers": [
+    "com.huawei.hms.support.api.common.ExceedDataHelper.transformDataFromMemoryFile",
+    "com.huawei.hiai.pdk.dataservice.IdsMainData$IdsDataValues.setMemoryFile"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.createFromBitmap()",
+   "desc": "(Landroid/renderscript/RenderScript;Landroid/graphics/Bitmap;)Landroid/renderscript/Allocation;",
+   "callers": [
+    "com.mgmi.g.d.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.createTyped()",
+   "desc": "(Landroid/renderscript/RenderScript;Landroid/renderscript/Type;)Landroid/renderscript/Allocation;",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.Allocation.getType()",
+   "desc": "()Landroid/renderscript/Type;",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.BaseObj.destroy()",
+   "desc": "()V",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.renderscript.RenderScript.destroy()",
+   "desc": "()V",
+   "callers": [
+    "com.mgadplus.Imagework.a.b.a",
+    "com.huawei.openalliance.ad.utils.bb.a"
+   ]
+  },
+  {
+   "member": "android.telephony.CellSignalStrengthCdma.getDbm()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.hms.framework.common.NetworkUtil.getMobileSingalStrengthUpPPlatfrom",
+    "com.huawei.hiassistant.platform.framework.commander.networkcheck.NetworkRsrpCommander.onSignalStrengthsChanged"
+   ]
+  },
+  {
+   "member": "android.telephony.CellSignalStrengthWcdma.getDbm()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.hms.framework.common.NetworkUtil.getMobileSingalStrengthUpPPlatfrom",
+    "com.huawei.hiassistant.platform.framework.commander.networkcheck.NetworkRsrpCommander.onSignalStrengthsChanged"
+   ]
+  },
+  {
+   "member": "android.telephony.SubscriptionManager.getDefaultDataSubscriptionId()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.hms.framework.common.NetworkUtil.getTrafficCardTelephonyManager",
+    "com.tencent.qqlive.modules.vb.netstate.impl.SimCardSubscriptionManager.getActiveDataTrafficCardSubId"
+   ]
+  },
+  {
+   "member": "android.text.method.Touch.onTouchEvent()",
+   "desc": "(Landroid/widget/TextView;Landroid/text/Spannable;Landroid/view/MotionEvent;)Z",
+   "callers": [
+    "dxl.onTouchEvent",
+    "androidx.core.text.method.LinkMovementMethodCompat.onTouchEvent"
+   ]
+  },
+  {
+   "member": "android.view.FrameMetrics.getMetric()",
+   "desc": "(I)J",
+   "callers": [
+    "com.huawei.agconnect.apms.f0.onFrameMetricsAvailable",
+    "androidx.core.app.FrameMetricsAggregator$FrameMetricsApi24Impl$1.onFrameMetricsAvailable"
+   ]
+  },
+  {
+   "member": "android.view.KeyEvent.getKeyData()",
+   "desc": "(Landroid/view/KeyCharacterMap$KeyData;)Z",
+   "callers": [
+    "androidx.appcompat.view.menu.MenuBuilder.findItemWithShortcutForKey",
+    "androidx.appcompat.view.menu.MenuBuilder.findItemsWithShortcutForKey"
+   ]
+  },
+  {
+   "member": "android.view.View.dispatchConfigurationChanged()",
+   "desc": "(Landroid/content/res/Configuration;)V",
+   "callers": [
+    "com.huawei.videodetail.impl.activity.vod.VodDetailActivity.onConfigurationChanged",
+    "com.huawei.component.livedetail.impl.singleview.SimpleSingleViewAdapter.c"
+   ]
+  },
+  {
+   "member": "android.view.View.getClipToOutline()",
+   "desc": "()Z",
+   "callers": [
+    "k0.u5.getManualClipPath",
+    "k0.u5.a"
+   ]
+  },
+  {
+   "member": "android.view.View.setNextFocusRightId()",
+   "desc": "(I)V",
+   "callers": [
+    "com.huawei.appgallery.agd.widget.AgdDownloadButton.o",
+    "com.google.android.material.datepicker.MaterialCalendarGridView.<init>"
+   ]
+  },
+  {
+   "member": "android.view.View.startActionMode()",
+   "desc": "(Landroid/view/ActionMode$Callback;)Landroid/view/ActionMode;",
+   "callers": [
+    "com.huawei.uikit.hwrecyclerview.widget.bqmxo.a",
+    "com.huawei.uikit.hwrecyclerview.widget.bqmxo.b"
+   ]
+  },
+  {
+   "member": "android.view.Window.getSharedElementEnterTransition()",
+   "desc": "()Landroid/transition/Transition;",
+   "callers": [
+    "com.huawei.himovie.component.contability.impl.web.ShareEleAnimActivity.X",
+    "com.google.android.material.transition.platform.MaterialContainerTransformSharedElementCallback.setUpEnterTransform"
+   ]
+  },
+  {
+   "member": "android.view.Window.setEnterTransition()",
+   "desc": "(Landroid/transition/Transition;)V",
+   "callers": [
+    "com.huawei.himovie.component.search.impl.activity.SearchActivity.X",
+    "com.huawei.transitionengine.transition.ActivityTransition.h"
+   ]
+  },
+  {
+   "member": "android.view.Window.setSharedElementEnterTransition()",
+   "desc": "(Landroid/transition/Transition;)V",
+   "callers": [
+    "com.huawei.himovie.component.search.impl.activity.SearchActivity.X",
+    "com.huawei.transitionengine.transition.ActivityTransition.h"
+   ]
+  },
+  {
+   "member": "android.view.Window$Callback.onProvideKeyboardShortcuts()",
+   "desc": "(Ljava/util/List;Landroid/view/Menu;I)V",
+   "callers": [
+    "androidx.appcompat.view.WindowCallbackWrapper$Api24Impl.onProvideKeyboardShortcuts",
+    "hu.a1.onProvideKeyboardShortcuts"
+   ]
+  },
+  {
+   "member": "android.view.contentcapture.ContentCaptureSession.newViewStructure()",
+   "desc": "(Landroid/view/View;)Landroid/view/ViewStructure;",
+   "callers": [
+    "s2l.a",
+    "androidx.core.view.contentcapture.ContentCaptureSessionCompat$Api29Impl.newViewStructure"
+   ]
+  },
+  {
+   "member": "android.webkit.ServiceWorkerController.setServiceWorkerClient()",
+   "desc": "(Landroid/webkit/ServiceWorkerClient;)V",
+   "callers": [
+    "androidx.webkit.internal.ApiHelperForN.setServiceWorkerClient",
+    "androidx.webkit.internal.ApiHelperForN.setServiceWorkerClientCompat"
+   ]
+  },
+  {
+   "member": "android.webkit.WebSettings.setLightTouchEnabled()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.mgadplus.brower.BaseWebView.a",
+    "com.mgtv.webview.BaseWebView.a"
+   ]
+  },
+  {
+   "member": "android.webkit.WebView.findAddress()",
+   "desc": "(Ljava/lang/String;)Ljava/lang/String;",
+   "callers": [
+    "com.tencent.smtt.sdk.i1.findAddress",
+    "androidx.core.text.util.LinkifyCompat.findAddress"
+   ]
+  },
+  {
+   "member": "android.webkit.WebView.onOverScrolled()",
+   "desc": "(IIZZ)V",
+   "callers": [
+    "com.tencent.smtt.sdk.h1.a",
+    "com.tencent.smtt.sdk.h1.onOverScrolled"
+   ]
+  },
+  {
+   "member": "android.webkit.WebView.setVerticalScrollbarOverlay()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.alipay.sdk.m.x.e.c",
+    "com.tencent.smtt.sdk.i1.setVerticalScrollbarOverlay"
+   ]
+  },
+  {
+   "member": "android.widget.EditText.onTextContextMenuItem()",
+   "desc": "(I)Z",
+   "callers": [
+    "com.huawei.uikit.hwedittext.widget.HwEditText.onTextContextMenuItem",
+    "androidx.appcompat.widget.AppCompatEditText.onTextContextMenuItem"
+   ]
+  },
+  {
+   "member": "android.widget.ImageView.onVisibilityAggregated()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.tencent.qqlive.modules.vb.image.impl.VBImageView.onVisibilityAggregated",
+    "com.tencent.qqlive.imagelib.view.TXImageView.onVisibilityAggregated"
+   ]
+  },
+  {
+   "member": "android.widget.ProgressBar.setMinHeight()",
+   "desc": "(I)V",
+   "callers": [
+    "r66.a",
+    "m66.a"
+   ]
+  },
+  {
+   "member": "android.widget.ScrollView.executeKeyEvent()",
+   "desc": "(Landroid/view/KeyEvent;)Z",
+   "callers": [
+    "com.huawei.hms.update.ui.HwAlertController.onKeyDown",
+    "com.huawei.hms.update.ui.HwAlertController.onKeyUp"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.getExtendedPaddingBottom()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.uikit.hwspinner.widget.HwSpinnerTextView.b",
+    "com.huawei.uikit.hwtextview.widget.HwTextView.b"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.getExtendedPaddingTop()",
+   "desc": "()I",
+   "callers": [
+    "com.huawei.uikit.hwspinner.widget.HwSpinnerTextView.b",
+    "com.huawei.uikit.hwtextview.widget.HwTextView.b"
+   ]
+  },
+  {
+   "member": "android.widget.TextView.getTextClassifier()",
+   "desc": "()Landroid/view/textclassifier/TextClassifier;",
+   "callers": [
+    "androidx.appcompat.widget.AppCompatTextView.access$501",
+    "androidx.appcompat.widget.AppCompatEditText.access$001"
+   ]
+  },
+  {
+   "member": "dalvik.system.DexFile.loadDex()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;I)Ldalvik/system/DexFile;",
+   "callers": [
+    "avk.n",
+    "com.volcengine.playlet.e.b.b"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityServiceInfo.getCapabilities()",
+   "desc": "()I",
+   "callers": [
+    "androidx.core.accessibilityservice.AccessibilityServiceInfoCompat.getCapabilities"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityServiceInfo.getSettingsActivityName()",
+   "desc": "()Ljava/lang/String;",
+   "callers": [
+    "com.google.android.material.textfield.MaterialAutoCompleteTextView.isSwitchAccessEnabled"
+   ]
+  },
+  {
+   "member": "android.accessibilityservice.AccessibilityServiceInfo.loadDescription()",
+   "desc": "(Landroid/content/pm/PackageManager;)Ljava/lang/String;",
+   "callers": [
+    "androidx.core.accessibilityservice.AccessibilityServiceInfoCompat.loadDescription"
+   ]
+  },
+  {
+   "member": "android.app.Activity.getMediaController()",
+   "desc": "()Landroid/media/session/MediaController;",
+   "callers": [
+    "android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21.getMediaController"
+   ]
+  },
+  {
+   "member": "android.app.Activity.isLaunchedFromBubble()",
+   "desc": "()Z",
+   "callers": [
+    "androidx.core.app.ActivityCompat$Api31Impl.isLaunchedFromBubble"
+   ]
+  },
+  {
+   "member": "android.app.Activity.registerScreenCaptureCallback()",
+   "desc": "(Ljava/util/concurrent/Executor;Landroid/app/Activity$ScreenCaptureCallback;)V",
+   "callers": [
+    "tcf.a"
+   ]
+  },
+  {
+   "member": "android.app.Activity.setMediaController()",
+   "desc": "(Landroid/media/session/MediaController;)V",
+   "callers": [
+    "android.support.v4.media.session.MediaControllerCompat$MediaControllerImplApi21.setMediaController"
+   ]
+  },
+  {
+   "member": "android.app.Activity.unregisterScreenCaptureCallback()",
+   "desc": "(Landroid/app/Activity$ScreenCaptureCallback;)V",
+   "callers": [
+    "rcf.a"
+   ]
+  },
+  {
+   "member": "android.app.ActivityManager.getLauncherLargeIconSize()",
+   "desc": "()I",
+   "callers": [
+    "androidx.core.graphics.drawable.IconCompat.addToShortcutIntent"
+   ]
+  },
+  {
+   "member": "android.app.ActivityManager.isActivityStartAllowedOnDisplay()",
+   "desc": "(Landroid/content/Context;ILandroid/content/Intent;)Z",
+   "callers": [
+    "iy.a"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateApplication()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;)Landroid/app/Application;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateApplication"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateProvider()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;)Landroid/content/ContentProvider;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateProvider"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateReceiver()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/content/BroadcastReceiver;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateReceiver"
+   ]
+  },
+  {
+   "member": "android.app.AppComponentFactory.instantiateService()",
+   "desc": "(Ljava/lang/ClassLoader;Ljava/lang/String;Landroid/content/Intent;)Landroid/app/Service;",
+   "callers": [
+    "androidx.core.app.CoreComponentFactory.instantiateService"
+   ]
+  },
+  {
+   "member": "android.app.AppOpsManager.noteProxyOp()",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)I",
+   "callers": [
+    "androidx.core.app.AppOpsManagerCompat$Api23Impl.noteProxyOp"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.getUserVisibleHint()",
+   "desc": "()Z",
+   "callers": [
+    "com.huawei.im.live.mission.user.expose.impl.LiveMissionUserExposeImpl.refreshLiveMissionForViewer"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.onPictureInPictureModeChanged()",
+   "desc": "(Z)V",
+   "callers": [
+    "com.huawei.himovie.livesdk.vswidget.dialog.base.DarkAlertDialog.onPictureInPictureModeChanged"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.startActivity()",
+   "desc": "(Landroid/content/Intent;Landroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.ComponentManager.realStartActivity"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.startActivityForResult()",
+   "desc": "(Landroid/content/Intent;ILandroid/os/Bundle;)V",
+   "callers": [
+    "com.volcengine.playlet.ComponentManager.realStartActivityForResult"
+   ]
+  },
+  {
+   "member": "android.app.Fragment.startIntentSenderForResult()",
+   "desc": "(Landroid/content/IntentSender;ILandroid/content/Intent;IIILandroid/os/Bundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.aidl.RemoteUIModule.startActivityForResult"
+   ]
+  },
+  {
+   "member": "android.app.GrammaticalInflectionManager.getApplicationGrammaticalGender()",
+   "desc": "()I",
+   "callers": [
+    "androidx.core.app.GrammaticalInflectionManagerCompat$Api34Impl.getApplicationGrammaticalGender"
+   ]
+  },
+  {
+   "member": "android.app.GrammaticalInflectionManager.setRequestedApplicationGrammaticalGender()",
+   "desc": "(I)V",
+   "callers": [
+    "androidx.core.app.GrammaticalInflectionManagerCompat$Api34Impl.setRequestedApplicationGrammaticalGender"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.acquireLooperManager()",
+   "desc": "(Landroid/os/Looper;)Landroid/os/TestLooperManager;",
+   "callers": [
+    "t83.a"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.addMonitor()",
+   "desc": "(Landroid/app/Instrumentation$ActivityMonitor;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.addMonitor"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.addMonitor()",
+   "desc": "(Landroid/content/IntentFilter;Landroid/app/Instrumentation$ActivityResult;Z)Landroid/app/Instrumentation$ActivityMonitor;",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.addMonitor"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.addMonitor()",
+   "desc": "(Ljava/lang/String;Landroid/app/Instrumentation$ActivityResult;Z)Landroid/app/Instrumentation$ActivityMonitor;",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.addMonitor"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.addResults()",
+   "desc": "(Landroid/os/Bundle;)V",
+   "callers": [
+    "r83.a"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnCreate()",
+   "desc": "(Landroid/app/Activity;Landroid/os/Bundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnCreate"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnCreate()",
+   "desc": "(Landroid/app/Activity;Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnCreate"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnDestroy()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnDestroy"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnNewIntent()",
+   "desc": "(Landroid/app/Activity;Landroid/content/Intent;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnNewIntent"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnPause()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnPause"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnPostCreate()",
+   "desc": "(Landroid/app/Activity;Landroid/os/Bundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnPostCreate"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnPostCreate()",
+   "desc": "(Landroid/app/Activity;Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnPostCreate"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnRestart()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnRestart"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnRestoreInstanceState()",
+   "desc": "(Landroid/app/Activity;Landroid/os/Bundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnRestoreInstanceState"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnRestoreInstanceState()",
+   "desc": "(Landroid/app/Activity;Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnRestoreInstanceState"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnResume()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnResume"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnSaveInstanceState()",
+   "desc": "(Landroid/app/Activity;Landroid/os/Bundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnSaveInstanceState"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnSaveInstanceState()",
+   "desc": "(Landroid/app/Activity;Landroid/os/Bundle;Landroid/os/PersistableBundle;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnSaveInstanceState"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnStart()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnStart"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnStop()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnStop"
+   ]
+  },
+  {
+   "member": "android.app.Instrumentation.callActivityOnUserLeaving()",
+   "desc": "(Landroid/app/Activity;)V",
+   "callers": [
+    "com.huawei.hmf.orb.dexloader.internal.DefaultInstrumentation.callActivityOnUserLeaving"
+   ]
+  }
+ ],
+ "missing_classes": [
+  "android.media.MediaDrm (87)",
+  "android.app.Instrumentation (68)",
+  "android.app.ActivityManager$ProcessErrorStateInfo (29)",
+  "android.webkit.SslErrorHandler (24)",
+  "android.net.LocalSocket (21)",
+  "android.media.browse.MediaBrowser (19)",
+  "android.renderscript.Allocation (19)",
+  "android.net.Proxy (18)",
+  "android.view.FrameMetrics (18)",
+  "android.graphics.YuvImage (17)",
+  "android.media.MediaScannerConnection (17)",
+  "android.media.RemoteControlClient$MetadataEditor (17)",
+  "android.net.http.SslError (16)",
+  "android.database.AbstractWindowedCursor (15)",
+  "android.location.GnssStatus (15)",
+  "android.net.LocalServerSocket (14)",
+  "android.media.RemoteControlClient (12)",
+  "android.renderscript.ScriptIntrinsicBlur (12)",
+  "android.media.ExifInterface (11)",
+  "android.os.MemoryFile (10)",
+  "android.renderscript.RenderScript (10)",
+  "android.service.media.MediaBrowserService (10)",
+  "android.view.WindowInsetsAnimationController (10)",
+  "android.app.SharedElementCallback (8)",
+  "android.location.GpsSatellite (8)",
+  "android.net.SSLCertificateSocketFactory (8)",
+  "android.telephony.CellSignalStrengthLte (8)",
+  "android.telephony.SignalStrength (8)",
+  "android.view.inspector.PropertyReader (8)",
+  "android.webkit.ServiceWorkerWebSettings (8)",
+  "android.icu.text.DateFormat$HourCycle (7)",
+  "android.media.MediaDrm$ProvisionRequest (7)",
+  "android.os.SharedMemory (7)",
+  "android.renderscript.Type$Builder (7)",
+  "android.telephony.CellSignalStrengthNr (7)",
+  "android.graphics.Movie (6)",
+  "android.media.MediaDrm$KeyRequest (6)",
+  "android.renderscript.Element (6)",
+  "android.telephony.SubscriptionManager (6)",
+  "android.view.inspector.PropertyMapper (6)",
+  "android.app.Presentation (5)",
+  "android.drm.DrmManagerClient (5)",
+  "android.graphics.RegionIterator (5)",
+  "android.telephony.SubscriptionInfo (5)",
+  "android.text.DynamicLayout (5)",
+  "android.view.Display$HdrCapabilities (5)",
+  "android.webkit.TracingConfig$Builder (5)",
+  "android.accessibilityservice.AccessibilityServiceInfo (4)",
+  "android.graphics.drawable.AnimatedImageDrawable (4)",
+  "android.location.GpsStatus (4)",
+  "android.media.TimedText (4)",
+  "android.media.browse.MediaBrowser$MediaItem (4)",
+  "android.net.LocalSocketAddress (4)",
+  "android.service.media.MediaBrowserService$Result (4)",
+  "android.view.PixelCopy (4)",
+  "android.webkit.ServiceWorkerController (4)",
+  "android.webkit.TracingController (4)",
+  "android.webkit.WebMessagePort (4)",
+  "android.location.GnssMeasurementsEvent$Callback (3)",
+  "android.media.MediaMetadataEditor (3)",
+  "android.media.VolumeProvider (3)",
+  "android.net.http.SslCertificate (3)",
+  "android.renderscript.ScriptIntrinsicYuvToRGB (3)",
+  "android.telephony.CellSignalStrength (3)",
+  "android.telephony.PhoneNumberUtils (3)",
+  "android.telephony.mbms.ServiceInfo (3)",
+  "android.text.method.Touch (3)",
+  "android.view.SoundEffectConstants (3)",
+  "android.view.translation.ViewTranslationRequest$Builder (3)",
+  "android.webkit.ClientCertRequest (3)",
+  "android.webkit.SafeBrowsingResponse (3)",
+  "android.webkit.WebMessage (3)",
+  "android.app.GrammaticalInflectionManager (2)",
+  "android.content.Loader (2)",
+  "android.content.res.loader.ResourcesLoader (2)",
+  "android.graphics.drawable.AnimatedStateListDrawable (2)",
+  "android.icu.text.DateTimePatternGenerator (2)",
+  "android.icu.text.ListFormatter (2)",
+  "android.location.GnssStatus$Callback (2)",
+  "android.media.MediaDrm$KeyStatus (2)",
+  "android.net.wifi.WifiConfiguration (2)",
+  "android.opengl.GLDebugHelper (2)",
+  "android.renderscript.BaseObj (2)",
+  "android.telephony.CellSignalStrengthCdma (2)",
+  "android.telephony.CellSignalStrengthWcdma (2)",
+  "android.telephony.SubscriptionManager$OnSubscriptionsChangedListener (2)",
+  "android.text.method.ReplacementTransformationMethod (2)",
+  "android.text.method.SingleLineTransformationMethod (2)",
+  "android.util.EventLog (2)",
+  "android.view.textclassifier.TextClassifier (2)",
+  "android.webkit.WebMessagePort$WebMessageCallback (2)",
+  "dalvik.system.DexFile (2)",
+  "android.app.ForegroundServiceStartNotAllowedException (1)",
+  "android.app.LoaderManager (1)",
+  "android.app.SharedElementCallback$OnSharedElementsReadyListener (1)",
+  "android.app.usage.ConfigurationStats (1)",
+  "android.content.CursorLoader (1)",
+  "android.content.Intent$ShortcutIconResource (1)",
+  "android.content.pm.LabeledIntent (1)",
+  "android.content.res.loader.ResourcesProvider (1)",
+  "android.gesture.GestureOverlayView (1)",
+  "android.graphics.drawable.ColorStateListDrawable (1)",
+  "android.hardware.HardwareBuffer (1)",
+  "android.media.AudioRecordingConfiguration (1)",
+  "android.media.MediaDrmException (1)",
+  "android.media.browse.MediaBrowser$ConnectionCallback (1)",
+  "android.media.browse.MediaBrowser$ItemCallback (1)",
+  "android.media.browse.MediaBrowser$SubscriptionCallback (1)",
+  "android.net.SSLSessionCache (1)",
+  "android.net.http.SslCertificate$DName (1)",
+  "android.os.NetworkOnMainThreadException (1)",
+  "android.renderscript.Allocation$MipmapControl (1)",
+  "android.renderscript.RenderScript$RSMessageHandler (1)",
+  "android.service.media.MediaBrowserService$BrowserRoot (1)",
+  "android.telephony.CellInfo (1)",
+  "android.telephony.CellInfoCdma (1)",
+  "android.telephony.CellInfoGsm (1)",
+  "android.telephony.CellInfoLte (1)",
+  "android.telephony.CellInfoWcdma (1)",
+  "android.telephony.CellSignalStrengthGsm (1)",
+  "android.telephony.CellSignalStrengthTdscdma (1)",
+  "android.telephony.ServiceState (1)",
+  "android.text.style.TtsSpan$Builder (1)",
+  "android.text.style.TtsSpan$VerbatimBuilder (1)",
+  "android.transition.PatternPathMotion (1)",
+  "android.view.DragAndDropPermissions (1)",
+  "android.view.RoundedCorner (1)",
+  "android.view.inspector.InspectionCompanion$UninitializedPropertyMapException (1)",
+  "android.view.textclassifier.TextClassificationManager (1)",
+  "android.view.translation.TranslationRequestValue (1)",
+  "android.view.translation.TranslationResponseValue (1)",
+  "android.view.translation.ViewTranslationResponse (1)",
+  "android.webkit.HttpAuthHandler (1)",
+  "android.webkit.RenderProcessGoneDetail (1)",
+  "android.webkit.ServiceWorkerClient (1)",
+  "android.webkit.WebStorage$QuotaUpdater (1)",
+  "android.webkit.WebView$VisualStateCallback (1)",
+  "android.webkit.WebViewRenderProcess (1)"
+ ],
+ "java_gaps": [
+  "backport  org/threeten/bp/ (java.time: the ThreeTen backport, BSD licence)",
+  "NO HELPER  java/lang/Float.max(FF)F  x1",
+  "NO HELPER  java/lang/Float.min(FF)F  x2",
+  "NO HELPER  java/math/BigInteger.longValueExact()J  x1",
+  "NO HELPER  java/security/PrivateKey.destroy()V  x1",
+  "NO HELPER  java/security/cert/PKIXCertPathChecker.check(Ljava/security/cert/Certificate;)V  x1",
+  "NO HELPER  java/util/zip/ZipFile.<init>(Ljava/io/File;Ljava/nio/charset/Charset;)V  x3",
+  "NO HELPER  java/util/zip/ZipFile.<init>(Ljava/lang/String;Ljava/nio/charset/Charset;)V  x2",
+  "NO HELPER  java/util/zip/ZipInputStream.<init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V  x1",
+  "NO HELPER  javax/net/ssl/SSLParameters.setEndpointIdentificationAlgorithm(Ljava/lang/String;)V  x1",
+  "class not in rt  java/awt/Color  x6",
+  "class not in rt  java/awt/Font  x4",
+  "class not in rt  java/awt/Point  x1",
+  "class not in rt  java/awt/Rectangle  x1",
+  "class not in rt  java/beans/ConstructorProperties  x1",
+  "class not in rt  java/beans/Transient  x1",
+  "class not in rt  java/security/cert/Extension  x5",
+  "class not in rt  java/security/cert/PKIXRevocationChecker  x9",
+  "class not in rt  javax/annotation/meta/When  x4",
+  "class not in rt  javax/microedition/khronos/egl/EGL10  x98",
+  "class not in rt  javax/microedition/khronos/egl/EGLContext  x9",
+  "class not in rt  javax/microedition/khronos/opengles/GL10  x73",
+  "class not in rt  javax/microedition/khronos/opengles/GL11  x18",
+  "class not in rt  javax/money/CurrencyUnit  x1",
+  "class not in rt  javax/money/Monetary  x1",
+  "class not in rt  javax/naming/directory/Attribute  x1",
+  "class not in rt  javax/naming/directory/Attributes  x1",
+  "class not in rt  javax/naming/directory/DirContext  x1",
+  "class not in rt  javax/naming/directory/InitialDirContext  x1",
+  "class not in rt  javax/portlet/ActionRequest  x6",
+  "class not in rt  javax/servlet/ServletContext  x2",
+  "class not in rt  javax/servlet/ServletContextEvent  x2",
+  "class not in rt  javax/servlet/ServletOutputStream  x1",
+  "class not in rt  javax/servlet/http/HttpServletRequest  x10",
+  "class not in rt  javax/servlet/http/HttpServletResponse  x7",
+  "class not in rt  javax/ws/rs/WebApplicationException  x2",
+  "class not in rt  javax/ws/rs/core/Configuration  x5",
+  "class not in rt  javax/ws/rs/core/FeatureContext  x5",
+  "class not in rt  javax/ws/rs/core/MediaType  x1",
+  "class not in rt  javax/ws/rs/ext/ContextResolver  x1",
+  "class not in rt  javax/ws/rs/ext/Providers  x2"
+ ],
+ "java_used_at_run_time": [],
+ "play_services": [],
+ "native_libraries": [
+  "libDmSdk.so",
+  "libDownloadProxy.so",
+  "libEncryptorP.so",
+  "libFlowReporter.so",
+  "libImBase.so",
+  "libImgoFfmpeg4.so",
+  "libImgoHelp.so",
+  "libImgoMediaPlayer_5.8.7.so",
+  "libImgoexs.so",
+  "libMMANDKSignature.so",
+  "libMZSignature.so",
+  "libOTTPR.so",
+  "libOTTPR_CMyDot.so",
+  "libOttCaInterface.so",
+  "libOttSoftChinaDrm.so",
+  "libad_crypto.so",
+  "libaegissec.so",
+  "libaliplayer.so",
+  "libalixplayer.so",
+  "libapminsighta.so",
+  "libapminsightb.so",
+  "libapms_ndk_anr.so",
+  "libavif-jni.so",
+  "libc++_shared.so",
+  "libcrypto.1.1.so",
+  "libcurl.so",
+  "libdmpbase.so",
+  "libdmsdk_android.so",
+  "libdnautils.so",
+  "libdownloader.so",
+  "libdt_player_jni.so",
+  "libeop.so",
+  "libffmpeg.so",
+  "libffmpeg_neon.so",
+  "libgifimage.so",
+  "libglide-webp.so",
+  "libijiami_release01.so",
+  "libijkffmpeg2.so",
+  "libijkplayer2.so",
+  "libijksdl2.so",
+  "libijm_linker.so",
+  "libimagepipeline.so",
+  "libmgasn.so",
+  "libmgtvp2p.so",
+  "libmmkv.so",
+  "libnative-filters.so",
+  "libnative-imagetranscoder.so",
+  "libntkhttp.so",
+  "libopr.so",
+  "libopus_voicekit.so",
+  "libottchinadrm.so",
+  "libottwidevine.so",
+  "libpcdn_acc.so",
+  "libplaylet_direct_dex.so",
+  "libplayletflipped.so",
+  "libqimei.so",
+  "libscannative.so",
+  "libsgavmp.so",
+  "libsgavmpso-5.4.29.so",
+  "libsgmain.so",
+  "libsgmainso-5.4.9901.so",
+  "libsgsecuritybody.so",
+  "libsgsecuritybodyso-5.4.66.so",
+  "libsqlcipher.so",
+  "libssl.1.1.so",
+  "libste_ca.so",
+  "libste_ta.so",
+  "libthread_sched.so",
+  "libtquic.so",
+  "libtquic_static.so",
+  "libturingbase.so",
+  "libtvkplayer.so",
+  "libtvkqmp.so",
+  "libucs-credential.so",
+  "libucs-kms.so",
+  "libuencrypt.so",
+  "libwiseffvplayer.so",
+  "libwiseplayer.so"
+ ],
+ "native_translation": [],
+ "native_methods_hit": [],
+ "errors_caught": [
+  {
+   "error": "Application.attachBaseContext: java.lang.NoClassDefFoundError: java/security/acl/NotOwnerException",
+   "times": 3
+  },
+  {
+   "error": "provider com.huawei.xcom.provider.InitProvider: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log",
+   "times": 3
+  },
+  {
+   "error": "provider com.huawei.video.boot.impl.oobe.privoder.OOBEProvider: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.concurrent.ThreadPoolUtil",
+   "times": 2
+  },
+  {
+   "error": "provider com.huawei.component.localplay.impl.data.db.DbProvider: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log",
+   "times": 2
+  },
+  {
+   "error": "provider com.huawei.component.localplay.impl.data.db.DbUsageStatsProvider: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log",
+   "times": 2
+  },
+  {
+   "error": "provider com.huawei.ids.pdk.db.local.IdsProvider: java.lang.ExceptionInInitializerError",
+   "times": 2
+  },
+  {
+   "error": "Application.onCreate: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log",
+   "times": 2
+  },
+  {
+   "error": "start com.huawei.himovie.ui.login.SplashScreenActivity: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log",
+   "times": 2
+  },
+  {
+   "error": "onConfigurationChanged: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log",
+   "times": 2
+  }
+ ],
+ "first_error": "Application.attachBaseContext: java.lang.NoClassDefFoundError: java/security/acl/NotOwnerException | Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoClassDefFoundError: java/security/acl/NotOwnerException [in thread \"main\"] | Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.NoClassDefFoundError: java/security/acl/NotOwnerException [in thread \"main\"]",
+ "hung": [],
+ "bytecode_problems": [],
+ "ai": {
+  "enabled": false,
+  "status": "off"
+ },
+ "ai_classes": [],
+ "ios": null,
+ "became_iphone_parts": [
+  "Home screen widgets: iPhone widgets (small, medium, large). They show what the app last drew, refreshed when the app draws again or every 15 minutes; a tap opens the app at what was tapped (a button that works quietly on Android, like 'add one', opens the app too). Moving parts (lists that scroll, flipping pages, clocks that tick) show as a still picture. Needs a Mac build (the widget part is Swift).",
+  "Share target: an entry in the iPhone share sheet, which runs the app's sharing screen. Work it starts after the sheet closes (a long upload) may be stopped by iPhone. It carries its own copy of the app's program (about 45 MB more in the IPA)."
+ ],
+ "iphone_keeps_to_apple": [],
+ "summary": "0 Android parts called but not translated; 20 errors caught; 78 native libraries; 99.6% of Android uses covered",
+ "verdict": "Stopped by: an error the runtime caught (Application.attachBaseContext: java.lang.NoClassDefFoundError: java/security/acl/NotOwnerException | Caused by: java.lang.ExceptionInInitial). Fixable: yes, in the translator's Android runtime.",
+ "feedback": "APK2IPA missing-parts feedback v1\napp: @string/app_name_huawei | package com.huawei.himovie | version 8.13.90.381 | sdk 24-32\nconverter: eb1626cbfd | 2026-12-30 12:17 UTC | https://github.com/liuliu13/apk-to-ipa-lab/actions/runs/52747063172\nsummary: 0 Android parts called but not translated; 20 errors caught; 78 native libraries; 99.6% of Android uses covered\nverdict: Stopped by: an error the runtime caught (Application.attachBaseContext: java.lang.NoClassDefFoundError: java/security/acl/NotOwnerException | Caused by: java.lang.ExceptionInInitial). Fixable: yes, in the translator's Android runtime.\nerrors:\n  Application.attachBaseContext: java.lang.NoClassDefFoundError: java/security/acl/NotOwnerException x3\n  provider com.huawei.xcom.provider.InitProvider: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log x3\n  provider com.huawei.video.boot.impl.oobe.privoder.OOBEProvider: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.concurrent.ThreadPoolUtil x2\n  provider com.huawei.component.localplay.impl.data.db.DbProvider: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log x2\n  provider com.huawei.component.localplay.impl.data.db.DbUsageStatsProvider: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log x2\n  provider com.huawei.ids.pdk.db.local.IdsProvider: java.lang.ExceptionInInitializerError x2\n  Application.onCreate: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log x2\n  start com.huawei.himovie.ui.login.SplashScreenActivity: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log x2\n  onConfigurationChanged: java.lang.NoClassDefFoundError: Could not initialize class com.huawei.hvi.foundation.utils.log.Log x2\nreached-not-called:\n  android.app.Activity.createPendingResult()\n  android.app.Activity.finishActivityFromChild()\n  android.app.Activity.finishFromChild()\n  android.app.Activity.getChangingConfigurations()\n  android.app.Activity.getContentScene()\n  android.app.Activity.getContentTransitionManager()\n  android.app.Activity.getLoaderManager()\n  android.app.Activity.getMaxNumPictureInPictureActions()\n  android.app.Activity.getVoiceInteractor()\n  android.app.Activity.isActivityTransitionRunning()\n  android.app.Activity.isImmersive()\n  android.app.Activity.isVoiceInteractionRoot()\n  android.app.Activity.navigateUpToFromChild()\n  android.app.Activity.onChildTitleChanged()\n  android.app.Activity.onContextMenuClosed()\n  android.app.Activity.onCreateDescription()\n  android.app.Activity.onCreateNavigateUpTaskStack()\n  android.app.Activity.onCreateThumbnail()\n  android.app.Activity.onEnterAnimationComplete()\n  android.app.Activity.onLocalVoiceInteractionStarted()\n  android.app.Activity.onLocalVoiceInteractionStopped()\n  android.app.Activity.onMultiWindowModeChanged()\n  android.app.Activity.onNavigateUpFromChild()\n  android.app.Activity.onPostCreate()\n  android.app.Activity.onPrepareNavigateUpTaskStack()\n  android.app.Activity.onProvideAssistContent()\n  android.app.Activity.onProvideAssistData()\n  android.app.Activity.onProvideKeyboardShortcuts()\n  android.app.Activity.onProvideReferrer()\n  android.app.Activity.onRestoreInstanceState()\n  android.app.Activity.onSaveInstanceState()\n  android.app.Activity.onStateNotSaved()\n  android.app.Activity.onVisibleBehindCanceled()\n  android.app.Activity.releaseInstance()\n  android.app.Activity.requestDragAndDropPermissions()\n  android.app.Activity.requestVisibleBehind()\n  android.app.Activity.setContentTransitionManager()\n  android.app.Activity.setEnterSharedElementCallback()\n  android.app.Activity.setExitSharedElementCallback()\n  android.app.Activity.setInheritShowWhenLocked()\n  ... and 260 more\nmissing-classes:\n  android.media.MediaDrm (87)\n  android.app.Instrumentation (68)\n  android.app.ActivityManager$ProcessErrorStateInfo (29)\n  android.webkit.SslErrorHandler (24)\n  android.net.LocalSocket (21)\n  android.media.browse.MediaBrowser (19)\n  android.renderscript.Allocation (19)\n  android.net.Proxy (18)\n  android.view.FrameMetrics (18)\n  android.graphics.YuvImage (17)\n  android.media.MediaScannerConnection (17)\n  android.media.RemoteControlClient$MetadataEditor (17)\n  android.net.http.SslError (16)\n  android.database.AbstractWindowedCursor (15)\n  android.location.GnssStatus (15)\n  android.net.LocalServerSocket (14)\n  android.media.RemoteControlClient (12)\n  android.renderscript.ScriptIntrinsicBlur (12)\n  android.media.ExifInterface (11)\n  android.os.MemoryFile (10)\n  android.renderscript.RenderScript (10)\n  android.service.media.MediaBrowserService (10)\n  android.view.WindowInsetsAnimationController (10)\n  android.app.SharedElementCallback (8)\n  android.location.GpsSatellite (8)\n  android.net.SSLCertificateSocketFactory (8)\n  android.telephony.CellSignalStrengthLte (8)\n  android.telephony.SignalStrength (8)\n  android.view.inspector.PropertyReader (8)\n  android.webkit.ServiceWorkerWebSettings (8)\n  ... and 108 more\njava:\n  backport  org/threeten/bp/ (java.time: the ThreeTen backport, BSD licence)\n  NO HELPER  java/lang/Float.max(FF)F  x1\n  NO HELPER  java/lang/Float.min(FF)F  x2\n  NO HELPER  java/math/BigInteger.longValueExact()J  x1\n  NO HELPER  java/security/PrivateKey.destroy()V  x1\n  NO HELPER  java/security/cert/PKIXCertPathChecker.check(Ljava/security/cert/Certificate;)V  x1\n  NO HELPER  java/util/zip/ZipFile.<init>(Ljava/io/File;Ljava/nio/charset/Charset;)V  x3\n  NO HELPER  java/util/zip/ZipFile.<init>(Ljava/lang/String;Ljava/nio/charset/Charset;)V  x2\n  NO HELPER  java/util/zip/ZipInputStream.<init>(Ljava/io/InputStream;Ljava/nio/charset/Charset;)V  x1\n  NO HELPER  javax/net/ssl/SSLParameters.setEndpointIdentificationAlgorithm(Ljava/lang/String;)V  x1\n  class not in rt  java/awt/Color  x6\n  class not in rt  java/awt/Font  x4\n  class not in rt  java/awt/Point  x1\n  class not in rt  java/awt/Rectangle  x1\n  class not in rt  java/beans/ConstructorProperties  x1\n  class not in rt  java/beans/Transient  x1\n  class not in rt  java/security/cert/Extension  x5\n  class not in rt  java/security/cert/PKIXRevocationChecker  x9\n  class not in rt  javax/annotation/meta/When  x4\n  class not in rt  javax/microedition/khronos/egl/EGL10  x98\n  class not in rt  javax/microedition/khronos/egl/EGLContext  x9\n  class not in rt  javax/microedition/khronos/opengles/GL10  x73\n  class not in rt  javax/microedition/khronos/opengles/GL11  x18\n  class not in rt  javax/money/CurrencyUnit  x1\n  class not in rt  javax/money/Monetary  x1\n  ... and 16 more\nnative:\n  libDmSdk.so\n  libDownloadProxy.so\n  libEncryptorP.so\n  libFlowReporter.so\n  libImBase.so\n  libImgoFfmpeg4.so\n  libImgoHelp.so\n  libImgoMediaPlayer_5.8.7.so\n  libImgoexs.so\n  libMMANDKSignature.so\n  libMZSignature.so\n  libOTTPR.so\n  libOTTPR_CMyDot.so\n  libOttCaInterface.so\n  libOttSoftChinaDrm.so\n  libad_crypto.so\n  libaegissec.so\n  libaliplayer.so\n  libalixplayer.so\n  libapminsighta.so\n  libapminsightb.so\n  libapms_ndk_anr.so\n  libavif-jni.so\n  libc++_shared.so\n  libcrypto.1.1.so\n  ... and 53 more\niphone-parts:\n  Home screen widgets\n  Share target\nend"
+}
